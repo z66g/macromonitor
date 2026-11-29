@@ -160,6 +160,7 @@ mmf_history_v1(ICI 주간 누적, /ici는 이것만 읽음): 400일 · tga_dts_v
   **한 장짜리 인포그래픽(PNG 1080px) + 짧은 캡션**(`sendPhoto`): 순유동성·전주 대비·9주 추이, 연준 자산/TGA/RRP 기여 분해, 잔고 4칸, 4주 드레인, 국면 3칸.
   HTML → `scripts/render_png.mjs`(Playwright, Noto CJK). 그림 실패 시 짧은 텍스트. 수동 실행 기본은 미발송(아티팩트 + 로그 `DATA_JSON`)
 - 데일리 시황 리포트: `daily-report.yml` → `send_daily_telegram.py` (가장 최근 리포트 1건, 게시 24시간 이내만 · KST 07시 전후)
+  **인포그래픽 사진 1장 + 짧은 캡션**(`scripts/daily_infographic.py`, report.json 값만 사용: 국면·헤드라인·시장 9칸·핵심 3·이상 신호·섹터·배관·유사 국면·관전 포인트). 그림 실패 시 기존 텍스트 요약
   (예전 19:30 '데일리 마켓' `daily-market-telegram.yml`과 cron-job.org `daily-market` 작업은 2026-11-14 삭제)
 
 ## LLM

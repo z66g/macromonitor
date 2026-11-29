@@ -1,4 +1,6 @@
-"""게시된 데일리 리포트(report.json) → 텔레그램 요약 + 사이트 전문 링크.
+"""게시된 데일리 리포트(report.json) → 텔레그램 인포그래픽(사진 1장 + 짧은 캡션) + 사이트 전문 링크.
+
+그림은 scripts/daily_infographic.py(report.json 값만 사용) → PNG. 그림이 실패하면 기존 텍스트 요약으로 보낸다.
 
 data/daily/config.json의 "telegram": true일 때만 보낸다 (시험 기간엔 false — 사이트에만 게시).
 report.json의 telegram_sent로 중복 발송 방지. 운영 경고는 이 채널에 보내지 않는다(GitHub 이슈 사용).
@@ -80,9 +82,27 @@ for p in [os.path.join(BASE, latest, 'report.json')] if latest else []:
     lines += ['', '<b>관전 포인트</b>'] + [f"• {e(w['condition'])} → {e(w['implication'])}" for w in r.get('watchpoints', [])]
     lines += ['', f"📝 전문: {SITE}?d={sess}"]
     text = '\n'.join(lines)[:4000]
-    body = urllib.parse.urlencode({'chat_id': chat, 'text': text, 'parse_mode': 'HTML', 'disable_web_page_preview': 'true'}).encode()
-    with urllib.request.urlopen(f'https://api.telegram.org/bot{token}/sendMessage', data=body, timeout=30) as resp:
-        ok = json.loads(resp.read()).get('ok')
+    cap = (f"📊 <b>데일리 시황</b> · {d.month}/{d.day}({DOW[d.weekday()]}) 미국장\n<b>{e(r['headline'])}</b>\n"
+           f"{REGIME.get(r['regime']['label'], '')}\n📝 전문: {SITE}?d={sess}")[:1000]
+    ok = False
+    try:
+        import requests
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from daily_infographic import render_png
+        png = os.path.join(os.environ.get('RUNNER_TEMP', '/tmp'), f'daily_{sess}.png')
+        if render_png(r, png):
+            with open(png, 'rb') as f:
+                j = requests.post(f'https://api.telegram.org/bot{token}/sendPhoto',
+                                  data={'chat_id': chat, 'caption': cap, 'parse_mode': 'HTML'},
+                                  files={'photo': (f'daily_{sess}.png', f, 'image/png')}, timeout=60).json()
+            ok = bool(j.get('ok'))
+            print('인포그래픽 발송' if ok else f'sendPhoto 실패: {j}')
+    except Exception as ex:  # noqa: BLE001 — 그림 경로가 깨져도 텍스트로는 보낸다
+        print(f'인포그래픽 실패 — 텍스트로 대체: {ex}')
+    if not ok:
+        body = urllib.parse.urlencode({'chat_id': chat, 'text': text, 'parse_mode': 'HTML', 'disable_web_page_preview': 'true'}).encode()
+        with urllib.request.urlopen(f'https://api.telegram.org/bot{token}/sendMessage', data=body, timeout=30) as resp:
+            ok = json.loads(resp.read()).get('ok')
     if not ok:
         sys.exit(f'{sess} 텔레그램 발송 실패')
     r['telegram_sent'] = True

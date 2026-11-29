@@ -3,7 +3,7 @@ name: Daily Report
 # 리포트 에이전트가 data/daily/<세션>/draft.json을 push하면:
 #   1) verify_daily_report.py — 형식·숫자 대조·이상 신호 반영·금지 표현 검사 → report.json 게시 (사이트 report.html이 읽음)
 #   2) 실패 시 GitHub 이슈(daily-report)로 알림 — 구독자에게는 아무것도 나가지 않음
-#   3) data/daily/config.json의 telegram이 true면 요약 + 전문 링크 발송
+#   3) data/daily/config.json의 telegram이 true면 인포그래픽 사진(실패 시 텍스트 요약) + 전문 링크 발송
 # GITHUB_TOKEN 커밋은 다른 워크플로를 트리거하지 않으므로 루프 없음.
 on:
   push:
@@ -45,6 +45,18 @@ jobs:
           { echo "데일리 리포트 초안 검증 실패 — 사이트·텔레그램 미게시."; echo; echo '```'; python3 -c "import json,sys;[print('-',e) for e in json.load(open(sys.argv[1]))['errors']]" "$f"; echo '```'; echo; echo "다음 실행 때 에이전트가 고치거나, 지침(ops/routines/daily_report.md) 보강 필요."; } > body.md
           num=$(gh issue list --label daily-report --state open --json number -q '.[0].number')
           if [ -n "$num" ]; then gh issue comment "$num" --body-file body.md; else gh issue create --label daily-report --title "데일리 리포트 검증 실패 ($sess)" --body-file body.md; fi
+      - uses: actions/setup-node@v4
+        if: success()
+        with:
+          node-version: '20'
+      - name: Infographic tools (Noto CJK + Chromium)
+        if: success()
+        continue-on-error: true      # 실패해도 텔레그램은 텍스트로 나감
+        run: |
+          sudo apt-get install -y -q fonts-noto-cjk >/dev/null
+          npm install --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+          pip install requests -q
       - name: Telegram
         if: success()
         env:
