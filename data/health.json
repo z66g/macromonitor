@@ -97,5 +97,19 @@
       "status": "ok",
       "detail": "없음 · 이후 성공으로 복구됨: ['Fetch ICI MMF Weekly (16:51Z)']"
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "헬스체크 실행 시각",
+      "likely_cause": "checked_at(17:14Z)이 정기 점검(23:00Z)이 아닌 수동/재실행분이며 이 에이전트 실행(23:38Z) 시점에 6시간을 넘겨, 오늘 23:00Z 정기 health-check.yml 결과가 아직 커밋되지 않았을 가능성이 있음.",
+      "suggested_fix": "GitHub Actions에서 health-check.yml 오늘 23:00Z 실행 여부 확인(schedule 지연·누락 시 cron-job.org dispatch 또는 수동 실행).",
+      "confidence": "medium"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "세인트루이스 FSI(11-25) 결과가 econ_results_ai.json에 없음: 추수감사절 주간이라 STLFSI4(FRED) 반영이 늦거나 에이전트가 11-25 이후 해당 항목을 쓰지 못함(최근 3일 econ_results 커밋 없음, 보류·거부도 없음).",
+      "suggested_fix": "data/econ_spec.json의 stlfsi 항목과 ops/routines/econ.md 실행 기록을 확인하고, 다음 평일 이벤트 결과 예약작업(16:40/22:40Z)에서 보충되는지 지켜볼 것.",
+      "confidence": "low"
+    }
   ]
 }
