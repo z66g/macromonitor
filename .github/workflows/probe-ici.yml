@@ -10,24 +10,29 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
     steps:
       - name: Probe
         run: |
           UA='MacroMonitorBot/1.0 (+https://macromonitor.zbbg.kr; weekly MMF stats)'
-          for u in \
-            https://www.ici.org/robots.txt \
-            https://www.idc.org/robots.txt \
-            https://www.ici.org/research/stats/mmf \
-            https://www.idc.org/research/stats/mmfassets \
-            https://www.ici.org/topics/trends-data-files ; do
-            echo "=================== $u"
-            curl -sS -L -m 30 -A "$UA" -o body -D hdr -w 'HTTP %{http_code} · %{size_download}B · %{content_type}\n' "$u" || true
-            grep -iE '^(server|cf-ray|x-akamai|x-cache|set-cookie: (__cf|ak_))' hdr | head -5
-            case "$u" in
-              *robots.txt) head -c 2500 body; echo ;;
-              *) grep -oiE 'href="[^"]+\.(xls|xlsx|csv)[^"]*"' body | sort -u | head -20
-                 sed 's/<[^>]*>/ /g' body | tr -s ' \n' ' ' | grep -oiE '.{0,160}week ended.{0,200}' | head -3
-                 [ "$(wc -c < body)" -lt 3000 ] && sed 's/<[^>]*>/ /g' body | tr -s ' \n' ' ' | head -c 600; echo ;;
-            esac
+          curl -sS -L -m 30 -A "$UA" -o page.html -w 'page HTTP %{http_code} %{size_download}B\n' https://www.ici.org/research/stats/mmf
+          sed 's/<[^>]*>/ /g' page.html | tr -s ' \n' ' ' > page.txt
+          echo '--- trillion/billion 문장'; grep -oiE '.{0,220}(trillion|billion).{0,160}' page.txt | head -8
+          echo '--- 날짜 문구'; grep -oiE '.{0,80}(week end|week ended|for the week).{0,80}' page.txt | head -5
+          echo '--- 데이터 파일 링크'; grep -oiE 'href="[^"]+\.(xls|xlsx|csv)[^"]*"' page.html | sort -u
+          for f in https://www.ici.org/mm_summary_data_2026.xls https://www.ici.org/mm_summary_data_2025.xls; do
+            echo "=== $f"; curl -sS -L -m 30 -A "$UA" -o "$(basename $f)" -w 'HTTP %{http_code} %{size_download}B %{content_type}\n' "$f"
           done
+          pip install xlrd -q
+          python3 - <<'PY'
+          import xlrd, glob
+          for fn in sorted(glob.glob('mm_summary_data_*.xls')):
+              try:
+                  b = xlrd.open_workbook(fn)
+              except Exception as e:
+                  print(fn, '읽기 실패', e); continue
+              for sh in b.sheets()[:2]:
+                  print(fn, '시트', sh.name, sh.nrows, 'x', sh.ncols)
+                  for r in range(min(sh.nrows, 12)):
+                      print('  ', [str(c.value)[:14] for c in sh.row(r)[:9]])
+          PY
