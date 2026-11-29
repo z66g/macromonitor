@@ -1,0 +1,33 @@
+name: Probe ICI sources (temporary)
+
+# 임시 점검: ICI 주간 MMF 데이터를 정식으로 받을 수 있는 경로 확인 (robots.txt·공식 데이터 파일·IDC 미러).
+# 봇임을 밝히는 User-Agent만 사용. 작업 브랜치 push에서만 실행 — 확인 끝나면 삭제.
+on:
+  push:
+    branches: [claude/handoff-status-review-2pe5sa]
+    paths: [.github/workflows/probe-ici.yml]
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Probe
+        run: |
+          UA='MacroMonitorBot/1.0 (+https://macromonitor.zbbg.kr; weekly MMF stats)'
+          for u in \
+            https://www.ici.org/robots.txt \
+            https://www.idc.org/robots.txt \
+            https://www.ici.org/research/stats/mmf \
+            https://www.idc.org/research/stats/mmfassets \
+            https://www.ici.org/topics/trends-data-files ; do
+            echo "=================== $u"
+            curl -sS -L -m 30 -A "$UA" -o body -D hdr -w 'HTTP %{http_code} · %{size_download}B · %{content_type}\n' "$u" || true
+            grep -iE '^(server|cf-ray|x-akamai|x-cache|set-cookie: (__cf|ak_))' hdr | head -5
+            case "$u" in
+              *robots.txt) head -c 2500 body; echo ;;
+              *) grep -oiE 'href="[^"]+\.(xls|xlsx|csv)[^"]*"' body | sort -u | head -20
+                 sed 's/<[^>]*>/ /g' body | tr -s ' \n' ' ' | grep -oiE '.{0,160}week ended.{0,200}' | head -3
+                 [ "$(wc -c < body)" -lt 3000 ] && sed 's/<[^>]*>/ /g' body | tr -s ' \n' ' ' | head -c 600; echo ;;
+            esac
+          done
