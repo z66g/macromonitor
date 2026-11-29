@@ -1,0 +1,40 @@
+name: Fetch ICI MMF Weekly
+
+# ICI 주간 MMF 잔고(공식 엑셀 mm_summary_data_<연도>.xls) → KV mmf_history_v1 — scripts/fetch_ici.py
+# ICI 발표: 보통 목요일(공휴일 주엔 수요일). GitHub schedule은 늦거나 빠질 수 있어 여러 번 — 바뀐 게 없으면 KV 쓰기 생략.
+on:
+  schedule:
+    - cron: '20 22 * * 3,4'     # 수·목 발표 뒤 (KST 목·금 07:20)
+    - cron: '20 3,15 * * 5'     # 금 (지연 대비)
+    - cron: '20 15 * * 1,6'     # 토·월 백업 + 수정치 반영
+  repository_dispatch:
+    types: [fetch-ici]          # cron-job.org 등 외부 트리거용
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '파싱 결과만 출력 (KV 미반영)'
+        type: boolean
+        default: false
+  push:                          # 작업 브랜치 시험 — 이 파일·스크립트를 고치면 dry-run 1회
+    branches: [claude/handoff-status-review-2pe5sa]
+    paths: [.github/workflows/fetch-ici.yml, scripts/fetch_ici.py]
+
+concurrency:
+  group: fetch-ici
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: ICI 엑셀 → KV
+        env:
+          CLOUDFLARE_API_TOKEN:  ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          KV_NAMESPACE_ID:       "66c313c710a04a4eb04775b80a44f313"
+          DRY: ${{ github.event_name == 'push' || inputs.dry_run }}
+        run: |
+          pip install requests xlrd -q
+          if [ "$DRY" = "true" ]; then python3 scripts/fetch_ici.py --dry-run; else python3 scripts/fetch_ici.py; fi
