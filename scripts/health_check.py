@@ -167,10 +167,39 @@ def c_h41():
     add('H.4.1 이력', st, f"{len(labels)}주 · 최신 {labels[0] if labels else '?'}")
 
 
+def ici_source_week():
+    """ICI 원문 페이지의 최신 '주 마감일' — Worker 수집이 멈췄는지 가리기 위해 (실패하면 None)"""
+    req = urllib.request.Request('https://www.ici.org/research/stats/mmf', headers={
+        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36',
+        'Accept': 'text/html'})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            html = r.read().decode('utf-8', 'replace')
+    except Exception as e:  # noqa: BLE001
+        return None, f'원문 조회 실패 {type(e).__name__}: {e}'
+    m = re.search(r'week ended\s+\w+,\s+(\w+ \d+(?:,?\s*\d{4})?)', html, re.I)
+    if not m:
+        return None, f'원문에서 주차 문구를 못 찾음 (HTML {len(html)}자) — 페이지 형식 변경 의심'
+    txt = m.group(1).strip()
+    if not re.search(r'\d{4}', txt):
+        txt += f', {TODAY.year}'
+    try:
+        return dt.datetime.strptime(re.sub(r',?\s+', ' ', txt), '%B %d %Y').date(), None
+    except ValueError:
+        return None, f'원문 날짜 해석 실패: {txt!r}'
+
+
 def c_ici():
     d = get('/ici')
     a = age_days(d.get('weekEnded'))
-    add('ICI MMF', 'ok' if a is not None and a <= 12 else 'warn', f"주차 {d.get('weekEnded')} · 이력 {d.get('kvCount')}주")
+    src, err = ici_source_week()
+    kv = dt.date.fromisoformat(str(d.get('weekEnded'))[:10]) if d.get('weekEnded') else None
+    behind = src is not None and kv is not None and src > kv
+    st = 'warn' if (a is None or a > 12 or behind) else 'ok'
+    note = f"원문 최신 {src}" if src else (err or '')
+    if behind:
+        note += ' — 원문에 새 주차가 있는데 Worker가 못 받음(수집·파싱 확인)'
+    add('ICI MMF', st, f"주차 {d.get('weekEnded')} · 이력 {d.get('kvCount')}주 · {note}")
 
 
 # ── 레포 데이터 파일 ─────────────────────────────────────
