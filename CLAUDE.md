@@ -106,7 +106,7 @@ mmf_history_v1(ICI 주간 누적, /ici는 이것만 읽음): 400일 · tga_dts_v
 - TreasuryDirect 2026-10 스키마 변경: `competitiveAuctionCloseDate`, `*CompetitiveParAwarded` 등 → `td_common.py`
 - 병합 키 `cusip|경매일` (리오프닝은 원물과 cusip 동일). 요약·tail·`telegram_sent` 절대 삭제 안 함
 - PD/Direct/Indirect = 경쟁입찰 낙찰 기준 비중. 6회 평균은 같은 (종류, 원물 만기) 직전 6회
-- 텔레그램: 요약 완성 + 미발송 이표채만, HTML 이스케이프, 4096자 분할
+- 텔레그램: 요약 완성 + 미발송 이표채만. **인포그래픽 사진**(`scripts/auction_infographic.py`, 한 장 최대 3건: 총평·점수, Tail(WI→낙찰), BTC·Indirect·PD vs 6회 평균, 낙찰 구성, 결론) + 캡션. 실패 시 기존 텍스트(HTML 이스케이프, 4096자 분할)
 
 ## 이벤트 결과 (캘린더의 실제·예상·이전치)
 | 단계 | 주체 | 시각(UTC) |

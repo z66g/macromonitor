@@ -1,5 +1,7 @@
 """국채경매 결과 텔레그램 발송 — 요약이 완성됐고 아직 발송하지 않은 이표채만.
 
+- 인포그래픽 사진(scripts/auction_infographic.py, 한 장에 최대 3건) + 짧은 캡션. 그림·사진 발송이 실패하면 기존 텍스트로
+
 - 클라우드 에이전트가 summary를 커밋하면 auction-telegram.yml이 이 스크립트를 실행
 - 발송 성공한 레코드에 telegram_sent=True 를 기록 → 중복 발송 방지 (워크플로가 커밋)
 - Gemini/에이전트가 쓴 텍스트는 html.escape 후 삽입 (parse_mode=HTML 400 오류 방지)
@@ -83,20 +85,60 @@ dates = sorted({r['auction_date'] for r in targets})
 header = f"🏦 <b>국채경매 결과</b> | {' · '.join(dates)}\n"
 footer = '\n🔗 macromonitor.zbbg.kr'
 
-# 경매 단위로 메시지를 채우되 한도를 넘으면 다음 메시지로
-messages, cur, members, groups = [], header, [], []
-for r in targets:
-    b = block(r)
-    if len(cur) + len(b) + len(footer) > LIMIT and members:
-        messages.append(cur + footer)
-        groups.append(members)
-        cur, members = header, []
-    cur += b
-    members.append(r)
-messages.append(cur + footer)
-groups.append(members)
+# 텍스트(대체용): 경매 단위로 메시지를 채우되 한도를 넘으면 다음 메시지로
+def _split(recs):
+    msgs, cur, members, grps = [], header, [], []
+    for r in recs:
+        b = block(r)
+        if len(cur) + len(b) + len(footer) > LIMIT and members:
+            msgs.append(cur + footer)
+            grps.append(members)
+            cur, members = header, []
+        cur += b
+        members.append(r)
+    msgs.append(cur + footer)
+    grps.append(members)
+    return msgs, grps
 
-sent = 0
+
+def send_photo(members):
+    """인포그래픽 사진 1장 — 성공하면 True, 실패하면 False(텍스트로 대체)"""
+    try:
+        import requests
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from auction_infographic import render_png, caption_line, date_label
+        png = os.path.join(os.environ.get('RUNNER_TEMP', '/tmp'), f"auction_{members[0]['auction_date']}_{members[0]['cusip']}.png")
+        if not render_png(members, png):
+            return False
+        cap = (f"🏦 <b>국채경매 결과</b> · {date_label(members)}\n" + '\n'.join(html.escape(caption_line(r)) for r in members)
+               + '\n<a href="https://macromonitor.zbbg.kr">macromonitor.zbbg.kr</a>')[:1000]
+        with open(png, 'rb') as f:
+            j = requests.post(f'https://api.telegram.org/bot{token}/sendPhoto', data={'chat_id': chat, 'caption': cap, 'parse_mode': 'HTML'},
+                              files={'photo': (os.path.basename(png), f, 'image/png')}, timeout=60).json()
+        if not j.get('ok'):
+            print(f'sendPhoto 실패: {j}')
+        return bool(j.get('ok'))
+    except Exception as ex:  # noqa: BLE001
+        print(f'인포그래픽 실패 — 텍스트로 대체: {ex}')
+        return False
+
+
+# 사진: 3건씩 한 장. 사진이 실패한 묶음만 기존 텍스트 메시지로
+photo_groups = [targets[i:i + 3] for i in range(0, len(targets), 3)]
+text_jobs = []
+for members in photo_groups:
+    if send_photo(members):
+        for r in members:
+            r['telegram_sent'] = True
+        with open(PATH, 'w', encoding='utf-8') as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
+        print(f"✅ 사진 발송: {', '.join(r['security_term'] for r in members)}")
+    else:
+        text_jobs.append(members)
+rest = [r for g in text_jobs for r in g]
+messages, groups = _split(rest) if rest else ([], [])
+
+sent = sum(1 for r in targets if r.get('telegram_sent'))
 for text, members in zip(messages, groups):
     send(text)                       # 실패 시 예외 → 이 그룹부터 미표시로 남아 다음 실행에서 재시도
     for r in members:
@@ -105,4 +147,4 @@ for text, members in zip(messages, groups):
     with open(PATH, 'w', encoding='utf-8') as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
-print(f'✅ 발송 완료: {sent}건 / 메시지 {len(messages)}개')
+print(f'✅ 발송 완료: {sent}건 (텍스트 메시지 {len(messages)}개)')

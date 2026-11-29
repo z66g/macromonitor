@@ -2,7 +2,7 @@ name: Auction AI Merge + Telegram
 
 # 클라우드 에이전트가 data/auction_ai.json을 push하면:
 #   1) 검증 후 auction_results.json에 반영 (검증 실패 항목은 버림)
-#   2) 요약 완성 + 미발송 이표채만 텔레그램 발송 (telegram_sent로 중복 방지)
+#   2) 요약 완성 + 미발송 이표채만 텔레그램 발송 — 인포그래픽 사진(실패 시 텍스트), telegram_sent로 중복 방지
 # GITHUB_TOKEN 커밋은 다른 워크플로를 트리거하지 않으므로 루프 없음.
 on:
   push:
@@ -29,6 +29,16 @@ jobs:
       - name: Commit merged results
         run: |
           bash scripts/commit_data.sh "chore: merge auction AI analysis [$(date -u '+%Y-%m-%d %H:%M UTC')]" data/auction_results.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Infographic tools (Noto CJK + Chromium)
+        continue-on-error: true      # 실패해도 텔레그램은 텍스트로 나감
+        run: |
+          sudo apt-get install -y -q fonts-noto-cjk >/dev/null
+          npm install --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+          pip install requests -q
       - name: Telegram (요약 완성 + 미발송 건만)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
