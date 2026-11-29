@@ -209,8 +209,8 @@ export default {
         })());
         return;
       case 'groupC':
-        ctx.waitUntil(Promise.all([run('t3', () => refreshT3(env)), run('liqTower', () => refreshLiqTower(env)),
-                                   run('ici', () => iciMMF(env, null))]));   // 방문자 없어도 주간 이력 누적
+        // ICI MMF는 GitHub Actions(fetch-ici.yml)가 공식 엑셀로 KV에 쓴다 — Worker 스크래핑은 KV가 비었을 때만
+        ctx.waitUntil(Promise.all([run('t3', () => refreshT3(env)), run('liqTower', () => refreshLiqTower(env))]));
         return;
       case 'groupD':
         ctx.waitUntil((async () => {
@@ -1468,12 +1468,12 @@ async function iciMMF(env, ctx) {
   } catch(e) { /* KV 읽기 실패 시 빈 배열로 진행 */ }
 
   // ── Step 2: ICI 페이지 스크래핑 ──
+  // 비상용(KV가 비었을 때만): 평소 수집은 Actions가 공식 엑셀로. ICI는 브라우저 흉내 UA를 403으로 막으므로 봇임을 밝힌다
   const iciUrl = 'https://www.ici.org/research/stats/mmf';
   const resp = await fetch(iciUrl, {
     headers: {
-      'User-Agent':      'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36',
+      'User-Agent':      'MacroMonitorBot/1.0 (+https://macromonitor.zbbg.kr; weekly MMF stats)',
       'Accept':          'text/html,application/xhtml+xml',
-      'Accept-Language': 'en-US,en;q=0.9',
     },
     cf: { cacheTtl: 21600 },
   });

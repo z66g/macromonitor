@@ -67,7 +67,7 @@ git pull origin main --rebase && git push
 | :15 / :25 / :45 / :55 | 1·7·13·19시 외 | Yahoo 시세 스냅샷(33종목) → `market_snap_v1` |
 | :15 | 1·7·13·19시 | H.4.1 파싱 → liq + 국채수익률 |
 | :25 | 〃 | T2 + 시세 스냅샷 앞 절반 |
-| :45 | 〃 | T3 + 유동성 예측모델 + ICI |
+| :45 | 〃 | T3 + 유동성 예측모델 (ICI는 Actions `fetch-ici.yml`) |
 | :55 | 〃 | 캘린더 + 시세 스냅샷 전체 |
 - 시세 스냅샷: `MARKET_TICKERS`(worker.js), 종목별 실패 시 직전 값 유지, 값이 그대로면 1시간에 한 번만 KV 쓰기.
   사이트는 `/market` 1건 → 3mo·1mo 차트·현재가. 스냅샷에 없거나 6h 넘은 종목, 그 외 기간(6M·1Y 버튼)만 `/yahoo`·`/yahoo-chart` 실시간.
@@ -78,7 +78,7 @@ git pull origin main --rebase && git push
 ## KV 캐시 TTL (cron 주기 6h보다 길게)
 ```
 liq / t2 / t3 / calendar / liqTower / h41Html: 12h · yieldsHist: 24h · newsCache: 3h · onchain: 3h · market: 3일(종목별 fetchedAt)
-mmf_history_v1(ICI 주간 누적, /ici는 이것만 읽음): 400일 · tga_dts_v1: 4일 · qra_active_v1: 400일 · h41_rel_v1_YYYYMMDD(발표분별 영구): 400일
+mmf_history_v1(ICI 주간 누적, /ici는 이것만 읽음 — 쓰기는 fetch-ici.yml): 400일 · tga_dts_v1: 4일 · qra_active_v1: 400일 · h41_rel_v1_YYYYMMDD(발표분별 영구): 400일
 ```
 
 ## H.4.1
@@ -177,6 +177,9 @@ mmf_history_v1(ICI 주간 누적, /ici는 이것만 읽음): 400일 · tga_dts_v
 - `fiscaldata.treasury.gov` → CF Worker 525 → GitHub Actions 릴레이 (`fetch-dts.yml`)
 - NY Fed `rp/repo/propositions/search` 폐지 → `rp/repo/all/results/last/N.json` (하루 2회 운용, 날짜별 합산)
 - FRED `WRMFSL` 2021-02 폐지 → ICI 사용
+- **ICI MMF**: ici.org는 브라우저 흉내 User-Agent를 403(Akamai)으로 막고 **봇임을 밝힌 UA는 허용** → Worker 스크래핑이 자주 실패(2026-10~11 주차 누락·오파싱).
+  지금은 `fetch-ici.yml` → `scripts/fetch_ici.py`가 공식 엑셀 `mm_summary_data_<연도>.xls`(20주, 총·기관·소매 TNA)를 받아 검증 후 KV에 병합.
+  Worker cron은 ICI를 긁지 않음(KV가 비었을 때만 비상 스크래핑). 엑셀 열 위치가 바뀌면 스크립트가 쓰지 않고 실패
 - 캘린더 FRED release ID: CPI 10, PPI 46, PCE 54, JOLTS 192, GDP 53, 소매 9, 주택착공 27, 미시간 91, 내구재 95, STLFSI 187
 - FOMC 일정은 `fetchFomcDates()` 하드코딩(2027년까지) — 헬스체크가 소진 60일 전 경고
 
