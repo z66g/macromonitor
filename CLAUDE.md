@@ -153,7 +153,7 @@ mmf_history_v1(ICI 주간 누적, /ici는 이것만 읽음): 400일 · tga_dts_v
   - 생성 `generate-news-digest.yml` → `scripts/build_news_digest.py`: 마지막 발송 이후(최대 18h) 미발송 기사 → Gemini가 같은 사건 묶고
     핵심 5~8건(분야·중요도·제목·시장 의미) → **검증**(후보 번호 실재·분야·길이·HTML 금지·숫자는 원문에 있어야) → `news_digest_v1`.
     링크·출처는 원 기사 데이터에서(1차 원문 tier 1 우선). 실패·0건이면 기존 값 유지
-  - 발송: 분야별 묶음 + `↳ 시장 의미` + 원문 링크 + 오늘 미국 일정, 전부 HTML 이스케이프·https 링크만.
+  - 발송: 분야별 묶음 → `N. 굵은 제목  출처링크` / `└ 시장 의미`(50자 내외 '자산·방향 · 이유') → 오늘 미국 일정. 제목엔 링크 안 검(가독성), 전부 HTML 이스케이프·https 링크만.
     보낸 기사 키는 `news_digest_state_v1`(7일, 최근 400건) → 다음 생성 후보에서 제외(06·21시 중복 없음)
 - 국채경매 결과: `auction-ai-merge.yml` → `send_auction_telegram.py`
 - H.4.1 주간 유동성: `h41-telegram.yml` (cron-job.org dispatch `h41-weekly`, KST 금 07:13) → `scripts/h41_weekly.py`

@@ -113,13 +113,15 @@ prompt = f"""당신은 거시·유동성 중심 투자 매체 MacroMonitor의 �
 - 핵심 5~8건. 의미 있는 후보가 적으면 그보다 적게 (억지로 채우지 말 것).
 
 작성 규칙
-- headline: 한국어 40자 이내, 사실 위주 명사형("연준 월러, 12월 인상 지지 시사"). 과장·감탄 금지.
-- why: 한국어 70자 이내 개조식(명사형 종결, "~습니다" 금지). 시장 의미 한 줄 — 어떤 자산(금리·달러·유가·주식·크레딧·유동성)에
-  어느 방향의 압력이 생기는지와 그 경로, 또는 시장이 확인할 다음 지점.
-  나쁜 예: "글로벌 시장에 영향을 줄 수 있습니다", "투자 심리에 변화를 가져올 수 있음" (어디에·어느 방향인지 없음)
-  좋은 예: "해협 봉쇄 장기화 시 유가 상방 → 기대인플레·장기금리 상승 압력"
-          "12월 인하 기대 후퇴 경로 — 2년물·달러 민감, 다음 확인은 PCE"
-  매수·매도 권유, "호재/악재" 단정, 확정 예측 금지. 불확실하면 조건을 명시("~면 ~").
+- headline: 한국어 34자 이내, 사실 위주 명사형("연준 월러, 12월 인하 반대 시사"). 과장·감탄 금지.
+- why: 한국어 50자 이내, 폰 한 줄 반에 읽히는 짧은 개조식. 형식 = "영향받는 자산·방향 · 이유(또는 조건)".
+  화살표(→)는 최대 1개, 문장 끝 마침표·"~습니다"·"~할 수 있음" 금지. 어디에·어느 방향인지가 반드시 보이게.
+  나쁜 예: "금 시장 주요 전환점 가능성 → 인플레이션 헤지 수요 또는 안전자산 선호 심리 변화 주시." (길고 방향 없음)
+           "글로벌 시장에 영향을 줄 수 있습니다" (어디에·어느 방향인지 없음)
+  좋은 예: "유가 상방 · 해협 봉쇄 길어지면 기대인플레도 자극"
+           "2년물·달러 상방 · 12월 인하 기대 후퇴"
+           "파운드·길트 약세 압력 · 노동 공급 둔화로 성장 하방"
+  매수·매도 권유, "호재/악재" 단정, 확정 예측 금지.
 - 숫자는 후보 기사 원문에 있는 것만 쓴다. 원문에 없는 수치·사실을 추가하지 말 것.
 - category: {', '.join(f'{k}({v})' for k, v in CATS.items())} 중 하나.
 - importance: 1~5 (5가 가장 중요).
@@ -150,12 +152,20 @@ def call_gemini(text):
 
 
 VAGUE = re.compile(r'(수 있습니다|수 있음|습니다\.?$|영향을 (줄|미칠|미치)|변화를 (가져|줄))')
+WHY_MAX = 60   # 텔레그램 폰 화면 한 줄 반
+
+
+def poor(x):
+    w = str(x.get('why') or '')
+    return VAGUE.search(w) or len(w) > WHY_MAX or w.count('→') > 1
+
+
 parsed = call_gemini(prompt)
-vague = [x.get('headline') for x in parsed.get('items') or [] if VAGUE.search(str(x.get('why') or ''))]
-if len(vague) >= 2:   # 막연한 '시장 의미'가 많으면 한 번만 다시 요청
-    print(f'막연한 why {len(vague)}건 → 재요청')
-    parsed = call_gemini(prompt + '\n\n[수정 요청] 직전 답의 why가 "~영향을 줄 수 있습니다"처럼 막연했다. '
-                         '모든 why를 좋은 예처럼 자산·방향·경로가 드러나는 개조식으로 다시 써라. 같은 JSON 형식.')
+bad = [x.get('headline') for x in parsed.get('items') or [] if poor(x)]
+if len(bad) >= 2:   # 막연하거나 긴 '시장 의미'가 많으면 한 번만 다시 요청
+    print(f'막연하거나 긴 why {len(bad)}건 → 재요청')
+    parsed = call_gemini(prompt + '\n\n[수정 요청] 직전 답의 why가 길거나(50자 초과) 막연했다. '
+                         '모든 why를 좋은 예처럼 "자산·방향 · 이유" 형식의 50자 이내로 다시 써라. 같은 JSON 형식.')
 
 NUM = re.compile(r'(\d+(?:,\d{3})*(?:\.\d+)?)\s*(만|억|조|[kKmMbB](?![a-z])|bn|billion|million|trillion|thousand)?')
 MULT = {'만': 1e4, '억': 1e8, '조': 1e12, 'k': 1e3, 'thousand': 1e3, 'm': 1e6, 'million': 1e6,
@@ -192,13 +202,14 @@ items, dropped = [], []
 seen_ids = set()
 for x in parsed.get('items') or []:
     ids = [i for i in (x.get('ids') or []) if isinstance(i, int) and 1 <= i <= len(cands) and i not in seen_ids]
-    head, why, cat = str(x.get('headline') or '').strip(), str(x.get('why') or '').strip(), x.get('category')
+    head, cat = str(x.get('headline') or '').strip(), x.get('category')
+    why = re.sub(r'[\s.。]+$', '', str(x.get('why') or '').strip())   # 끝 마침표 제거
     reason = None
     if not ids:
         reason = '후보 번호 없음/중복'
     elif cat not in CATS:
         reason = f'카테고리 {cat!r}'
-    elif not head or len(head) > 60 or len(why) > 140:
+    elif not head or len(head) > 50 or len(why) > 90:
         reason = '길이'
     elif '<' in head + why or '>' in head + why:
         reason = 'HTML 문자'
@@ -221,8 +232,8 @@ for x in parsed.get('items') or []:
                   # 사이트 뉴스 패널 호환 (title·summary·rank)
                   'title': head, 'summary': why})
 for it in items:
-    if VAGUE.search(it['why']):
-        print(f"  (막연함 경고) {it['headline']}: {it['why']}")
+    if poor(it):
+        print(f"  (막연하거나 긺) {it['headline']}: {it['why']}")
 for h, why in dropped:
     print(f'  제외: {h!r} — {why}')
 items.sort(key=lambda z: -z['importance'])

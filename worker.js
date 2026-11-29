@@ -4417,25 +4417,31 @@ const tgEsc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').
 const tgUrl = u => { try { const x = new URL(String(u || '')); return x.protocol === 'https:' ? x.href : null; } catch { return null; } };
 const digestKey = it => String(it.link || it.title || '').trim().toLowerCase().slice(0, 200);
 
+// 메시지 배치 (폰 화면 기준): 제목·날짜 → 분야별 묶음(번호 + 굵은 제목 + 출처 링크 / └ 시장 의미) → 오늘 일정 → 사이트
+// 제목 전체를 링크로 걸면 파란 밑줄 덩어리가 되어 읽기 어려움 → 제목은 굵게, 링크는 끝의 출처 이름에만
 function buildDigestMessage(items, todayEvents, kst) {
   const DOW = ['일', '월', '화', '수', '목', '금', '토'];
-  const head = `📰 <b>MacroMonitor 뉴스 브리핑</b>\n${kst.getUTCMonth() + 1}/${kst.getUTCDate()}(${DOW[kst.getUTCDay()]}) ` +
-               `${kst.getUTCHours() < 12 ? '아침' : '저녁'} · 핵심 ${items.length}건`;
+  const LINE = '──────────';
+  const head = `📰 <b>뉴스 브리핑</b>  ${kst.getUTCMonth() + 1}/${kst.getUTCDate()}(${DOW[kst.getUTCDay()]}) ` +
+               `${kst.getUTCHours() < 12 ? '아침' : '저녁'}\n<i>MacroMonitor · 핵심 ${items.length}건</i>`;
   const blocks = [];
+  let n = 0;
   for (const [cat, icon, label] of DIGEST_CATS) {
     const list = items.filter(it => it.category === cat);
     if (!list.length) continue;
     blocks.push(`${icon} <b>${label}</b>\n` + list.map(it => {
+      n += 1;
       const url = tgUrl(it.link);
-      const src = it.source ? ` <i>${tgEsc(it.source)}${(it.sources || []).length > 1 ? ` 외 ${it.sources.length - 1}` : ''}</i>` : '';
-      const title = url ? `<a href="${tgEsc(url)}">${tgEsc(it.headline)}</a>` : tgEsc(it.headline);
-      return `• ${title}${src}` + (it.why ? `\n   ↳ ${tgEsc(it.why)}` : '');
-    }).join('\n'));
+      const more = (it.sources || []).length > 1 ? ` 외 ${it.sources.length - 1}` : '';
+      const srcName = tgEsc(it.source || '원문');
+      const src = url ? `  <a href="${tgEsc(url)}">${srcName}</a>${more}` : (it.source ? `  ${srcName}${more}` : '');
+      return `<b>${n}. ${tgEsc(it.headline)}</b>${src}` + (it.why ? `\n└ ${tgEsc(it.why)}` : '');
+    }).join('\n\n'));
   }
   const ev = todayEvents.length
-    ? `\n\n🗓 <b>오늘 일정(미국)</b>  ` + todayEvents.map(e => tgEsc(e.name)).join(' · ')
+    ? `\n${LINE}\n🗓 <b>오늘 미국 일정</b>\n` + todayEvents.map(e => `· ${tgEsc(e.name)}${e.imp === 'high' ? ' ⭐' : ''}`).join('\n')
     : '';
-  return `${head}\n\n${blocks.join('\n\n')}${ev}\n\n🔗 <a href="https://macromonitor.zbbg.kr">macromonitor.zbbg.kr</a>`;
+  return `${head}\n${LINE}\n\n${blocks.join(`\n\n`)}\n${ev}\n\n🔗 <a href="https://macromonitor.zbbg.kr">macromonitor.zbbg.kr</a>`;
 }
 
 async function sendBatchedTelegramDigest(env) {
