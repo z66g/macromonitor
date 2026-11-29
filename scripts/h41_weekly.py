@@ -90,13 +90,13 @@ def build_card(raw):
         if m4 is not None and b4 is not None:
             if m4 > 0 and b4 < 0:
                 ratio = m4 / abs(b4)
-                flow = ('r', '예금 이탈 심화', f'MMF↑ 예금↓ ({ratio:.1f}배)') if ratio > 1.5 else ('a', '조용한 예금 이동', f'MMF↑ 예금↓ ({ratio:.1f}배)')
+                flow = ('r', '예금 이탈 심화', f'4주 MMF↑ 예금↓ ({ratio:.1f}배)') if ratio > 1.5 else ('a', '조용한 예금 이동', f'4주 MMF↑ 예금↓ ({ratio:.1f}배)')
             elif m4 > 0:
-                flow = ('g', '건강한 자금 대기', '예금↑ MMF↑')
+                flow = ('g', '건강한 자금 대기', '4주 예금↑ MMF↑')
             elif rr['rrpDelta5d'] < 0:
-                flow = ('g', '실질 유동성 팽창', 'MMF↓ RRP↓')
+                flow = ('g', '실질 유동성 팽창', '4주 MMF↓ · RRP↓')
             else:
-                flow = ('a', '자금 재분배', 'MMF↓ RRP↑')
+                flow = ('a', '자금 재분배', '4주 MMF↓ · RRP↑')
     REPO = {'expansion': ('g', '정상 유입', 'RRP↓ · SOFR 거래량↑'), 'divergence': ('a', '분산·대기', 'RRP↓ · SOFR 거래량↓'),
             'contraction': ('r', '유동성 파킹', 'RRP↑ · 연준으로 재유입')}
     repo = REPO.get(rr.get('regime'))
@@ -139,8 +139,11 @@ def build_card(raw):
 
 # ─────────────────────────── 서식 ───────────────────────────
 def fmt_md(s):
+    s = str(s or '')
+    if len(s) == 8 and s.isdigit():   # H.4.1 date 필드는 YYYYMMDD
+        s = f'{s[:4]}-{s[4:6]}-{s[6:]}'
     try:
-        x = dt.date.fromisoformat(str(s)[:10])
+        x = dt.date.fromisoformat(s[:10])
         return f'{x.month}/{x.day}'
     except ValueError:
         return str(s or '—')
@@ -149,7 +152,10 @@ def fmt_md(s):
 def money(v_m, unit):   # v_m: 백만달러
     if v_m is None:
         return '—'
-    return f'${v_m / 1e6:.2f}T' if unit == 'T' else f'${v_m / 1e3:,.0f}B'
+    if unit == 'T':
+        return f'${v_m / 1e6:.2f}T'
+    b = v_m / 1e3
+    return f'${b:,.1f}B' if abs(b) < 10 else f'${b:,.0f}B'
 
 
 def delta_b(v, nd=1):
@@ -287,7 +293,7 @@ h2::after{{content:"";flex:1;height:1px;background:#21262D}}
 .foot b{{color:#C9D1D9;font-weight:600}}
 </style></head><body><div id="card">
 <div class="top"><div><div class="brand"><b>M</b>ACRO<b>M</b>ONITOR</div><h1>주간 유동성</h1></div>
-<div class="asof">Fed H.4.1 기준 <b>{E(fmt_md(card['date']))}</b><br>전주 대비 변화</div></div>
+<div class="asof">Fed H.4.1 발표 <b>{E(fmt_md(card['date']))}</b><br>전주 대비 변화</div></div>
 <div class="hero"><div class="hl"><span class="hk">순유동성</span><span class="hv">{nl_txt}</span>
 <span class="hd" style="color:{nl_dcol}">{delta_b(nl_d)}</span>
 <span class="pill" style="color:{COL[v_col]};background:{BG[v_col]};border-color:{COL[v_col]}88">{E(v_txt)}</span></div>
@@ -338,7 +344,7 @@ def main():
 
     raw = json.loads(Path(a.data).read_text(encoding='utf-8')) if a.data else collect()
     if a.dump:
-        print('DATA_JSON ' + json.dumps(raw, ensure_ascii=False, separators=(',', ':')))
+        print('DATA_JSON ' + json.dumps(raw, ensure_ascii=False, separators=(',', ':')), flush=True)
     card = build_card(raw)
     html_path = Path(a.out).with_suffix('.html')
     html_path.write_text(render_html(card), encoding='utf-8')
