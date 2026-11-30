@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T17:14:26+00:00",
+  "checked_at": "2026-11-30T03:54:26+00:00",
   "status": "warn",
   "checks": [
     {
@@ -15,27 +15,27 @@
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 3.8h 전 · 실업률 2026-10 (발표 2026-11-06)"
+      "detail": "캐시 2.5h 전 · 실업률 2026-10 (발표 2026-11-06)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 3.5h 전"
+      "detail": "빈 시리즈 없음 · 캐시 2.2h 전"
     },
     {
       "name": "시세 스냅샷",
       "status": "ok",
-      "detail": "33종목 · 저장 0.3h 전 · 6h 넘은 종목 없음"
+      "detail": "33종목 · 저장 0.2h 전 · 6h 넘은 종목 없음"
     },
     {
       "name": "이벤트 캘린더",
       "status": "ok",
-      "detail": "53건 · error=None"
+      "detail": "55건 · error=None"
     },
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (353일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (352일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -50,17 +50,17 @@
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (27일 전)"
+      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (28일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "228건 · 번역 228건 (100%) · 수집 0.2h 전"
+      "detail": "228건 · 번역 228건 (100%) · 수집 0.3h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 2.2h 전 · 2건"
+      "detail": "생성 0.9h 전 · 2건"
     },
     {
       "name": "H.4.1 이력",
@@ -96,20 +96,6 @@
       "name": "GitHub Actions 실패(24h)",
       "status": "ok",
       "detail": "없음 · 이후 성공으로 복구됨: ['Fetch ICI MMF Weekly (16:51Z)']"
-    }
-  ],
-  "diagnosis": [
-    {
-      "check": "헬스체크 실행 시각",
-      "likely_cause": "checked_at(17:14Z)이 정기 점검(23:00Z)이 아닌 수동/재실행분이며 이 에이전트 실행(23:38Z) 시점에 6시간을 넘겨, 오늘 23:00Z 정기 health-check.yml 결과가 아직 커밋되지 않았을 가능성이 있음.",
-      "suggested_fix": "GitHub Actions에서 health-check.yml 오늘 23:00Z 실행 여부 확인(schedule 지연·누락 시 cron-job.org dispatch 또는 수동 실행).",
-      "confidence": "medium"
-    },
-    {
-      "check": "이벤트 결과",
-      "likely_cause": "세인트루이스 FSI(11-25) 결과가 econ_results_ai.json에 없음: 추수감사절 주간이라 STLFSI4(FRED) 반영이 늦거나 에이전트가 11-25 이후 해당 항목을 쓰지 못함(최근 3일 econ_results 커밋 없음, 보류·거부도 없음).",
-      "suggested_fix": "data/econ_spec.json의 stlfsi 항목과 ops/routines/econ.md 실행 기록을 확인하고, 다음 평일 이벤트 결과 예약작업(16:40/22:40Z)에서 보충되는지 지켜볼 것.",
-      "confidence": "low"
     }
   ]
 }
