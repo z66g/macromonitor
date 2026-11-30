@@ -295,6 +295,24 @@ body{
 }
 @media (max-width:420px){ .sister-link .sl-arr{display:none;} .sister-link{padding:4px 7px;} }
 
+/* ═══ GEOMAP 전체 화면 패널 ═══ */
+.gm-ov{position:fixed;inset:0;z-index:3000;background:#000;display:flex;flex-direction:column;}
+.gm-ov[hidden]{display:none;}
+.gm-bar{flex:0 0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;
+  padding:calc(env(safe-area-inset-top, 0px) + 6px) max(10px, env(safe-area-inset-right, 0px)) 6px max(10px, env(safe-area-inset-left, 0px));
+  background:#0D1117;border-bottom:0.5px solid #30363D;}
+.gm-back{justify-self:start;background:transparent;border:0.5px solid #30363D;border-radius:999px;color:#E6EDF3;cursor:pointer;
+  font:inherit;font-size:12px;font-weight:600;padding:5px 12px 5px 9px;min-height:32px;display:inline-flex;align-items:center;gap:4px;}
+.gm-back:hover,.gm-back:focus-visible{border-color:#F0B429;color:#F0B429;outline:none;}
+.gm-title{font-size:13px;font-weight:800;letter-spacing:.14em;color:#C9D1D9;}
+.gm-title b{color:#2EE59D;}
+.gm-ext{justify-self:end;font-size:11px;color:#8B949E;text-decoration:none;padding:5px 8px;min-height:32px;display:inline-flex;align-items:center;}
+.gm-ext:hover{color:#2EE59D;}
+.gm-body{position:relative;flex:1;min-height:0;}
+.gm-body iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;}
+.gm-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#6E7681;font-size:12px;}
+@media (max-width:340px){ .gm-back span{display:none;} .gm-back{padding:5px 11px;} }
+
 /* ═══ T0 로딩 — 빈 밸브 배관 (pipeViz와 같은 비율) ═══ */
 .pvs{display:flex;flex-direction:column;gap:6px;padding:2px 0 8px;}
 .pvs-hd{display:flex;align-items:center;gap:8px;font-size:10px;font-weight:600;color:#484F58;letter-spacing:.07em;}
@@ -1107,10 +1125,21 @@ body{
 <div class="hdr" style="position:relative;">
   <div class="logo" style="position:absolute;left:50%;transform:translateX(-50%);cursor:pointer;" onclick="goTab(0,document.querySelector('.tab-btn'))"><span style="color:#F0B429;">M</span>ACRO<b><span style="color:#F0B429;">M</span>ONITOR</b></div>
   <!-- 자매 사이트 GEOMAP(지정학 분석 지도) — 헤더 오른쪽. 그쪽 로고처럼 G·M 초록, 좁은 화면은 'G' 모노그램만 -->
-  <a class="sister-link" href="https://geomap.zbbg.kr" target="_blank" rel="noopener"
+  <a class="sister-link" href="https://geomap.zbbg.kr" target="_blank" rel="noopener" onclick="return openGeomap(event)"
      title="GEOMAP — 지정학 분석 지도 (34개국 · 관계선 · 공급망, 새 탭)" aria-label="GEOMAP 지정학 분석 지도 열기 (새 탭)">
     <span class="sl-mono" aria-hidden="true">G</span><span class="sl-txt"><b>G</b>EO<b>M</b>AP</span><span class="sl-arr" aria-hidden="true">↗</span>
   </a>
+</div>
+
+<!-- ═══════ GEOMAP 전체 화면 패널 — 홈 화면 웹앱(특히 아이폰)에서 앱을 벗어나지 않고 오가도록 ═══════
+     GEOMAP(vercel.json)이 frame-ancestors로 macromonitor.zbbg.kr만 허용. iframe은 처음 열 때만 불러오고 닫아도 유지(다시 열면 즉시) -->
+<div id="geomap-overlay" class="gm-ov" hidden role="dialog" aria-modal="true" aria-label="GEOMAP 지정학 분석 지도">
+  <div class="gm-bar">
+    <button type="button" class="gm-back" onclick="closeGeomap()" aria-label="MacroMonitor로 돌아가기">‹ <span>MacroMonitor</span></button>
+    <div class="gm-title"><b>G</b>EO<b>M</b>AP</div>
+    <a class="gm-ext" href="https://geomap.zbbg.kr" target="_blank" rel="noopener" title="새 창(Safari)에서 열기">새 창 ↗</a>
+  </div>
+  <div class="gm-body"><div class="gm-loading">GEOMAP 불러오는 중…</div></div>
 </div>
 
 <!-- ═══════ SUB HEADER (비활성) ═══════ -->
@@ -11944,10 +11973,49 @@ window.closeOtherPanels = (except) => {
   [['news','hdr-news-btn'], ['auction','hdr-auction-btn'], ['cal','hdr-cal-btn'], ['tower','hdr-tower-btn']]
     .forEach(([k, id]) => { if (k !== except) setPanelBtnActive(id, false); });
 };
-// Esc → 열린 패널 닫기
+// Esc → 열린 패널 닫기 (GEOMAP 패널이 열려 있으면 그것부터)
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' || e.key === 'Esc') window.closeOtherPanels();
+  if (e.key !== 'Escape' && e.key !== 'Esc') return;
+  if (_geomapOpen) closeGeomap(); else window.closeOtherPanels();
 });
+
+// ── GEOMAP 패널: 헤더 링크 일반 클릭 → 앱 안 전체 화면 (Cmd/Ctrl/가운데 클릭은 브라우저 기본 = 새 탭)
+// 안드로이드 뒤로가기·브라우저 뒤로가기로도 닫히도록 history 항목 하나를 쌓는다
+let _geomapOpen = false;
+function openGeomap(e) {
+  if (e && (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1)) return true;
+  const ov = document.getElementById('geomap-overlay');
+  if (!ov) return true;
+  window.closeOtherPanels();
+  const body = ov.querySelector('.gm-body');
+  if (!body.querySelector('iframe')) {
+    const f = document.createElement('iframe');
+    f.src = 'https://geomap.zbbg.kr/';
+    f.title = 'GEOMAP 지정학 분석 지도';
+    f.allow = 'fullscreen';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.addEventListener('load', () => { const l = body.querySelector('.gm-loading'); if (l) l.remove(); });
+    body.appendChild(f);
+  }
+  ov.hidden = false;
+  _geomapOpen = true;
+  document.documentElement.style.overflow = 'hidden';
+  try { history.pushState({ geomap: 1 }, ''); } catch (_) {}
+  ov.querySelector('.gm-back')?.focus();
+  return false;
+}
+function closeGeomap(fromPop) {
+  const ov = document.getElementById('geomap-overlay');
+  if (!ov || !_geomapOpen) return;
+  ov.hidden = true;
+  _geomapOpen = false;
+  document.documentElement.style.overflow = '';
+  if (!fromPop && history.state?.geomap) { try { history.back(); } catch (_) {} }
+  document.querySelector('.sister-link')?.focus();
+}
+window.addEventListener('popstate', () => { if (_geomapOpen) closeGeomap(true); });
+window.openGeomap = openGeomap;
+window.closeGeomap = closeGeomap;
 // 페이지 로드 4~5초 뒤 네 패널 데이터를 가볍게 확인 → 처음 온 방문자도 LED가 실제 상태를 보여줌
 // (경매는 N 뱃지 판단 겸 전체 로드, 캘린더·유동성은 sharedFetch라 패널을 열면 같은 응답 재사용)
 window.addEventListener('load', () => {
