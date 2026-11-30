@@ -42,8 +42,10 @@ git pull origin main --rebase && git push
 - **T1** NL 모멘텀(주 단위), NL 1~4주 예측, MMF 질, 국채수익률, 인플레 히트맵, 원자재
 - **T2** 지역 연준 PMI, 고용 파이프라인, 소비자 체력 · **T3** 글로벌 · **T4** 온체인
 - 슬라이드 패널 `news / cal / tower / auction` — **한 번에 하나만**(`window.closeOtherPanels`, Esc로 닫기)
-- 헤더 오른쪽 **GEOMAP 링크**(자매 사이트 geomap.zbbg.kr, 레포 z66g/geomap): 일반 클릭은 앱 안 전체 화면 패널(`openGeomap`, iframe·‹ MacroMonitor 뒤로·새 창),
-  Cmd/Ctrl 클릭·길게 누르기는 새 탭. 홈 화면 웹앱(아이폰)이 다른 웹앱을 열 수 없어서 택한 방식. GEOMAP `vercel.json`의 `frame-ancestors`가 macromonitor.zbbg.kr을 허용해야 함
+- 헤더 오른쪽 **자매 사이트 링크 2개**(`.sister-links`): **HEATMAP**(heatmap.zbbg.kr, 레포 z66g/heatmap_playground, 앰버) · **GEOMAP**(geomap.zbbg.kr, 레포 z66g/geomap, 초록).
+  일반 클릭은 앱 안 전체 화면 패널(공용 `openSister(e,key)`/`closeSister` + `SISTERS` 설정, 래퍼 `openGeomap`·`openHeatmap`; iframe·‹ MacroMonitor 뒤로·새 창, Esc·뒤로가기로 닫힘, 한 번에 하나),
+  Cmd/Ctrl 클릭·길게 누르기는 새 탭. 홈 화면 웹앱(아이폰)이 다른 웹앱을 열 수 없어서 택한 방식. 900px 미만은 원형 머리글자, 420px 이하는 세로로 쌓음(로고와 겹침 방지).
+  상대 사이트가 `frame-ancestors`로 macromonitor.zbbg.kr을 허용해야 함 — GEOMAP `vercel.json`, HEATMAP `next.config.ts`
 
 ## UI 상태 표시 규칙 (2026-11 UI 점검)
 - **헤더 LED**: `setLed(id, state)` 하나로 — `unknown`(빈 링, 확인 전) / `ok` / `warn`(데이터 오래됨) / `fail`(수신 실패).

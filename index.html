@@ -277,8 +277,9 @@ body{
 .ps-status.r{background:#3D0000;color:#F85149;}
 .ps-status.k{background:#4A0000;color:#FF7B72;border:0.5px solid #F85149;}
 
-/* ═══ 헤더 오른쪽 자매 사이트 링크 (GeoMap) ═══ */
-.sister-link{position:absolute;right:max(16px, env(safe-area-inset-right, 0px));top:50%;transform:translateY(-50%);z-index:2;display:inline-flex;align-items:center;gap:5px;
+/* ═══ 헤더 오른쪽 자매 사이트 링크 (GEOMAP · HEATMAP) ═══ */
+.sister-links{position:absolute;right:max(16px, env(safe-area-inset-right, 0px));top:50%;transform:translateY(-50%);z-index:2;display:flex;align-items:center;gap:6px;}
+.sister-link{position:relative;display:inline-flex;align-items:center;gap:5px;
   padding:5px 10px;min-height:30px;border:0.5px solid #30363D;border-radius:999px;background:rgba(22,27,34,.6);
   color:#8B949E;font-size:11px;font-weight:600;text-decoration:none;letter-spacing:.02em;transition:color .2s,border-color .2s,background .2s;}
 .sister-link:hover,.sister-link:focus-visible{color:#E6EDF3;border-color:#58A6FF;background:rgba(88,166,255,.08);outline:none;}
@@ -288,12 +289,21 @@ body{
   font-size:11px;font-weight:900;line-height:16px;text-align:center;}
 .sister-link .sl-arr{font-size:10px;color:#2EE59D;}
 .sister-link:hover,.sister-link:focus-visible{border-color:#2EE59D;background:rgba(46,229,157,.08);}
-@media (max-width:599px){
-  .sister-link{right:-14px;padding:4px 8px;min-height:30px;min-width:30px;justify-content:center;gap:2px;}
+/* HEATMAP: 그쪽 로고처럼 M·H 앰버 */
+.sister-link.sl-hm .sl-txt b{color:#F0B429;}
+.sister-link.sl-hm .sl-mono{background:#2A2110;border-color:#F0B429;color:#F0B429;}
+.sister-link.sl-hm .sl-arr{color:#F0B429;}
+.sister-link.sl-hm:hover,.sister-link.sl-hm:focus-visible{border-color:#F0B429;background:rgba(240,180,41,.08);}
+/* 링크가 두 개라 로고와 겹치지 않게: 900px 미만은 원형 머리글자, 420px 이하는 세로로 쌓기 */
+@media (max-width:899px){
+  .sister-link{padding:4px 8px;min-height:30px;min-width:30px;justify-content:center;gap:2px;}
   .sister-link .sl-txt{display:none;}
   .sister-link .sl-mono{display:inline-block;}
 }
-@media (max-width:420px){ .sister-link .sl-arr{display:none;} .sister-link{padding:4px 7px;} }
+@media (max-width:599px){
+  .sister-links{right:-14px;gap:4px;}
+}
+@media (max-width:420px){ .sister-link .sl-arr{display:none;} .sister-link{padding:4px 7px;min-height:28px;min-width:28px;} .sister-links{flex-direction:column;gap:2px;} }
 
 /* ═══ GEOMAP 전체 화면 패널 ═══ */
 .gm-ov{position:fixed;inset:0;z-index:3000;background:#000;display:flex;flex-direction:column;}
@@ -306,6 +316,8 @@ body{
 .gm-back:hover,.gm-back:focus-visible{border-color:#F0B429;color:#F0B429;outline:none;}
 .gm-title{font-size:13px;font-weight:800;letter-spacing:.14em;color:#C9D1D9;}
 .gm-title b{color:#2EE59D;}
+.gm-ov.gm-hm .gm-title b{color:#F0B429;}
+.gm-ov.gm-hm .gm-ext:hover{color:#F0B429;}
 .gm-ext{justify-self:end;font-size:11px;color:#8B949E;text-decoration:none;padding:5px 8px;min-height:32px;display:inline-flex;align-items:center;}
 .gm-ext:hover{color:#2EE59D;}
 .gm-body{position:relative;flex:1;min-height:0;}
@@ -1125,10 +1137,17 @@ body{
 <div class="hdr" style="position:relative;">
   <div class="logo" style="position:absolute;left:50%;transform:translateX(-50%);cursor:pointer;" onclick="goTab(0,document.querySelector('.tab-btn'))"><span style="color:#F0B429;">M</span>ACRO<b><span style="color:#F0B429;">M</span>ONITOR</b></div>
   <!-- 자매 사이트 GEOMAP(지정학 분석 지도) — 헤더 오른쪽. 그쪽 로고처럼 G·M 초록, 좁은 화면은 'G' 모노그램만 -->
-  <a class="sister-link" href="https://geomap.zbbg.kr" target="_blank" rel="noopener" onclick="return openGeomap(event)"
-     title="GEOMAP — 지정학 분석 지도 (34개국 · 관계선 · 공급망, 새 탭)" aria-label="GEOMAP 지정학 분석 지도 열기 (새 탭)">
-    <span class="sl-mono" aria-hidden="true">G</span><span class="sl-txt"><b>G</b>EO<b>M</b>AP</span><span class="sl-arr" aria-hidden="true">↗</span>
-  </a>
+  <!-- 자매 사이트 HEATMAP(테마별 시총·실제 자금 흐름) — GEOMAP과 같은 방식(일반 클릭 = 앱 안 전체 화면, Cmd/Ctrl = 새 탭) -->
+  <div class="sister-links">
+    <a class="sister-link sl-hm" href="https://heatmap.zbbg.kr" target="_blank" rel="noopener" onclick="return openHeatmap(event)"
+       title="HEATMAP — 테마별 시총 트리맵 · 스마트머니 자금 흐름 (새 탭)" aria-label="HEATMAP 자금 흐름 히트맵 열기 (새 탭)">
+      <span class="sl-mono" aria-hidden="true">H</span><span class="sl-txt"><b>H</b>EATMAP</span><span class="sl-arr" aria-hidden="true">↗</span>
+    </a>
+    <a class="sister-link sl-gm" href="https://geomap.zbbg.kr" target="_blank" rel="noopener" onclick="return openGeomap(event)"
+       title="GEOMAP — 지정학 분석 지도 (34개국 · 관계선 · 공급망, 새 탭)" aria-label="GEOMAP 지정학 분석 지도 열기 (새 탭)">
+      <span class="sl-mono" aria-hidden="true">G</span><span class="sl-txt"><b>G</b>EO<b>M</b>AP</span><span class="sl-arr" aria-hidden="true">↗</span>
+    </a>
+  </div>
 </div>
 
 <!-- ═══════ GEOMAP 전체 화면 패널 — 홈 화면 웹앱(특히 아이폰)에서 앱을 벗어나지 않고 오가도록 ═══════
@@ -1140,6 +1159,15 @@ body{
     <a class="gm-ext" href="https://geomap.zbbg.kr" target="_blank" rel="noopener" title="새 창(Safari)에서 열기">새 창 ↗</a>
   </div>
   <div class="gm-body"><div class="gm-loading">GEOMAP 불러오는 중…</div></div>
+</div>
+<!-- HEATMAP 전체 화면 패널 — GEOMAP 패널과 같은 구조. HEATMAP(next.config.ts)이 frame-ancestors로 macromonitor.zbbg.kr만 허용 -->
+<div id="heatmap-overlay" class="gm-ov gm-hm" hidden role="dialog" aria-modal="true" aria-label="HEATMAP 자금 흐름 히트맵">
+  <div class="gm-bar">
+    <button type="button" class="gm-back" onclick="closeHeatmap()" aria-label="MacroMonitor로 돌아가기">‹ <span>MacroMonitor</span></button>
+    <div class="gm-title"><b>H</b>EATMAP</div>
+    <a class="gm-ext" href="https://heatmap.zbbg.kr" target="_blank" rel="noopener" title="새 창(Safari)에서 열기">새 창 ↗</a>
+  </div>
+  <div class="gm-body"><div class="gm-loading">HEATMAP 불러오는 중…</div></div>
 </div>
 
 <!-- ═══════ SUB HEADER (비활성) ═══════ -->
@@ -11973,49 +12001,65 @@ window.closeOtherPanels = (except) => {
   [['news','hdr-news-btn'], ['auction','hdr-auction-btn'], ['cal','hdr-cal-btn'], ['tower','hdr-tower-btn']]
     .forEach(([k, id]) => { if (k !== except) setPanelBtnActive(id, false); });
 };
-// Esc → 열린 패널 닫기 (GEOMAP 패널이 열려 있으면 그것부터)
+// Esc → 열린 패널 닫기 (자매 사이트 패널이 열려 있으면 그것부터)
 document.addEventListener('keydown', e => {
   if (e.key !== 'Escape' && e.key !== 'Esc') return;
-  if (_geomapOpen) closeGeomap(); else window.closeOtherPanels();
+  if (_sisterOpen) closeSister(_sisterOpen); else window.closeOtherPanels();
 });
 
-// ── GEOMAP 패널: 헤더 링크 일반 클릭 → 앱 안 전체 화면 (Cmd/Ctrl/가운데 클릭은 브라우저 기본 = 새 탭)
-// 안드로이드 뒤로가기·브라우저 뒤로가기로도 닫히도록 history 항목 하나를 쌓는다
-let _geomapOpen = false;
-function openGeomap(e) {
+// ── 자매 사이트 패널(GEOMAP · HEATMAP): 헤더 링크 일반 클릭 → 앱 안 전체 화면 (Cmd/Ctrl/가운데 클릭은 브라우저 기본 = 새 탭)
+// 안드로이드 뒤로가기·브라우저 뒤로가기로도 닫히도록 history 항목 하나를 쌓는다. iframe은 처음 열 때만 불러오고 닫아도 유지
+const SISTERS = {
+  geomap:  { url: 'https://geomap.zbbg.kr/',  overlay: 'geomap-overlay',  link: '.sister-link.sl-gm', title: 'GEOMAP 지정학 분석 지도' },
+  heatmap: { url: 'https://heatmap.zbbg.kr/', overlay: 'heatmap-overlay', link: '.sister-link.sl-hm', title: 'HEATMAP 자금 흐름 히트맵' },
+};
+let _sisterOpen = null;
+function openSister(e, key) {
   if (e && (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1)) return true;
-  const ov = document.getElementById('geomap-overlay');
+  const cfg = SISTERS[key];
+  const ov = cfg && document.getElementById(cfg.overlay);
   if (!ov) return true;
   window.closeOtherPanels();
+  if (_sisterOpen && _sisterOpen !== key) closeSister(_sisterOpen, true);
   const body = ov.querySelector('.gm-body');
   if (!body.querySelector('iframe')) {
     const f = document.createElement('iframe');
-    f.src = 'https://geomap.zbbg.kr/';
-    f.title = 'GEOMAP 지정학 분석 지도';
+    f.src = cfg.url;
+    f.title = cfg.title;
     f.allow = 'fullscreen';
     f.referrerPolicy = 'strict-origin-when-cross-origin';
     f.addEventListener('load', () => { const l = body.querySelector('.gm-loading'); if (l) l.remove(); });
     body.appendChild(f);
   }
   ov.hidden = false;
-  _geomapOpen = true;
+  const wasOpen = !!_sisterOpen;
+  _sisterOpen = key;
   document.documentElement.style.overflow = 'hidden';
-  try { history.pushState({ geomap: 1 }, ''); } catch (_) {}
+  if (!wasOpen) { try { history.pushState({ sister: key }, ''); } catch (_) {} }
   ov.querySelector('.gm-back')?.focus();
   return false;
 }
-function closeGeomap(fromPop) {
-  const ov = document.getElementById('geomap-overlay');
-  if (!ov || !_geomapOpen) return;
+function closeSister(key, fromPop) {
+  const cfg = SISTERS[key];
+  const ov = cfg && document.getElementById(cfg.overlay);
+  if (!ov || _sisterOpen !== key) return;
   ov.hidden = true;
-  _geomapOpen = false;
+  _sisterOpen = null;
   document.documentElement.style.overflow = '';
-  if (!fromPop && history.state?.geomap) { try { history.back(); } catch (_) {} }
-  document.querySelector('.sister-link')?.focus();
+  if (!fromPop && history.state?.sister) { try { history.back(); } catch (_) {} }
+  document.querySelector(cfg.link)?.focus();
 }
-window.addEventListener('popstate', () => { if (_geomapOpen) closeGeomap(true); });
+window.addEventListener('popstate', () => { if (_sisterOpen) closeSister(_sisterOpen, true); });
+function openGeomap(e)  { return openSister(e, 'geomap'); }
+function closeGeomap(p) { closeSister('geomap', p); }
+function openHeatmap(e) { return openSister(e, 'heatmap'); }
+function closeHeatmap(p){ closeSister('heatmap', p); }
+window.openSister = openSister;
+window.closeSister = closeSister;
 window.openGeomap = openGeomap;
 window.closeGeomap = closeGeomap;
+window.openHeatmap = openHeatmap;
+window.closeHeatmap = closeHeatmap;
 // 페이지 로드 4~5초 뒤 네 패널 데이터를 가볍게 확인 → 처음 온 방문자도 LED가 실제 상태를 보여줌
 // (경매는 N 뱃지 판단 겸 전체 로드, 캘린더·유동성은 sharedFetch라 패널을 열면 같은 응답 재사용)
 window.addEventListener('load', () => {
