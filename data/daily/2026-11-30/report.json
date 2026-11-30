@@ -1124,5 +1124,5 @@
  ],
  "verified_at": "2026-11-30T21:43:00+00:00",
  "draft_hash": "7ed690641d2d64afc52ed80ba7b5341d88a826085b660812930f1914c86e45a5",
- "telegram_sent": false
+ "telegram_sent": true
 }
