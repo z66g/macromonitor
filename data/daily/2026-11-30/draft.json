@@ -1,0 +1,187 @@
+{
+ "session": "2026-11-30",
+ "headline": "AI 반등은 이어졌지만 폭은 좁아졌다, 월말 레포 압박은 SRF가 받아냈다",
+ "regime": {
+  "label": "transition",
+  "one_liner": "S&P 500이 5일 {{market.SPY.chg_5d|+}}%({{market.SPY.z_5d}}σ)로 튀었지만 아직 200일선 아래({{market.SPY.vs_200dma_pct}}%), 순유동성은 4주 평균 아래. 위험 선호는 살아났고 바닥 확인은 아직인 전환 국면."
+ },
+ "yesterday_check": [
+  {
+   "point": "은 40달러 재하회",
+   "outcome": "은 {{market.SILVER.close}} — 미충족, 5일 {{market.SILVER.chg_5d|+}}%로 반등 유지",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 40,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "10년물 5.0% 돌파와 S&P 500 하락 동반",
+   "outcome": "10년물 {{market.US10Y.close}}%, S&P 500 {{market.SPY.chg_1d|+}}% — 미충족",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 5.0,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "SRF 50B 이상 또는 SOFR−IORB 10bp 이상",
+   "outcome": "SRF {{plumbing.srf.accepted_b}}B, SOFR−IORB {{plumbing.sofr_minus_iorb_bp}}bp — 기준 미달이지만 직전보다 커졌다",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 50,
+     "threshold": true
+    },
+    {
+     "value": 10,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "VIX 28 재돌파와 QQQ 630 하회",
+   "outcome": "VIX {{market.VIX.close}}, QQQ {{market.QQQ.close}} — 미충족, 반대 방향",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 28,
+     "threshold": true
+    },
+    {
+     "value": 630,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "5일 랠리의 둘째 날은 AI 대형주만 올렸다",
+   "anomaly_keys": [
+    "RSP",
+    "SPY",
+    "IWM",
+    "QQQ",
+    "QQQ/RSP"
+   ],
+   "body": "5일 누적 QQQ {{market.QQQ.chg_5d|+}}%, 러셀2000 {{market.IWM.chg_5d|+}}%, 동일가중 {{market.RSP.chg_5d|+}}%({{market.RSP.z_5d}}σ). 그런데 이날은 QQQ {{market.QQQ.chg_1d|+}}%, 동일가중 {{market.RSP.chg_1d|+}}%, 러셀2000 {{market.IWM.chg_1d|+}}%. 메모리·반도체·사이버보안과 상장한 앤트로픽(약 10%)이 끌었고 하락 종목이 더 많았다(보도). 11월 AI 매도로 비중이 줄었던 대형 기술주를 월말에 되사는 커버링·리밸런싱으로 본다. VIX {{market.VIX.chg_1d|+}}%로 변동성 매도도 돌아왔다. QQQ는 50일선 아래 {{market.QQQ.vs_50dma_pct}}%라 추세 복귀는 아니다. 무효화: 동일가중이 50일선 위를 지키며 기술주와 함께 오르면 폭 넓은 회복으로 바꿔 본다.",
+   "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
+    "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+    "https://api.finexus.net/api/news/earnings/130692/html"
+   ],
+   "cited_numbers": [
+    {
+     "value": 10,
+     "source": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+    }
+   ]
+  },
+  {
+   "title": "인상 확신이 앞단과 달러를 올리고 장기물은 눌렀다",
+   "anomaly_keys": [
+    "DXY",
+    "US3M"
+   ],
+   "body": "시카고 PMI 57.4가 예상 55.1을 넘자 2년물이 6bp 올랐고(보도) 12월 인상은 거의 확정으로 가격됐다. 3개월물 {{market.US3M.close}}%로 1년 최고권, 달러인덱스 {{market.DXY.close}}로 52주 신고가. 반면 30년물 {{market.US30Y.chg_1d|+}}bp, 10년물 {{market.US10Y.chg_1d|+}}bp로 장기물은 내렸다(팩트시트 기준, 장중 보도와 차이 있음). 채권은 인상을 성장 둔화의 대가로 읽는 평탄화다. 달러 강세에 금은 3,700달러 부근에서 밀렸다(보도). 무효화: 장기물이 앞단을 따라 오르며 10년물이 5%를 넘으면 인플레 기간 프리미엄으로 바꿔 본다.",
+   "sources": [
+    "https://www.financialmarkets.com/article/two-year-treasury-yields-climb-after-a-chicago-beat-and-a-dallas-slump-and-the-d",
+    "https://247wallst.com/investing/2026/11/30/bond-buyers-are-pulling-the-10-year-treasury-yield-lower-even-as-the-fed-gets-ready-to-hike/",
+    "https://fxstreet.com/news/gold-retreats-from-3-700-as-us-dollar-hits-20-month-high-202611301831"
+   ],
+   "cited_numbers": [
+    {
+     "value": 57.4,
+     "source": "https://www.financialmarkets.com/article/two-year-treasury-yields-climb-after-a-chicago-beat-and-a-dallas-slump-and-the-d"
+    },
+    {
+     "value": 55.1,
+     "source": "https://www.financialmarkets.com/article/two-year-treasury-yields-climb-after-a-chicago-beat-and-a-dallas-slump-and-the-d"
+    },
+    {
+     "value": 6,
+     "source": "https://www.financialmarkets.com/article/two-year-treasury-yields-climb-after-a-chicago-beat-and-a-dallas-slump-and-the-d"
+    },
+    {
+     "value": 3700,
+     "source": "https://fxstreet.com/news/gold-retreats-from-3-700-as-us-dollar-hits-20-month-high-202611301831"
+    },
+    {
+     "value": 5,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "월말 지준 부족, SRF 이용이 더 늘었다",
+   "anomaly_keys": [
+    "SOFR-IORB",
+    "SRF"
+   ],
+   "body": "SOFR가 IORB 위 {{plumbing.sofr_minus_iorb_bp}}bp, SRF {{plumbing.srf.accepted_b}}B 이용으로 금요일보다 둘 다 커졌다. 역레포 {{plumbing.on_rrp_b}}B로 완충이 없고 TGA {{plumbing.tga_b}}B. 월말 국채 결제와 연말 앞 딜러 대차대조표 축소가 겹친 것으로 추정한다(확인된 촉매 없음). SRF가 상한 역할을 해 SOFR 급등은 막혔다. 무효화: 12월 초 결제 뒤 SRF 이용이 0으로 돌아가면 월말 일회성, 이어지면 구조적 지준 부족으로 본다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "skipped_anomalies": [
+  {
+   "key": "BTC",
+   "reason": "52주 저점 근접. 주말 RSA 해독 소문은 확인된 근거가 없고(보도) 순유출 원인도 출처마다 엇갈려 원인 해석 보류"
+  }
+ ],
+ "plumbing": {
+  "body": "순유동성 {{plumbing.net_liquidity_b}}B는 4주 평균({{plumbing.nl_4w_avg_b}}B) 아래. 주식 반등을 유동성이 받치는 그림은 아니다. 신용은 IG OAS {{plumbing.ig_oas.current}}%, CCC 이하 {{plumbing.ccc_oas.current}}%로 소폭 좁혀졌지만 HYG 1년 분위 {{market.HYG.pctile_1y|r0}}로 하단 회복은 없다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "SPY",
+   "body": "S&P 500이 200일선 아래일 때 5일 급등한 경우 {{analogs.SPY.n|r0}}번(표본 적음). 20일 뒤 상승 비율 {{analogs.SPY.forward.SPY.20d.pct_positive|r0}}%, 중앙값 {{analogs.SPY.forward.SPY.20d.median|+}}%, 하위 10% {{analogs.SPY.forward.SPY.20d.p10}}%. 5일 뒤 중앙값은 {{analogs.SPY.forward.SPY.5d.median|+}}%로 단기 되밀림이 흔했고, 5일 대기 후 진입이 중앙값 {{analogs.SPY.responses.SPY.wait5_then_add_20d.median|+}}%로 가장 나았다. 보유 시 최대 역행 하위 10%는 {{analogs.SPY.responses.SPY.max_adverse_20d.p10}}%. 2019-01-02는 연준 선회가 뒤따라 20일 {{analogs.SPY.closest.3.spy_20d|+}}%, 2022-03-18은 인상 사이클 초입이라 {{analogs.SPY.closest.5.spy_20d|+}}%. 연준이 인상을 앞둔 지금은 2022년 쪽에 가깝다.",
+   "sources": [],
+   "cited_numbers": []
+  },
+  {
+   "asset": "DXY",
+   "body": "200일선 아래 국면의 달러 52주 신고가 {{analogs.DXY.n|r0}}번, 대표 사례가 모두 2022년 인상기다. 5일 뒤 달러 상승 비율 {{analogs.DXY.forward.DXY.5d.pct_positive|r0}}%로 신고가 직후엔 쉬어 가는 경우가 많았다. S&P 500 20일 중앙값 {{analogs.DXY.forward.SPY.20d.median|+}}%지만 하위 10%는 {{analogs.DXY.forward.SPY.20d.p10}}%로 꼬리가 두껍다. 지금은 2022년과 달리 장기물이 내리고 있어 달러 강세가 금리 공포보다 상대 성장 쪽이다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "통신 {{sector_rank.0.chg_1d|+}}%, 기술 {{sector_rank.1.chg_1d|+}}%가 이끌고 필수소비재 {{sector_rank.10.chg_1d|+}}%, 부동산 {{sector_rank.9.chg_1d|+}}%가 꼴찌. 필수소비재는 1년 분위 {{market.XLP.pctile_1y|r0}}로 11월 내내 쏠렸던 방어 피난처라, 이날 돈은 그곳을 덜어 기술주로 옮겼다. 금융 {{market.XLF.chg_1d|+}}%는 평탄화의 영향으로 본다.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "12/2~3 결제 뒤에도 SRF 이용 20B 이상 지속(현재 {{plumbing.srf.accepted_b}}B)",
+   "implication": "월말 일회성이 아닌 구조적 지준 부족 — 연준의 단기물 매입·QT 논의 압력"
+  },
+  {
+   "condition": "동일가중 RSP 50일선 하회(현재 {{market.RSP.vs_50dma_pct|+}}%)와 QQQ 상승 동반",
+   "implication": "반등이 소수 대형주로 더 좁아진다 — 지수와 체감의 괴리 확대"
+  },
+  {
+   "condition": "10년물 5.0% 돌파(현재 {{market.US10Y.close}}%)를 30년물이 주도",
+   "implication": "평탄화 해석 폐기 — 기간 프리미엄 재평가로 주식·채권 동반 약세 위험"
+  },
+  {
+   "condition": "12/1 ISM 제조업 50 상회 뒤 2년물 추가 상승",
+   "implication": "1월 추가 인상 베팅 확대 — 달러 강세와 금·비트코인 압박 지속"
+  },
+  {
+   "condition": "12/4 고용보고서 뒤 S&P 500 200일선 회복(현재 {{market.SPY.vs_200dma_pct}}%)",
+   "implication": "전환 국면에서 위험 선호로 판정 이동"
+  }
+ ],
+ "risks": [
+  "ISM·고용이 강하면 1월 추가 인상까지 가격되며 기술주 반등과 장기물 랠리가 함께 되돌려질 수 있다",
+  "암호 해독 소문(미확인 보도)이 다시 돌면 52주 저점의 비트코인이 위험자산 심리 전반을 흔들 수 있다"
+ ],
+ "written_at": "2026-11-30T21:42:47+00:00",
+ "model": "claude-opus-5-5"
+}
