@@ -282,11 +282,16 @@ body{
   padding:5px 10px;min-height:30px;border:0.5px solid #30363D;border-radius:999px;background:rgba(22,27,34,.6);
   color:#8B949E;font-size:11px;font-weight:600;text-decoration:none;letter-spacing:.02em;transition:color .2s,border-color .2s,background .2s;}
 .sister-link:hover,.sister-link:focus-visible{color:#E6EDF3;border-color:#58A6FF;background:rgba(88,166,255,.08);outline:none;}
-.sister-link .sl-ico{font-size:13px;line-height:1;}
-.sister-link .sl-arr{font-size:10px;color:#58A6FF;}
+.sister-link .sl-txt{font-weight:800;letter-spacing:.12em;color:#C9D1D9;}
+.sister-link .sl-txt b{color:#2EE59D;font-weight:800;}
+.sister-link .sl-mono{display:none;width:18px;height:18px;border-radius:50%;background:#0E2A1E;border:1px solid #2EE59D;color:#2EE59D;
+  font-size:11px;font-weight:900;line-height:16px;text-align:center;}
+.sister-link .sl-arr{font-size:10px;color:#2EE59D;}
+.sister-link:hover,.sister-link:focus-visible{border-color:#2EE59D;background:rgba(46,229,157,.08);}
 @media (max-width:599px){
   .sister-link{right:-14px;padding:4px 8px;min-height:30px;min-width:30px;justify-content:center;gap:2px;}
   .sister-link .sl-txt{display:none;}
+  .sister-link .sl-mono{display:inline-block;}
 }
 @media (max-width:420px){ .sister-link .sl-arr{display:none;} .sister-link{padding:4px 7px;} }
 
@@ -1101,9 +1106,10 @@ body{
 <!-- ═══════ HEADER ═══════ -->
 <div class="hdr" style="position:relative;">
   <div class="logo" style="position:absolute;left:50%;transform:translateX(-50%);cursor:pointer;" onclick="goTab(0,document.querySelector('.tab-btn'))"><span style="color:#F0B429;">M</span>ACRO<b><span style="color:#F0B429;">M</span>ONITOR</b></div>
-  <!-- 자매 사이트 GeoMap — 헤더 오른쪽 (모든 화면 같은 자리, 좁으면 아이콘만) -->
-  <a class="sister-link" href="https://geomap.zbbg.kr" target="_blank" rel="noopener" title="GeoMap 열기 (새 탭)" aria-label="GeoMap 사이트 열기 (새 탭)">
-    <span class="sl-ico" aria-hidden="true">🌐</span><span class="sl-txt">GeoMap</span><span class="sl-arr" aria-hidden="true">↗</span>
+  <!-- 자매 사이트 GEOMAP(지정학 분석 지도) — 헤더 오른쪽. 그쪽 로고처럼 G·M 초록, 좁은 화면은 'G' 모노그램만 -->
+  <a class="sister-link" href="https://geomap.zbbg.kr" target="_blank" rel="noopener"
+     title="GEOMAP — 지정학 분석 지도 (34개국 · 관계선 · 공급망, 새 탭)" aria-label="GEOMAP 지정학 분석 지도 열기 (새 탭)">
+    <span class="sl-mono" aria-hidden="true">G</span><span class="sl-txt"><b>G</b>EO<b>M</b>AP</span><span class="sl-arr" aria-hidden="true">↗</span>
   </a>
 </div>
 
