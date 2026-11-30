@@ -1,6 +1,6 @@
 # 작업 인계 노트 (새 세션 시작용)
 
-마지막 갱신: 2026-11-14 (뉴스 브리핑 텔레그램 개편) · 구조·원칙은 [CLAUDE.md](../CLAUDE.md)가 기준이고, 이 파일은 **무엇을 왜 바꿨는지와 지금 열려 있는 일**만 적는다.
+마지막 갱신: 2026-11-30 (밸브 배관·텔레그램 인포그래픽·ICI 수집·GEOMAP 연동) · 구조·원칙은 [CLAUDE.md](../CLAUDE.md)가 기준이고, 이 파일은 **무엇을 왜 바꿨는지와 지금 열려 있는 일**만 적는다.
 
 ## 새 세션에서 시작하는 법
 1. `~/macromonitor`에서 새 세션을 연다 → CLAUDE.md는 자동으로 읽힌다.
@@ -121,6 +121,16 @@ Opus 5.5 작성, **과거 유사 국면과 그때 대응별 결과 제공**, **�
 - 생성 워크플로에 발송 25분 전 schedule(`35 20,11 * * *`) 추가 — cron-job.org 3시간 주기와 별개.
 - 배포 직후 KV의 기존 다이제스트(옛 형식)는 발송 대상에서 빠짐 → 다음 생성부터 새 형식.
 
+## 2026-11-17 ~ 11-30 작업
+- **T0 금융 배관 → 밸브 배관**(`pipeViz` 캔버스): 개도·하류 유량·물결·배압, 압력계는 구간 자체 압력. 상세는 한 번에 하나, 분기관 연결. 로딩 화면도 배관 모양(모든 탭 공통 `.tl`).
+- **텔레그램 인포그래픽화**: 주간 유동성(`h41_weekly.py`), 데일리 시황(`daily_infographic.py`), 국채경매(`auction_infographic.py`) — 모두 `render_png.mjs`(Playwright+Noto CJK), 실패 시 기존 텍스트.
+  뉴스 브리핑은 텍스트 유지하되 가독성 개편(번호·굵은 제목·출처 링크·50자 '자산·방향 · 이유').
+- **ICI MMF 수집 교체**: ici.org가 브라우저 흉내 UA를 403으로 막음(봇 UA는 허용) → 공식 엑셀을 Actions(`fetch-ici.yml`)가 받아 KV. 누락 13주 복구(11/29).
+- **신선도 휴장일 반영**: 사이트 영업일 계산에서 NYSE·채권시장 휴일 제외(`US_DATA_HOLIDAYS`, 다음 해분 연말 전 추가).
+- **자매 사이트 GEOMAP**(geomap.zbbg.kr, 레포 z66g/geomap, Vercel): MacroMonitor 헤더 버튼 → 앱 안 전체 화면 패널(iframe). GEOMAP은 `vercel.json` CSP `frame-ancestors`로 MacroMonitor만 허용,
+  JS iframe 탈출 코드는 부모가 macromonitor면 건너뜀(아이폰 홈 화면 앱에서 인앱 브라우저 겹침·'오프라인' 표시 원인이었음). GEOMAP 헤더 왼쪽엔 MacroMonitor 버튼(앱 안에선 숨김).
+- 클라우드 세션 기본 환경에 `geomap.zbbg.kr`·`macromonitor.zbbg.kr` 허용 추가(직접 접속 확인용).
+
 ## 열려 있는 일 / 지켜볼 것
 - [x] [이슈 #1](https://github.com/z66g/macromonitor/issues/1) (health): 11/13 03:02Z 배포 실패(이미 수정됨)가 24h 창에 남아 warn 유지 → `c_actions`가 이후 성공으로 복구된 실패를 제외하도록 수정(`fabb38c`), 07:43Z 수동 점검 ok로 자동 종료 확인.
 - [ ] 헬스체크 진단 에이전트(23:30 UTC)는 아직 이상 상황에서 실행된 적 없음 — 첫 warn/fail 때 `diagnosis`가 이슈에 붙는지 확인.
@@ -128,6 +138,9 @@ Opus 5.5 작성, **과거 유사 국면과 그때 대응별 결과 제공**, **�
 - [ ] 시세 스냅샷 배포 후: `/market`에 33종목이 차는지(최초 방문 시 백그라운드 생성 → 다음 :15/:25/:45/:55 cron),
   Worker 로그에 `market` 오류·'Too many subrequests' 없는지, 다음 날 헬스체크 '시세 스냅샷' ok인지.
 - [ ] 뉴스 브리핑 개편 첫 발송(배포 후 첫 06:00/21:00 KST): 5~8건·분야 묶음·링크 정상인지, Actions 로그의 '제외' 사유가 과하지 않은지(숫자 검증이 너무 엄격하면 완화).
+- [ ] 인포그래픽 첫 실제 발송 확인: 데일리(다음 리포트) · 경매(다음 이표채) · 주간 유동성(12/4 금 07:13 KST). 실패하면 텍스트로 나감 — Actions 로그 '인포그래픽 실패' 확인.
+- [ ] ICI: 다음 발표(12/3~4) 때 `fetch-ici.yml` 예약 실행이 새 주차를 넣는지. 필요하면 cron-job.org에 `fetch-ici` dispatch 추가.
+- [ ] `US_DATA_HOLIDAYS`(index.html)·`NYSE_HOLIDAYS`(daily_common.py)에 2028년분 2027년 말까지 추가.
 - [ ] FOMC 하드코딩은 2027년까지 — 2027 하반기에 2028 일정 추가(헬스체크가 60일 전 경고).
 
 ## 사용자가 정한 것 (바꾸기 전에 물어볼 것)
