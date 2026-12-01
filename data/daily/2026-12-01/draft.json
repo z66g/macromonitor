@@ -1,0 +1,174 @@
+{
+ "session": "2026-12-01",
+ "headline": "강한 구인 지표에 금리가 몸통부터 뛰었지만, 주식은 성장 신호로 읽고 기술주를 샀다",
+ "regime": {
+  "label": "transition",
+  "one_liner": "S&P 500이 200일선 위(+{{market.SPY.vs_200dma_pct}}%)로 올라섰고 VIX는 {{market.VIX.close}}로 내려왔지만, 10년물이 {{market.US10Y.close|r2}}%로 다시 올라섰고 순유동성은 4주 평균 아래다. 위험 선호 쪽으로 기운 전환 국면."
+ },
+ "yesterday_check": [
+  {
+   "point": "12/1 ISM 제조업 50 상회 뒤 2년물 추가 상승",
+   "outcome": "ISM {{events.econ_results.0.metrics.pmi.actual}}, 2년물 약 10bp 상승(보도) — 적중",
+   "hit": true,
+   "cited_numbers": [
+    {
+     "value": 50,
+     "threshold": true
+    },
+    {
+     "value": 10,
+     "source": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+    }
+   ]
+  },
+  {
+   "point": "10년물 5.0% 돌파를 30년물이 주도",
+   "outcome": "10년물 {{market.US10Y.close|r2}}%로 돌파했지만 30년물 {{market.US30Y.chg_1d|+}}bp로 10년물 {{market.US10Y.chg_1d|+}}bp보다 작았다 — 주도는 5년물 부근 몸통, 절반만 적중",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 5.0,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "동일가중 RSP 50일선 하회와 QQQ 상승 동반",
+   "outcome": "QQQ {{market.QQQ.chg_1d|+}}%였지만 RSP는 50일선 위 {{market.RSP.vs_50dma_pct|+}}% — 미충족",
+   "hit": false
+  },
+  {
+   "point": "12/2~3 결제 뒤에도 SRF 20B 이상 지속",
+   "outcome": "12/1 SRF {{plumbing.srf.accepted_b}}B — 결제일 전이라 판정 보류",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 20,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "구인 서프라이즈가 인상 경로를 다시 가격했다",
+   "anomaly_keys": [
+    "TLT",
+    "LQD",
+    "US3M",
+    "US5Y",
+    "US10Y",
+    "US30Y",
+    "CCC OAS"
+   ],
+   "body": "10월 구인 {{events.econ_results.1.metrics.openings.actual}}K가 예상 {{events.econ_results.1.metrics.openings.forecast}}K를 크게 넘고 ISM도 예상을 웃돌자 5·10년물 {{market.US10Y.chg_1d|+}}bp, 3개월물 {{market.US3M.chg_1d|+}}bp(1년 최고). 10년물은 11/19 이후 처음 5% 위(보도). 12/9 인상은 기정사실이고 50bp 확률도 11.1%로 올랐다(보도). 인상 경로 재가격이다: MOVE {{market.MOVE.chg_1d|+}}%로 오히려 내려 질서가 있었다. LQD {{market.LQD.chg_1d|+}}%도 IG OAS 축소·CCC {{plumbing.ccc_oas.delta|bp}}bp와 함께라 신용이 아닌 듀레이션 손실. 무효화: MOVE가 100을 넘으며 30년물이 몸통보다 더 오르면 기간 프리미엄 공포로 바꿔 본다.",
+   "sources": [
+    "https://www.benzinga.com/markets/bonds/26/12/63774130/10-year-treasury-yield-breaks-5-percent-again-stocks-rally-growth",
+    "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/",
+    "https://finimize.com/content/hot-us-data-sent-treasury-yields-higher-and-ai-got-a-bid"
+   ],
+   "cited_numbers": [
+    {
+     "value": 11.1,
+     "source": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+    },
+    {
+     "value": 50,
+     "source": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+    },
+    {
+     "value": 5,
+     "source": "https://www.benzinga.com/markets/bonds/26/12/63774130/10-year-treasury-yield-breaks-5-percent-again-stocks-rally-growth"
+    },
+    {
+     "value": 100,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "금리 상승과 주식 상승이 함께 — 좋은 뉴스가 좋은 뉴스인 날",
+   "anomaly_keys": [
+    "VIX"
+   ],
+   "body": "금리가 뛰었는데 QQQ {{market.QQQ.chg_1d|+}}%, 기술 {{sector_rank.0.chg_1d|+}}%, VIX {{market.VIX.close}}({{market.VIX.chg_1d|+}}%). 11월 기술주 매도 뒤 줄였던 비중을 성장 데이터를 근거로 되사는 흐름(보도). 반면 동일가중 {{market.RSP.chg_1d|+}}%, 헬스케어 {{market.XLV.chg_1d|+}}%로 방어주에서 돈이 빠졌다. 시장은 금리 수준보다 이익 성장을 더 크게 본다. 무효화: 금요일 고용 뒤 금리가 더 오르는데 QQQ가 내리면 금리가 다시 가격을 지배하는 국면으로 본다.",
+   "sources": [
+    "https://www.benzinga.com/markets/bonds/26/12/63774130/10-year-treasury-yield-breaks-5-percent-again-stocks-rally-growth",
+    "https://finance.yahoo.com/markets/stocks/articles/us-10-yield-rises-past-145401381.html",
+    "https://finimize.com/content/hot-us-data-sent-treasury-yields-higher-and-ai-got-a-bid"
+   ],
+   "cited_numbers": []
+  },
+  {
+   "title": "월초에도 남은 레포 압박, 유가는 호르무즈 위험을 다시 붙였다",
+   "anomaly_keys": [
+    "SOFR-IORB",
+    "SRF"
+   ],
+   "body": "SOFR가 IORB 위 {{plumbing.sofr_minus_iorb_bp|r0}}bp(11/30 월말 기준), 월이 바뀐 12/1에도 SRF {{plumbing.srf.accepted_b}}B가 쓰였다. 월말 이틀 SRF 이용은 약 65B로 2025년 말 이후 최대(보도). 한편 WTI {{market.WTI.chg_1d|+}}%는 혁명수비대의 유조선 3척 기뢰 피격 주장과 후티의 사우디 공격 때문(보도)이고, 11월 급락 뒤 숏 커버가 겹쳤다고 본다. 무효화: 12/3 이후 SRF가 0으로 돌아가면 월말 일회성.",
+   "sources": [
+    "https://krro.com/2026/11/30/us-banks-tap-fed-repo-facility-for-65-billion-as-month-end-funding-pressure-weighs/",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz",
+    "https://www.ttnews.com/articles/oil-prices-surplus-warnings",
+    "https://energynow.com/2026/12/oil-prices-rebound-on-middle-east-shipping-threats-after-wti-and-brent-suffer-steep-november-losses/"
+   ],
+   "cited_numbers": [
+    {
+     "value": 65,
+     "source": "https://krro.com/2026/11/30/us-banks-tap-fed-repo-facility-for-65-billion-as-month-end-funding-pressure-weighs/"
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [],
+ "plumbing": {
+  "body": "순유동성 {{plumbing.net_liquidity_b|r0}}B는 4주 평균 {{plumbing.nl_4w_avg_b|r0}}B 아래, TGA {{plumbing.tga_b}}B, 역레포 {{plumbing.on_rrp_b}}B로 완충이 없다. 레포 수축 국면의 SRF 이용이 유일한 경고등. 신용은 IG OAS {{plumbing.ig_oas.current}}%, CCC 이하 {{plumbing.ccc_oas.current}}%로 좁혀져 주식 반등과 같은 방향이다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "TLT",
+   "body": "S&P 500 200일선 위 국면에서 TLT가 하루 급락한 경우 {{analogs.TLT.n|r0}}번. 20일 뒤 TLT 상승 비율 {{analogs.TLT.forward.TLT.20d.pct_positive|r0}}%, 중앙값 {{analogs.TLT.forward.TLT.20d.median|+}}%로 방향성이 없고, 보유 시 최대 역행 하위 10% {{analogs.TLT.responses.TLT.max_adverse_20d.p10}}%. 2020-11-09(백신 발표, 금리·주식 동반 상승)는 20일 {{analogs.TLT.closest.3.spy_20d|+}}%로 지금과 구조가 닮았다. 다른 점: 당시 연준은 동결, 지금은 인상 직전.",
+   "sources": [],
+   "cited_numbers": []
+  },
+  {
+   "asset": "VIX",
+   "body": "200일선 위에서 VIX가 {{anomalies.VIX.level|r0}} 아래로 내려온 경우 {{analogs.VIX.n|r0}}번. 20일 뒤 S&P 500 상승 비율 {{analogs.VIX.forward.SPY.20d.pct_positive|r0}}%, 중앙값 {{analogs.VIX.forward.SPY.20d.median|+}}%, 하위 10% {{analogs.VIX.forward.SPY.20d.p10}}%. 보유가 중앙값 기준 가장 나았고 다음날 매도는 손해였지만, 보유 시 최대 역행 하위 10%는 {{analogs.VIX.responses.SPY.max_adverse_20d.p10}}%. 올해 2026-02-20 사례는 20일 {{analogs.VIX.closest.2.spy_20d}}%로 나쁜 쪽이었다. 인상 회의를 앞둔 사례는 드물다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "기술 {{sector_rank.0.chg_1d|+}}%, 산업재 {{sector_rank.1.chg_1d|+}}%, 통신 {{sector_rank.2.chg_1d|+}}%가 앞서고 헬스케어 {{market.XLV.chg_1d|+}}%, 필수소비재 {{market.XLP.chg_1d|+}}%가 꼴찌. 1년 분위가 높던 방어주(헬스케어 {{market.XLV.pctile_1y|r0}}, 필수소비재 {{market.XLP.pctile_1y|r0}})를 덜어 경기·성장주로 옮기는 흐름이 이틀째. 금융 {{market.XLF.chg_1d|+}}%는 금리 상승의 수혜를 받지 못했다.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "12/2~3 결제 뒤에도 SRF 20B 이상 지속(12/1 {{plumbing.srf.accepted_b}}B)",
+   "implication": "월말 일회성이 아닌 구조적 지준 부족 — 연준 단기물 매입 논의 압력"
+  },
+  {
+   "condition": "30년물 5.5% 돌파(현재 {{market.US30Y.close|r2}}%)와 MOVE 100 상회(현재 {{market.MOVE.close|r1}})",
+   "implication": "질서 있는 재가격 해석 폐기 — 기간 프리미엄 재평가로 주식·채권 동반 약세 위험"
+  },
+  {
+   "condition": "12/4 고용보고서 뒤 금리 상승과 QQQ 하락 동반",
+   "implication": "좋은 뉴스가 다시 나쁜 뉴스가 되는 전환 — 성장주 반등 되돌림 위험"
+  },
+  {
+   "condition": "WTI 90달러 돌파(현재 {{market.WTI.close}})와 3개월물 추가 상승",
+   "implication": "유가가 인상 경로를 더 끌어올리는 인플레 경로 — 1월 추가 인상 베팅 확대"
+  },
+  {
+   "condition": "VIX 20 재돌파(현재 {{market.VIX.close}})",
+   "implication": "하향 돌파 신호 무효 — 2월형 되밀림 사례 쪽으로"
+  }
+ ],
+ "risks": [
+  "고용까지 강하면 인상 폭 확대 가능성이 커지며 금리 상승을 성장 신호로 읽던 주식의 해석이 뒤집힐 수 있다",
+  "호르무즈 해상 공격이 실제 선적 차질로 확인되면 유가와 단기 금리가 함께 뛸 수 있다"
+ ],
+ "written_at": "2026-12-01T21:42:41+00:00",
+ "model": "claude-opus-5-5"
+}
