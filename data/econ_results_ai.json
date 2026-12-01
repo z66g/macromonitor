@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25T22:41:56+00:00",
+ "updated": "2026-12-01T16:41:17+00:00",
  "entries": {
   "2026-11-13|생산자물가 (PPI)": {
    "period": "2026-10",
@@ -177,6 +177,42 @@
     "https://www.rttnews.com/3718030/u-s-durable-goods-orders-rise-0-2-in-october-less-than-expected.aspx"
    ],
    "researched_at": "2026-11-25T22:41:56+00:00",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-12-01|ISM 제조업 PMI": {
+   "period": "2026-11",
+   "metrics": {
+    "pmi": {
+     "actual": 55.4,
+     "forecast": 55.0,
+     "previous": 55.5,
+     "previous_revised": null
+    }
+   },
+   "interpretation": "ISM 제조업 PMI 55.4로 예상(55.0)을 소폭 상회, 11개월 연속 확장 — 가격지수는 70.2로 10월(75.2)보다 둔화.",
+   "sources": [
+    "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+    "https://trendandticker.com/news/markets/capital-markets/2026-12-01/ism-manufacturing-pmi-november-prices-index-falls"
+   ],
+   "researched_at": "2026-12-01T16:41:17+00:00",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-12-01|구인이직보고서 (JOLTS)": {
+   "period": "2026-10",
+   "metrics": {
+    "openings": {
+     "actual": 7739,
+     "forecast": 7450,
+     "previous": 7523,
+     "previous_revised": 7525
+    }
+   },
+   "interpretation": "10월 구인건수 773.9만 건으로 예상(약 745만)을 상회, 2.5년 만의 최고 수준 — 구인율 4.6%로 상승, 퀴트는 감소.",
+   "sources": [
+    "https://finwire.io/news/stock-markets-news/jolts-job-openings-7739m-vs-7450m-estimate-higher-than-expectations",
+    "https://www.fxstreet.com/news/us-jolts-job-openings-increased-to-7739-million-in-october-202612011507"
+   ],
+   "researched_at": "2026-12-01T16:41:17+00:00",
    "model": "claude-sonnet-5-5"
   }
  }
