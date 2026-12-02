@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T06:47:57+00:00",
- "calendar_saved_at": "2026-12-01T01:55:18.364Z",
- "today_kst": "2026-12-01",
+ "updated": "2026-12-02T13:50:57+00:00",
+ "calendar_saved_at": "2026-12-02T07:55:20.382Z",
+ "today_kst": "2026-12-02",
  "events": [
   {
    "key": "2026-11-25|GDP 성장률",
@@ -40,14 +40,6 @@
    "date": "2026-11-25",
    "name": "주택착공",
    "indicator": "housing",
-   "imp": "medium",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-01|ISM 제조업 PMI",
-   "date": "2026-12-01",
-   "name": "ISM 제조업 PMI",
-   "indicator": "ism_mfg",
    "imp": "medium",
    "estimated": false
   },
@@ -184,6 +176,46 @@
    "date": "2026-12-18",
    "name": "소비자심리 (미시간)",
    "indicator": "umich",
+   "imp": "medium",
+   "estimated": false
+  },
+  {
+   "key": "2026-12-23|GDP 성장률",
+   "date": "2026-12-23",
+   "name": "GDP 성장률",
+   "indicator": "gdp",
+   "imp": "high",
+   "estimated": false
+  },
+  {
+   "key": "2026-12-23|개인소비지출 (PCE · Core PCE)",
+   "date": "2026-12-23",
+   "name": "개인소비지출 (PCE · Core PCE)",
+   "indicator": "pce",
+   "imp": "high",
+   "estimated": false
+  },
+  {
+   "key": "2026-12-23|내구재 주문",
+   "date": "2026-12-23",
+   "name": "내구재 주문",
+   "indicator": "durable",
+   "imp": "medium",
+   "estimated": false
+  },
+  {
+   "key": "2026-12-23|세인트루이스 FSI",
+   "date": "2026-12-23",
+   "name": "세인트루이스 FSI",
+   "indicator": "stlfsi",
+   "imp": "medium",
+   "estimated": false
+  },
+  {
+   "key": "2026-12-23|주택착공",
+   "date": "2026-12-23",
+   "name": "주택착공",
+   "indicator": "housing",
    "imp": "medium",
    "estimated": false
   }
