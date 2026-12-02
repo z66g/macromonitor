@@ -97,5 +97,13 @@
       "status": "ok",
       "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (03:00Z)']"
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "11-25 세인트루이스 FSI(STLFSI, 추수감사절 주라 수요일 발표)는 econ_results_ai.json에 항목 자체가 없어 에이전트가 한 번도 조사하지 못했고(보류·거부도 없음), 컨센서스 없는 주간 지표라 건너뛴 것으로 보인다.",
+      "suggested_fix": "ops/routines/econ.md 대상 선정(10일 이내)에서 STLFSI 같은 forecast=null 지표도 빠지지 않게 하고, 다음 예약 실행(12-03 16:40Z)에서 2026-11-25|세인트루이스 FSI(period 2026-11-20)를 조사시킨다. 10일 창은 12-05에 끝나므로 이후엔 수동 보충이 필요하다.",
+      "confidence": "medium"
+    }
   ]
 }
