@@ -1,0 +1,197 @@
+{
+ "session": "2026-12-02",
+ "headline": "변동성 보험은 풀렸지만 딜러의 현금 수요는 커졌다, 주식은 기술주에서 방어주로 돌았다",
+ "regime": {
+  "label": "transition",
+  "one_liner": "S&P 500은 200일선 위({{market.SPY.vs_200dma_pct|+}}%)를 지키고 VIX는 5일 새 {{market.VIX.chg_5d}}% 꺼졌지만, 순유동성은 4주 평균 아래이고 SOFR가 IORB 위 {{plumbing.sofr_minus_iorb_bp|r0}}bp에 머문다. 주식은 위험 선호, 자금시장은 긴장 — 전환 국면 유지."
+ },
+ "yesterday_check": [
+  {
+   "point": "12/2~3 결제 뒤에도 SRF 20B 이상 지속",
+   "outcome": "12/2 SRF {{plumbing.srf.accepted_b}}B로 급감 — 미충족(12/3 확인 남음). 다만 압박은 바이백 창구로 옮겨 갔다",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 20,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "30년물 5.5% 돌파와 MOVE 100 상회",
+   "outcome": "30년물 {{market.US30Y.close|r2}}%, MOVE {{market.MOVE.close|r1}} — 미충족, 질서 있는 재가격 해석 유지",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 5.5,
+     "threshold": true
+    },
+    {
+     "value": 100,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "WTI 90달러 돌파와 3개월물 추가 상승",
+   "outcome": "3개월물은 {{market.US3M.chg_1d|+}}bp로 52주 최고를 다시 썼지만 WTI {{market.WTI.close}}로 90달러 아래 — 절반만 충족",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 90,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "VIX 20 재돌파",
+   "outcome": "VIX {{market.VIX.close}}({{market.VIX.chg_1d}}%)로 더 내려갔다 — 미충족, 하향 돌파 신호 유지",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 20,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "레포 압박은 SRF에서 바이백 창구로 옮겨 갔다",
+   "anomaly_keys": [
+    "SOFR-IORB",
+    "SRF"
+   ],
+   "body": "SOFR가 IORB 위 {{plumbing.sofr_minus_iorb_bp|r0}}bp인데 12/2 SRF 이용은 {{plumbing.srf.accepted_b}}B로 줄었다. 대신 재무부의 10~20년 구간 바이백에 6B 한도 대비 75.8B 제안이 몰려 사상 최대였다(보도). 딜러가 장기물 재고를 현금으로 바꾸려 한다는 뜻 — 대차대조표가 꽉 차 레포로 재고를 들고 가는 비용이 오른 결과로 본다. 뉴스퀵은 '평소 수준'으로 봤지만(보도) 월초에도 SOFR가 IORB를 크게 웃도는 건 지준 여유가 얇다는 신호다. 무효화: 12/3 이후 SOFR−IORB가 5bp 아래로 내려오면 월말 잔여 효과로 정정한다.",
+   "sources": [
+    "https://www.newsquawk.com/headlines/us-treasury-buyback-10-20yr-max-usd-6bln-accepts-usd-6bln-of-usd-7578bln-offered-2-of-42-eligible-issues-accepted",
+    "https://globaleye24.com/news/dealers-offer-record-76bn-in-treasury-buybacks-as-funding-squeeze-spreads-4135"
+   ],
+   "cited_numbers": [
+    {
+     "value": 6,
+     "source": "https://www.newsquawk.com/headlines/us-treasury-buyback-10-20yr-max-usd-6bln-accepts-usd-6bln-of-usd-7578bln-offered-2-of-42-eligible-issues-accepted"
+    },
+    {
+     "value": 5,
+     "threshold": true
+    },
+    {
+     "value": 75.8,
+     "source": "https://globaleye24.com/news/treasury-buyback-draws-75-8b-of-offers-accepts-6b-4132"
+    }
+   ]
+  },
+  {
+   "title": "VIX는 꺼졌는데 돈은 기술주에서 방어주로",
+   "anomaly_keys": [
+    "VIX",
+    "QQQ/RSP"
+   ],
+   "body": "VIX가 5일 새 {{market.VIX.chg_5d}}% 내려 {{market.VIX.close}}. 그런데 QQQ {{market.QQQ.chg_1d|+}}%, 동일가중 RSP {{market.RSP.chg_1d|+}}%로 갈렸다. 반도체 지수가 2.5% 내렸고 엔비디아가 의회 조사 압박으로 가장 크게 끌어내렸다(보도). 헬스케어는 암젠 투자의견 상향과 함께 올랐다(보도). 지수 하방 보험은 풀고(VIX 하락) 대형 기술주 비중은 덜어 방어·가치주로 옮긴 것 — 지수 위험이 아닌 개별 종목 위험의 재배분이다. 무효화: QQQ 약세가 이어지는데 RSP도 50일선(현재 {{market.RSP.vs_50dma_pct|+}}%) 아래로 내려가면 회전이 아닌 이탈로 본다.",
+   "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
+    "https://invezz.com/news/2026/12/02/nasdaq-falls-as-nvidia-drops-3-dow-extends-winning-streak-to-seven-days/",
+    "https://finimize.com/content/nvidia-led-a-tech-sell-off-as-lawmakers-turned-up-the-heat"
+   ],
+   "cited_numbers": [
+    {
+     "value": 2.5,
+     "source": "https://invezz.com/news/2026/12/02/nasdaq-falls-as-nvidia-drops-3-dow-extends-winning-streak-to-seven-days/"
+    }
+   ]
+  },
+  {
+   "title": "5년물이 끌어올린 인상 경로, 달러는 52주 신고가",
+   "anomaly_keys": [
+    "US5Y",
+    "US3M",
+    "DXY"
+   ],
+   "body": "5년물이 5일 {{market.US5Y.chg_5d|+}}bp 올라 {{market.US5Y.close|r2}}%, 3개월물 {{market.US3M.close|r2}}%와 달러인덱스 {{market.DXY.close|r2}}가 52주 최고. ADP 민간고용 76K는 예상 80K와 비슷했는데도(보도) 금리는 소폭 올랐고, 12/9 25bp 인상이 가격에 있다(보도). 30년물 5일 {{market.US30Y.chg_5d|+}}bp로 몸통보다 덜 올랐고 MOVE는 5일 {{market.MOVE.chg_5d}}% — 기간 프리미엄 공포가 아니라 인상 경로를 몸통에서 다시 사는 질서 있는 재가격이다. 무효화: 12/4 고용이 부진한데도 5년물이 내려가지 않으면 수급(딜러 재고) 문제로 본다.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+    "https://finscans.com/news/2026/12/02/gold-rallies-to-3650-as-adp-payrolls-miss-80k-estimate",
+    "https://www.ibtimes.com/us-private-payrolls-rise-76000-november-adp-3810399"
+   ],
+   "cited_numbers": [
+    {
+     "value": 76,
+     "source": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+    },
+    {
+     "value": 80,
+     "source": "https://finscans.com/news/2026/12/02/gold-rallies-to-3650-as-adp-payrolls-miss-80k-estimate"
+    },
+    {
+     "value": 25,
+     "source": "https://www.newsminimalist.com/articles/us-treasury-yields-rise-as-stocks-recover-and-jobs-data-fuels-rate-hike-bets-c4e6cd3e"
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [
+  {
+   "key": "IWM",
+   "reason": "50일선 돌파는 기술주→중소형·가치 회전(두 번째 동인)의 결과로 같은 이야기"
+  },
+  {
+   "key": "US10Y",
+   "reason": "50일선 돌파는 5년물 주도 재가격(세 번째 동인)의 일부"
+  },
+  {
+   "key": "US30Y",
+   "reason": "장기물은 몸통보다 덜 올라 세 번째 동인의 대비로만 다룸"
+  }
+ ],
+ "plumbing": {
+  "body": "순유동성 {{plumbing.net_liquidity_b|r0}}B로 4주 평균 {{plumbing.nl_4w_avg_b|r0}}B 아래. TGA가 5일 새 {{plumbing.tga_daily.chg_5d_b|+}}B 늘어 {{plumbing.tga_b|r0}}B — 재무부 현금이 지준을 빨아들이는 것이 레포 압박의 원천이고, 역레포는 {{plumbing.on_rrp_b}}B로 완충이 없다. 레포 수축 국면 지속. 다만 신용은 IG OAS {{plumbing.ig_oas.current}}%, CCC 이하 {{plumbing.ccc_oas.current}}%로 오히려 좁혀져 자금 압박이 신용으로 번지지 않았다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "VIX",
+   "body": "S&P 500 200일선 위에서 VIX 5일 낙폭이 분포상 이례적으로 컸던 경우 {{analogs.VIX.n|r0}}번. 20일 뒤 상승 비율 {{analogs.VIX.forward.SPY.20d.pct_positive|r0}}%, 중앙값 {{analogs.VIX.forward.SPY.20d.median|+}}%, 하위 10% {{analogs.VIX.forward.SPY.20d.p10}}%. 중앙값 기준 보유가 가장 나았고 다음날 매도는 손해({{analogs.VIX.responses.SPY.sell_next_day_avoided.median}}%)였지만 보유 시 최대 역행 하위 10%는 {{analogs.VIX.responses.SPY.max_adverse_20d.p10}}%. 2018-02-12(변동성 상품 붕괴 뒤 반등)는 20일 {{analogs.VIX.closest.4.spy_20d|+}}%, 2010-05-27(유럽 재정위기 와중)은 {{analogs.VIX.closest.0.spy_20d}}%. 다른 점: 지금은 인상 회의 직전이고 자금시장이 긴장돼 있다.",
+   "sources": [],
+   "cited_numbers": []
+  },
+  {
+   "asset": "US5Y",
+   "body": "같은 국면에서 5년물 5일 급등은 {{analogs.US5Y.n|r0}}번. 20일 뒤 S&P 500 상승 비율 {{analogs.US5Y.forward.SPY.20d.pct_positive|r0}}%, 중앙값 {{analogs.US5Y.forward.SPY.20d.median|+}}%로 방향성이 약하고 하위 10% {{analogs.US5Y.forward.SPY.20d.p10}}%. TLT는 5일 기다린 뒤 진입이 중앙값 {{analogs.US5Y.responses.TLT.wait5_then_add_20d.median|+}}%로 가장 나았지만 최대 역행 하위 10% {{analogs.US5Y.responses.TLT.max_adverse_20d.p10}}%. 2023-02-09(고용 서프라이즈 뒤 인상 재가격)는 20일 {{analogs.US5Y.closest.1.spy_20d}}%, 2023-07-06은 {{analogs.US5Y.closest.2.spy_20d|+}}%로 갈렸다 — 다음 고용지표가 갈림길이었다는 점이 지금과 같다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "헬스케어 {{sector_rank.0.chg_1d|+}}%, 유틸리티 {{sector_rank.1.chg_1d|+}}%, 필수소비재 {{sector_rank.2.chg_1d|+}}%가 앞서고 기술 {{market.XLK.chg_1d|+}}%가 꼴찌. 필수소비재는 1년 분위 {{market.XLP.pctile_1y|r0}}로 이미 고점권인데 돈이 더 들어갔다 — 이틀 전 방어주에서 빠진 돈이 되돌아왔다. 어긋난 곳은 원자재: 달러 신고가에도 은 {{market.SILVER.chg_1d|+}}%, 구리 {{market.COPPER.chg_1d|+}}%가 올랐다. 둘 다 1년 분위가 낮아 11월 급락 뒤 숏 커버로 추정(확인된 촉매 없음).",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "12/3 이후 SOFR−IORB 15bp 상회(현재 {{plumbing.sofr_minus_iorb_bp|r0}}bp)와 단기 구간 바이백 제안 급증",
+   "implication": "월말 효과가 아닌 구조적 지준 부족 — 연준 단기물 매입 재개 논의 압력"
+  },
+  {
+   "condition": "12/4 고용보고서 뒤 5년물 5.0% 돌파(현재 {{market.US5Y.close|r2}}%)",
+   "implication": "12/9 인상 폭·1월 추가 인상 베팅 확대 — 달러 강세와 성장주 압박"
+  },
+  {
+   "condition": "RSP 50일선 하회(현재 {{market.RSP.vs_50dma_pct|+}}%)와 QQQ 하락 동반",
+   "implication": "섹터 회전이 아닌 주식 전반 이탈로 전환"
+  },
+  {
+   "condition": "VIX 20 재돌파(현재 {{market.VIX.close}})",
+   "implication": "보험 청산 랠리 종료 — 과거 사례의 나쁜 쪽 분포로"
+  },
+  {
+   "condition": "달러인덱스 106 돌파(현재 {{market.DXY.close|r2}})와 금 하락 재개",
+   "implication": "달러 긴축 경로가 원자재 반등을 되돌림"
+  }
+ ],
+ "risks": [
+  "12/4 고용이 강하게 나오면 큰 폭 인상 가능성이 다시 가격되며 몸통 금리와 달러가 함께 뛸 위험",
+  "딜러 재고 부담이 연말 대차대조표 제약과 겹쳐 국채 시장 유동성이 급격히 마를 위험"
+ ],
+ "written_at": "2026-12-02T21:43:23Z",
+ "model": "claude-opus-5-5"
+}
