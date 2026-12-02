@@ -1,41 +1,41 @@
 {
-  "checked_at": "2026-12-01T11:27:03+00:00",
+  "checked_at": "2026-12-02T17:59:00+00:00",
   "status": "warn",
   "checks": [
     {
       "name": "T1 순유동성",
       "status": "ok",
-      "detail": "NL $5727.78B score -0.91% asOf 2026-11-30 · {'walcl': 'H.4.1 reserve_credit (2026-11-27)', 'tga': 'DTS daily (2026-11-27)', 'rrp': 'FRED RRPONTSYD daily'}"
+      "detail": "NL $5661.25B score -1.73% asOf 2026-12-01 · {'walcl': 'H.4.1 reserve_credit (2026-11-27)', 'tga': 'DTS daily (2026-11-30)', 'rrp': 'FRED RRPONTSYD daily'}"
     },
     {
       "name": "국채 수익률",
       "status": "ok",
-      "detail": "DGS10 4.94 asOf 2026-11-27"
+      "detail": "DGS10 4.93 asOf 2026-11-30"
     },
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 4.0h 전 · 실업률 2026-10 (발표 2026-11-06)"
+      "detail": "캐시 4.6h 전 · 실업률 2026-10 (발표 2026-11-06)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 3.7h 전"
+      "detail": "빈 시리즈 없음 · 캐시 4.2h 전"
     },
     {
       "name": "시세 스냅샷",
       "status": "ok",
-      "detail": "33종목 · 저장 0.0h 전 · 6h 넘은 종목 없음"
+      "detail": "33종목 · 저장 0.1h 전 · 6h 넘은 종목 없음"
     },
     {
       "name": "이벤트 캘린더",
       "status": "ok",
-      "detail": "56건 · error=None"
+      "detail": "55건 · error=None"
     },
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (351일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (350일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -45,22 +45,22 @@
     {
       "name": "DTS TGA",
       "status": "ok",
-      "detail": "최신 2026-11-27 $965.6B"
+      "detail": "최신 2026-11-30 $1031.8B"
     },
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (29일 전)"
+      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (30일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "228건 · 번역 227건 (100%) · 수집 0.4h 전"
+      "detail": "218건 · 번역 215건 (99%) · 수집 0.4h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 2.4h 전 · 5건"
+      "detail": "생성 3.0h 전 · 5건"
     },
     {
       "name": "H.4.1 이력",
@@ -75,7 +75,7 @@
     {
       "name": "경매 데이터 스키마",
       "status": "ok",
-      "detail": "160건 · 갱신 2026-11-30T21:00"
+      "detail": "160건 · 갱신 2026-12-01T21:00"
     },
     {
       "name": "경매 요약",
@@ -85,31 +85,17 @@
     {
       "name": "이벤트 결과",
       "status": "warn",
-      "detail": "게시 9건 · 누락 ['2026-11-25|세인트루이스 FSI'] · 3일 넘은 보류 없음 · 거부 없음"
+      "detail": "게시 11건 · 누락 ['2026-11-25|세인트루이스 FSI'] · 3일 넘은 보류 없음 · 거부 없음"
     },
     {
       "name": "데일리 리포트",
       "status": "ok",
-      "detail": "세션 2026-11-30: 게시됨"
+      "detail": "세션 2026-12-01: 게시됨"
     },
     {
       "name": "GitHub Actions 실패(24h)",
       "status": "ok",
-      "detail": "없음"
-    }
-  ],
-  "diagnosis": [
-    {
-      "check": "헬스체크 실행 시각",
-      "likely_cause": "checked_at(2026-12-01 11:27 UTC)이 6시간 넘게 지남 — 23:00 UTC 정기 점검이 아직 커밋되지 않음(GitHub schedule 지연·누락 가능성).",
-      "suggested_fix": ".github/workflows/health-check.yml 실행 이력 확인 후 필요하면 수동 dispatch.",
-      "confidence": "medium"
-    },
-    {
-      "check": "이벤트 결과",
-      "likely_cause": "2026-11-25 '세인트루이스 FSI'(추수감사절 주간이라 발표일 이동 가능)가 econ_results_ai.json에 항목으로 없고 보류·거부에도 없음 — 에이전트 누락 또는 대상 이벤트 날짜와 STLFSI4 반영일 불일치.",
-      "suggested_fix": "data/econ_spec.json stlfsi 항목과 ops/routines/econ.md 대상 선정, FRED STLFSI4 최신 관측일 확인.",
-      "confidence": "low"
+      "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (03:00Z)']"
     }
   ]
 }
