@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:41:32+00:00",
+ "updated": "2026-12-03T16:42:06+00:00",
  "results": {
   "2026-11-13|생산자물가 (PPI)": {
    "indicator": "ppi",
@@ -239,6 +239,32 @@
    "model": "claude-sonnet-5-5",
    "published_at": "2026-11-25T22:42:08+00:00"
   },
+  "2026-11-25|세인트루이스 FSI": {
+   "indicator": "stlfsi",
+   "date": "2026-11-25",
+   "name": "세인트루이스 FSI",
+   "period": "2026-11-20",
+   "primary": "index",
+   "metrics": {
+    "index": {
+     "actual": -0.0694,
+     "forecast": null,
+     "previous": -0.8652,
+     "previous_revised": null,
+     "label": "STLFSI",
+     "unit": "pt"
+    }
+   },
+   "surprise": null,
+   "interpretation": "STLFSI -0.07로 직전주(-0.87)보다 금융 스트레스가 크게 올라 평균(0) 부근까지 복귀.",
+   "sources": [
+    "https://data.finzdata.com/macro/stlfsi4"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-03T16:41:45+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-03T16:42:06+00:00"
+  },
   "2026-11-25|주택착공": {
    "indicator": "housing",
    "date": "2026-11-25",
@@ -319,8 +345,63 @@
    "researched_at": "2026-12-01T16:41:17+00:00",
    "model": "claude-sonnet-5-5",
    "published_at": "2026-12-01T16:41:32+00:00"
+  },
+  "2026-12-02|세인트루이스 FSI": {
+   "indicator": "stlfsi",
+   "date": "2026-12-02",
+   "name": "세인트루이스 FSI",
+   "period": "2026-11-27",
+   "primary": "index",
+   "metrics": {
+    "index": {
+     "actual": -0.143,
+     "forecast": null,
+     "previous": -0.0694,
+     "previous_revised": null,
+     "label": "STLFSI",
+     "unit": "pt"
+    }
+   },
+   "surprise": null,
+   "interpretation": "STLFSI -0.14로 직전주(-0.07)보다 소폭 하락, 평균 아래 수준 유지.",
+   "sources": [
+    "https://data.finzdata.com/macro/stlfsi4"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-03T16:41:45+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-03T16:42:06+00:00"
+  },
+  "2026-12-03|ISM 서비스업 PMI": {
+   "indicator": "ism_svc",
+   "date": "2026-12-03",
+   "name": "ISM 서비스업 PMI",
+   "period": "2026-11",
+   "primary": "pmi",
+   "metrics": {
+    "pmi": {
+     "actual": 55.8,
+     "forecast": 54.5,
+     "previous": 54.5,
+     "previous_revised": null,
+     "label": "ISM 서비스업 PMI",
+     "unit": "pt"
+    }
+   },
+   "surprise": "above",
+   "interpretation": "ISM 서비스업 PMI 55.8로 예상(54.5)을 상회, 신규주문 61.9로 확장세 확대 — 고용지수는 48.9로 기준선 아래, 지불가격은 68.5로 전월(73.0)보다 낮아짐.",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+    "https://www.investing.com/economic-calendar/ism-non-manufacturing-pmi-176"
+   ],
+   "verified": "source",
+   "researched_at": "2026-12-03T16:41:45+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-03T16:42:06+00:00"
   }
  },
- "pending": {},
+ "pending": {
+  "2026-12-03|실업수당 청구 (신규·연속) 주간 발표": "continuing: FRED CCSA 2026-11-28 미반영"
+ },
  "rejects": {}
 }
