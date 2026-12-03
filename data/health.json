@@ -1,41 +1,41 @@
 {
-  "checked_at": "2026-12-02T17:59:00+00:00",
-  "status": "warn",
+  "checked_at": "2026-12-03T21:57:48+00:00",
+  "status": "ok",
   "checks": [
     {
       "name": "T1 순유동성",
       "status": "ok",
-      "detail": "NL $5661.25B score -1.73% asOf 2026-12-01 · {'walcl': 'H.4.1 reserve_credit (2026-11-27)', 'tga': 'DTS daily (2026-11-30)', 'rrp': 'FRED RRPONTSYD daily'}"
+      "detail": "NL $5750.58B score -0.43% asOf 2026-12-03 · {'walcl': 'H.4.1 reserve_credit (2026-11-27)', 'tga': 'DTS daily (2026-12-01)', 'rrp': 'FRED RRPONTSYD daily'}"
     },
     {
       "name": "국채 수익률",
       "status": "ok",
-      "detail": "DGS10 4.93 asOf 2026-11-30"
+      "detail": "DGS10 5.06 asOf 2026-12-01"
     },
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 4.6h 전 · 실업률 2026-10 (발표 2026-11-06)"
+      "detail": "캐시 2.5h 전 · 실업률 2026-10 (발표 2026-11-06)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 4.2h 전"
+      "detail": "빈 시리즈 없음 · 캐시 2.2h 전"
     },
     {
       "name": "시세 스냅샷",
       "status": "ok",
-      "detail": "33종목 · 저장 0.1h 전 · 6h 넘은 종목 없음"
+      "detail": "33종목 · 저장 0.0h 전 · 6h 넘은 종목 없음"
     },
     {
       "name": "이벤트 캘린더",
       "status": "ok",
-      "detail": "55건 · error=None"
+      "detail": "47건 · error=None"
     },
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (350일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (349일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -45,37 +45,37 @@
     {
       "name": "DTS TGA",
       "status": "ok",
-      "detail": "최신 2026-11-30 $1031.8B"
+      "detail": "최신 2026-12-01 $942.1B"
     },
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (30일 전)"
+      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (31일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "218건 · 번역 215건 (99%) · 수집 0.4h 전"
+      "detail": "219건 · 번역 218건 (100%) · 수집 0.4h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 3.0h 전 · 5건"
+      "detail": "생성 1.0h 전 · 5건"
     },
     {
       "name": "H.4.1 이력",
       "status": "ok",
-      "detail": "4주 · 최신 November 27, 2026"
+      "detail": "4주 · 최신 December 03, 2026"
     },
     {
       "name": "ICI MMF",
       "status": "ok",
-      "detail": "주차 2026-11-24 · 이력 36주"
+      "detail": "주차 2026-12-02 · 이력 37주"
     },
     {
       "name": "경매 데이터 스키마",
       "status": "ok",
-      "detail": "160건 · 갱신 2026-12-01T21:00"
+      "detail": "159건 · 갱신 2026-12-03T21:00"
     },
     {
       "name": "경매 요약",
@@ -84,26 +84,18 @@
     },
     {
       "name": "이벤트 결과",
-      "status": "warn",
-      "detail": "게시 11건 · 누락 ['2026-11-25|세인트루이스 FSI'] · 3일 넘은 보류 없음 · 거부 없음"
+      "status": "ok",
+      "detail": "게시 14건 · 누락 없음 · 3일 넘은 보류 없음 · 거부 없음"
     },
     {
       "name": "데일리 리포트",
       "status": "ok",
-      "detail": "세션 2026-12-01: 게시됨"
+      "detail": "세션 2026-12-02: 게시됨"
     },
     {
       "name": "GitHub Actions 실패(24h)",
       "status": "ok",
-      "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (03:00Z)']"
-    }
-  ],
-  "diagnosis": [
-    {
-      "check": "이벤트 결과",
-      "likely_cause": "11-25 세인트루이스 FSI(STLFSI, 추수감사절 주라 수요일 발표)는 econ_results_ai.json에 항목 자체가 없어 에이전트가 한 번도 조사하지 못했고(보류·거부도 없음), 컨센서스 없는 주간 지표라 건너뛴 것으로 보인다.",
-      "suggested_fix": "ops/routines/econ.md 대상 선정(10일 이내)에서 STLFSI 같은 forecast=null 지표도 빠지지 않게 하고, 다음 예약 실행(12-03 16:40Z)에서 2026-11-25|세인트루이스 FSI(period 2026-11-20)를 조사시킨다. 10일 창은 12-05에 끝나므로 이후엔 수동 보충이 필요하다.",
-      "confidence": "medium"
+      "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)']"
     }
   ]
 }
