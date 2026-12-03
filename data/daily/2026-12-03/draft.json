@@ -1,0 +1,176 @@
+{
+ "session": "2026-12-03",
+ "headline": "양자 경고가 때린 건 비트코인뿐, 돈은 금·은과 반도체로 비켜 갔다",
+ "regime": {
+  "label": "transition",
+  "one_liner": "S&P 500은 200일선 위({{market.SPY.vs_200dma_pct|+}}%)이고 VIX는 5일 새 {{market.VIX.chg_5d}}%지만, 순유동성은 4주 평균 아래이고 5년물 5일 {{market.US5Y.chg_5d|+}}bp, 달러인덱스 52주 최고. 주식은 위험 선호, 금리·달러·자금시장은 긴축 — 전환 국면 유지."
+ },
+ "yesterday_check": [
+  {
+   "point": "SOFR−IORB 15bp 상회와 바이백 제안 급증",
+   "outcome": "SOFR−IORB {{plumbing.sofr_minus_iorb_bp}}bp로 오히려 좁아졌고 SRF {{plumbing.srf.accepted_b}}B — 미충족, 압박은 완화 쪽",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 15,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "VIX 20 재돌파",
+   "outcome": "비트코인 급락 날에도 VIX {{market.VIX.close}}({{market.VIX.chg_1d|+}}%) — 미충족",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 20,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "달러인덱스 106 돌파와 금 하락 재개",
+   "outcome": "달러인덱스 {{market.DXY.close}}로 52주 최고였지만 금은 {{market.GOLD.chg_1d|+}}% — 미충족",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 106,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "양자 경고: 코인만 청산되고 주식 보험은 사지 않았다",
+   "anomaly_keys": [
+    "BTC"
+   ],
+   "body": "비트코인 {{market.BTC.chg_1d}}%({{market.BTC.z_1d}}σ)로 52주 최저. NSA가 국가안보 시스템에 양자내성암호로 즉시 전환하라고 권고한 것이 촉매였지만, 같은 성명은 '즉각적·광범위한 위협은 아니다'라고 했고 위험한 시스템을 특정하지 않았다(보도). 모호한 경고에 이 낙폭이면 정보보다 포지션 문제 — 200일선 대비 {{market.BTC.vs_200dma_pct}}%로 이미 약했던 레버리지 롱의 청산으로 본다. VIX {{market.VIX.chg_1d|+}}%로 주식은 보험을 사지 않았다. 무효화: VIX 20 돌파와 QQQ 동반 하락이면 위험자산 전반 디레버리징으로 정정.",
+   "sources": [
+    "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+    "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+    "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves"
+   ],
+   "cited_numbers": [
+    {
+     "value": 20,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "같은 경고, 정반대 가격: 기술주 매수·통신주 매도·금속 급등",
+   "anomaly_keys": [
+    "QQQ",
+    "VIX"
+   ],
+   "body": "장 전엔 마이크로소프트·알파벳·메타·아마존이 같은 경고로 밀렸지만(보도) 마감은 기술 {{sector_rank.0.chg_1d|+}}%, QQQ {{market.QQQ.chg_1d|+}}%. 통신은 {{market.XLC.chg_1d}}%로 꼴찌 — 메타는 EU의 AI 광고 사기 조치도 겹쳤다(보도). 금 {{market.GOLD.chg_1d|+}}%, 은 {{market.SILVER.chg_1d|+}}%. 달러 52주 최고에서도 금속이 오른 건 코인에서 빠진 헤지 수요가 실물 금속으로 옮긴 것으로 추정한다. 무효화: 비트코인이 반등하는데 금·은이 되밀리지 않으면 대체 수요가 아닌 별도 요인으로 본다.",
+   "sources": [
+    "https://invezz.com/in/news/2026/12/03/why-are-meta-microsoft-alphabet-and-amazon-stocks-falling",
+    "https://investing.com/news/stock-market-news/why-is-meta-platforms-stock-sliding-today-93CH-5064953",
+    "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+   ],
+   "cited_numbers": []
+  },
+  {
+   "title": "ISM 서프라이즈에도 금리는 멈췄다 — 인상은 이미 가격에",
+   "anomaly_keys": [
+    "US5Y",
+    "US10Y",
+    "US30Y",
+    "TLT"
+   ],
+   "body": "ISM 서비스업이 예상 54.5를 넘은 55.8이었지만 5년물 {{market.US5Y.chg_1d|+}}bp, 10년물 {{market.US10Y.chg_1d}}bp로 제자리. 5일 누적은 5년 {{market.US5Y.chg_5d|+}}bp, 30년 {{market.US30Y.chg_5d|+}}bp로 몸통 주도. 12/9 25bp 인상 확률이 95% 안팎(보도)이라 추가로 넣을 여지가 작았고, 지불가격지수가 전월보다 낮아진 것(보도)이 더 큰 인상 베팅을 막았다. MOVE {{market.MOVE.close|r1}}로 공포성 매도는 아니다. 무효화: 12/4 고용이 약한데도 5년물이 안 내려가면 수급 문제로 본다.",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+    "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html"
+   ],
+   "cited_numbers": [
+    {
+     "value": 54.5,
+     "source": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+    },
+    {
+     "value": 55.8,
+     "source": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+    },
+    {
+     "value": 25,
+     "source": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html"
+    },
+    {
+     "value": 95,
+     "source": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html"
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [
+  {
+   "key": "SOFR-IORB",
+   "reason": "배관 섹션에서 다룸 — 전날보다 좁아져 독립 동인이 아님"
+  },
+  {
+   "key": "SRF",
+   "reason": "배관 섹션에서 다룸 — 이용액이 소액으로 줄어 SOFR−IORB와 같은 이야기"
+  },
+  {
+   "key": "DXY",
+   "reason": "금리 동인(인상 경로)과 같은 이야기"
+  }
+ ],
+ "plumbing": {
+  "body": "SOFR가 IORB 위 {{plumbing.sofr_minus_iorb_bp}}bp로 전날보다 좁아졌고 SRF는 {{plumbing.srf.accepted_b}}B로 소액 — 월초 결제 압박은 풀리는 중. 다만 순유동성이 4주 평균 아래, TGA {{plumbing.tga_b|r0}}B로 높고 역레포 {{plumbing.on_rrp_b}}B로 완충이 없어 지준이 얇은 상태는 그대로. IG OAS {{plumbing.ig_oas.delta|bp}}bp로 신용은 조용하다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "BTC",
+   "body": "200일선 위 국면에서 비트코인 하루 급락은 {{analogs.BTC.n}}번. 20일 뒤 상승 비율 {{analogs.BTC.forward.BTC.20d.pct_positive|r0}}%, 중앙값 {{analogs.BTC.forward.BTC.20d.median|+}}%, 하위 10% {{analogs.BTC.forward.BTC.20d.p10}}%. 5일 뒤 상승 비율은 {{analogs.BTC.forward.BTC.5d.pct_positive|r0}}%로 추가 하락이 흔했다. 보유가 중앙값 기준 가장 나았지만 최대 역행 하위 10%가 {{analogs.BTC.responses.BTC.max_adverse_20d.p10}}%. 5일 대기 후 진입은 중앙값 {{analogs.BTC.responses.BTC.wait5_then_add_20d.median|+}}%에 하위 10% {{analogs.BTC.responses.BTC.wait5_then_add_20d.p10}}%로 꼬리가 가장 얇았다. 2019-09-23은 구글 양자 논문 보도 직후였지만 급락 주원인은 선물 청산으로 꼽혔다(보도). 2020-09-02는 기술주 급락 동반, S&P 500 20일 {{analogs.BTC.closest.3.spy_20d|+}}%. 지금은 비트코인이 200일선 아래 약세 추세라 표본보다 불리하다.",
+   "sources": [
+    "https://ii.co.uk/analysis-commentary/why-did-bitcoin-just-crash-ii509341",
+    "https://insidequantumtechnology.com/news-archive/googles-quantum-supremacy-announcement-contribute-bitcoins-bad-day"
+   ],
+   "cited_numbers": []
+  },
+  {
+   "asset": "VIX",
+   "body": "VIX 5일 급락 {{analogs.VIX.n}}번: S&P 500 20일 뒤 상승 비율 {{analogs.VIX.forward.SPY.20d.pct_positive|r0}}%, 중앙값 {{analogs.VIX.forward.SPY.20d.median|+}}%, 하위 10% {{analogs.VIX.forward.SPY.20d.p10}}%. 반면 5년물 5일 급등 {{analogs.US5Y.n}}번에선 20일 중앙값 {{analogs.US5Y.forward.SPY.20d.median|+}}%로 평평했다. 두 통계가 엇갈리는 지금은 고용·FOMC가 어느 분포로 갈지 정한다. 표본 대부분은 인상 회의 직전이 아니었다는 한계가 있다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "기술({{sector_rank.0.chg_1d|+}}%)·소재·산업재가 이끌고 통신({{sector_rank.10.chg_1d}}%)·에너지·금융이 밀렸다. 에너지는 WTI {{market.WTI.chg_1d}}%와 함께. 지수는 {{market.SPY.chg_1d|+}}%로 평평한데 섹터 간 폭은 넓다 — 지수 보험은 싸고 종목 간 분산은 큰 회전 장세. 산업재는 5일 {{market.XLI.chg_5d|+}}%로 조용한 강자.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "12/4 고용보고서 뒤 5년물 5.0% 돌파(현재 {{market.US5Y.close|r2}}%)",
+   "implication": "1월 추가 인상까지 가격에 넣는 단계 — 달러 강세·성장주 압박 재개"
+  },
+  {
+   "condition": "비트코인 50,000달러 하회와 VIX 20 돌파 동반",
+   "implication": "코인 고유 사건이 위험자산 전반 디레버리징으로 번짐"
+  },
+  {
+   "condition": "SOFR−IORB 5bp 아래로 복귀(현재 {{plumbing.sofr_minus_iorb_bp}}bp)",
+   "implication": "월초 결제 압박 해소 확인 — 지준 부족 우려 후퇴"
+  },
+  {
+   "condition": "금 4,000달러 회복과 달러인덱스 105 유지 동반",
+   "implication": "달러와 무관한 헤지 수요 — 정책·보안 불확실성 프리미엄"
+  },
+  {
+   "condition": "XLC 2% 추가 하락과 QQQ 1% 이상 하락 동반",
+   "implication": "빅테크 규제·보안 리스크가 기술주 전반으로 확산"
+  }
+ ],
+ "risks": [
+  "고용이 강하게 나와 12/9 인상 폭 베팅이 커지면 VIX 급락 뒤 랠리가 나쁜 쪽 분포로 갈 수 있다",
+  "양자 경고의 구체 내용(어떤 암호가 위험한지)이 추가 공개되면 빅테크·금융 보안 비용 재평가로 번질 수 있다"
+ ],
+ "written_at": "2026-12-03T21:42:30Z",
+ "model": "claude-opus-5-5"
+}
