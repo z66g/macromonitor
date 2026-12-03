@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:41:17+00:00",
+ "updated": "2026-12-03T16:41:45+00:00",
  "entries": {
   "2026-11-13|생산자물가 (PPI)": {
    "period": "2026-10",
@@ -213,6 +213,82 @@
     "https://www.fxstreet.com/news/us-jolts-job-openings-increased-to-7739-million-in-october-202612011507"
    ],
    "researched_at": "2026-12-01T16:41:17+00:00",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-12-03|ISM 서비스업 PMI": {
+   "period": "2026-11",
+   "metrics": {
+    "pmi": {
+     "actual": 55.8,
+     "forecast": 54.5,
+     "previous": 54.5,
+     "previous_revised": null
+    }
+   },
+   "interpretation": "ISM 서비스업 PMI 55.8로 예상(54.5)을 상회, 신규주문 61.9로 확장세 확대 — 고용지수는 48.9로 기준선 아래, 지불가격은 68.5로 전월(73.0)보다 낮아짐.",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+    "https://www.investing.com/economic-calendar/ism-non-manufacturing-pmi-176"
+   ],
+   "researched_at": "2026-12-03T16:41:45+00:00",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-12-03|실업수당 청구 (신규·연속) 주간 발표": {
+   "period": "2026-11-28",
+   "metrics": {
+    "initial": {
+     "actual": 181,
+     "forecast": 195,
+     "previous": 189,
+     "previous_revised": 191
+    },
+    "continuing": {
+     "actual": 1730,
+     "forecast": null,
+     "previous": null,
+     "previous_revised": null
+    }
+   },
+   "interpretation": "신규 청구 18.1만 건으로 예상(19.5만)을 하회, 1969년 5월 이후 최저 — 추수감사절 주간 변동성을 감안해야 하며 연속 청구는 173만 건으로 증가.",
+   "sources": [
+    "https://stockanalysis.com/news/jobless-claims-december-3-2026/",
+    "https://globaleye24.com/news/us-jobless-claims-fall-to-181-000-lowest-since-1969-4193"
+   ],
+   "researched_at": "2026-12-03T16:41:45+00:00",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-11-25|세인트루이스 FSI": {
+   "period": "2026-11-20",
+   "metrics": {
+    "index": {
+     "actual": -0.0694,
+     "forecast": null,
+     "previous": -0.8652,
+     "previous_revised": null
+    }
+   },
+   "interpretation": "STLFSI -0.07로 직전주(-0.87)보다 금융 스트레스가 크게 올라 평균(0) 부근까지 복귀.",
+   "sources": [
+    "https://data.finzdata.com/macro/stlfsi4"
+   ],
+   "researched_at": "2026-12-03T16:41:45+00:00",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-12-02|세인트루이스 FSI": {
+   "period": "2026-11-27",
+   "metrics": {
+    "index": {
+     "actual": -0.143,
+     "forecast": null,
+     "previous": -0.0694,
+     "previous_revised": null
+    }
+   },
+   "interpretation": "STLFSI -0.14로 직전주(-0.07)보다 소폭 하락, 평균 아래 수준 유지.",
+   "sources": [
+    "https://data.finzdata.com/macro/stlfsi4"
+   ],
+   "researched_at": "2026-12-03T16:41:45+00:00",
    "model": "claude-sonnet-5-5"
   }
  }
