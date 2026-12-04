@@ -1,31 +1,31 @@
 {
-  "checked_at": "2026-12-03T21:57:48+00:00",
+  "checked_at": "2026-12-04T11:25:00+00:00",
   "status": "ok",
   "checks": [
     {
       "name": "T1 순유동성",
       "status": "ok",
-      "detail": "NL $5750.58B score -0.43% asOf 2026-12-03 · {'walcl': 'H.4.1 reserve_credit (2026-11-27)', 'tga': 'DTS daily (2026-12-01)', 'rrp': 'FRED RRPONTSYD daily'}"
+      "detail": "NL $5762.01B score -0.48% asOf 2026-12-03 · {'walcl': 'H.4.1 reserve_credit (2026-12-03)', 'tga': 'DTS daily (2026-12-02)', 'rrp': 'FRED RRPONTSYD daily'}"
     },
     {
       "name": "국채 수익률",
       "status": "ok",
-      "detail": "DGS10 5.06 asOf 2026-12-01"
+      "detail": "DGS10 5.07 asOf 2026-12-02"
     },
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 2.5h 전 · 실업률 2026-10 (발표 2026-11-06)"
+      "detail": "캐시 4.0h 전 · 실업률 2026-10 (발표 2026-11-06)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 2.2h 전"
+      "detail": "빈 시리즈 없음 · 캐시 3.7h 전"
     },
     {
       "name": "시세 스냅샷",
       "status": "ok",
-      "detail": "33종목 · 저장 0.0h 전 · 6h 넘은 종목 없음"
+      "detail": "33종목 · 저장 0.2h 전 · 6h 넘은 종목 없음"
     },
     {
       "name": "이벤트 캘린더",
@@ -35,7 +35,7 @@
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (349일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (348일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -45,22 +45,22 @@
     {
       "name": "DTS TGA",
       "status": "ok",
-      "detail": "최신 2026-12-01 $942.1B"
+      "detail": "최신 2026-12-02 $944.7B"
     },
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (31일 전)"
+      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (32일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "219건 · 번역 218건 (100%) · 수집 0.4h 전"
+      "detail": "199건 · 번역 199건 (100%) · 수집 0.3h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 1.0h 전 · 5건"
+      "detail": "생성 1.0h 전 · 4건"
     },
     {
       "name": "H.4.1 이력",
@@ -90,12 +90,12 @@
     {
       "name": "데일리 리포트",
       "status": "ok",
-      "detail": "세션 2026-12-02: 게시됨"
+      "detail": "세션 2026-12-03: 게시됨"
     },
     {
       "name": "GitHub Actions 실패(24h)",
       "status": "ok",
-      "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)']"
+      "detail": "없음"
     }
   ]
 }
