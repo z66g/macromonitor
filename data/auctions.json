@@ -1,28 +1,12 @@
 {
-  "updated": "2026-12-02T21:43:54.599197+00:00",
+  "updated": "2026-12-04T01:13:36.278840+00:00",
   "upcoming": [
-    {
-      "type": "Bill",
-      "term": "4-Week",
-      "auctionDate": "2026-12-03",
-      "issueDate": "2026-12-08",
-      "offeringAmt": 100000000000.0,
-      "cusip": "912797WN3"
-    },
-    {
-      "type": "Bill",
-      "term": "8-Week",
-      "auctionDate": "2026-12-03",
-      "issueDate": "2026-12-08",
-      "offeringAmt": 95000000000.0,
-      "cusip": "912797WS2"
-    },
     {
       "type": "Bill",
       "term": "13-Week",
       "auctionDate": "2026-12-07",
       "issueDate": "2026-12-10",
-      "offeringAmt": 0.0,
+      "offeringAmt": 95000000000.0,
       "cusip": "912797WK9"
     },
     {
@@ -30,7 +14,7 @@
       "term": "26-Week",
       "auctionDate": "2026-12-07",
       "issueDate": "2026-12-10",
-      "offeringAmt": 0.0,
+      "offeringAmt": 82000000000.0,
       "cusip": "912797VF1"
     },
     {
@@ -38,7 +22,7 @@
       "term": "6-Week",
       "auctionDate": "2026-12-08",
       "issueDate": "2026-12-10",
-      "offeringAmt": 0.0,
+      "offeringAmt": 90000000000.0,
       "cusip": "912797TM9"
     },
     {
@@ -46,7 +30,7 @@
       "term": "3-Year",
       "auctionDate": "2026-12-07",
       "issueDate": "2026-12-15",
-      "offeringAmt": 0.0,
+      "offeringAmt": 58000000000.0,
       "cusip": "91282CSB8"
     },
     {
@@ -54,7 +38,7 @@
       "term": "9-Year 11-Month",
       "auctionDate": "2026-12-08",
       "issueDate": "2026-12-15",
-      "offeringAmt": 0.0,
+      "offeringAmt": 39000000000.0,
       "cusip": "91282CRX1"
     },
     {
@@ -62,11 +46,29 @@
       "term": "29-Year 11-Month",
       "auctionDate": "2026-12-10",
       "issueDate": "2026-12-15",
-      "offeringAmt": 0.0,
+      "offeringAmt": 22000000000.0,
       "cusip": "912810UY2"
     }
   ],
   "auctioned": [
+    {
+      "type": "Bill",
+      "term": "4-Week",
+      "auctionDate": "2026-12-03",
+      "issueDate": "2026-12-08",
+      "offeringAmt": 100000000000.0,
+      "cusip": "912797WN3",
+      "highRate": "4.100"
+    },
+    {
+      "type": "Bill",
+      "term": "8-Week",
+      "auctionDate": "2026-12-03",
+      "issueDate": "2026-12-08",
+      "offeringAmt": 95000000000.0,
+      "cusip": "912797WS2",
+      "highRate": "4.160"
+    },
     {
       "type": "Bill",
       "term": "17-Week",
@@ -273,24 +275,6 @@
       "offeringAmt": 115000000000.0,
       "cusip": "912797WF0",
       "highRate": "3.955"
-    },
-    {
-      "type": "Bill",
-      "term": "8-Week",
-      "auctionDate": "2026-11-12",
-      "issueDate": "2026-11-17",
-      "offeringAmt": 110000000000.0,
-      "cusip": "912797WP8",
-      "highRate": "4.080"
-    },
-    {
-      "type": "Bill",
-      "term": "17-Week",
-      "auctionDate": "2026-11-12",
-      "issueDate": "2026-11-17",
-      "offeringAmt": 75000000000.0,
-      "cusip": "912797XH5",
-      "highRate": "4.225"
     },
     {
       "type": "Bond",
