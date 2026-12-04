@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T11:01:59+00:00",
- "calendar_saved_at": "2026-12-04T07:55:26.250Z",
- "today_kst": "2026-12-04",
+ "updated": "2026-12-04T23:13:35+00:00",
+ "calendar_saved_at": "2026-12-04T19:55:19.382Z",
+ "today_kst": "2026-12-05",
  "events": [
   {
    "key": "2026-12-01|구인이직보고서 (JOLTS)",
@@ -25,22 +25,6 @@
    "name": "내구재 주문",
    "indicator": "durable",
    "imp": "medium",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-04|고용보고서 (NFP · 실업률)",
-   "date": "2026-12-04",
-   "name": "고용보고서 (NFP · 실업률)",
-   "indicator": "nfp",
-   "imp": "high",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-04|실업률 (UNRATE)",
-   "date": "2026-12-04",
-   "name": "실업률 (UNRATE)",
-   "indicator": "unrate",
-   "imp": "high",
    "estimated": false
   },
   {
