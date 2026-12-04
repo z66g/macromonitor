@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T18:07:16+00:00",
- "calendar_saved_at": "2026-12-03T13:55:20.078Z",
+ "updated": "2026-12-04T11:01:59+00:00",
+ "calendar_saved_at": "2026-12-04T07:55:26.250Z",
  "today_kst": "2026-12-04",
  "events": [
   {
@@ -20,26 +20,10 @@
    "estimated": false
   },
   {
-   "key": "2026-12-03|ISM 서비스업 PMI",
-   "date": "2026-12-03",
-   "name": "ISM 서비스업 PMI",
-   "indicator": "ism_svc",
-   "imp": "medium",
-   "estimated": false
-  },
-  {
    "key": "2026-12-03|내구재 주문",
    "date": "2026-12-03",
    "name": "내구재 주문",
    "indicator": "durable",
-   "imp": "medium",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-03|실업수당 청구 (신규·연속) 주간 발표",
-   "date": "2026-12-03",
-   "name": "실업수당 청구 (신규·연속) 주간 발표",
-   "indicator": "claims",
    "imp": "medium",
    "estimated": false
   },
