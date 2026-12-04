@@ -1,0 +1,211 @@
+{
+ "session": "2026-12-04",
+ "headline": "AI 의심은 대형 기술주만 팔았고, 약한 고용은 금리만 내렸다",
+ "regime": {
+  "label": "transition",
+  "one_liner": "S&P 500이 200일선을 내줬고(−{{market.SPY.vs_200dma_pct|abs}}%) VIX가 {{market.VIX.close}}로 올라섰으며 순유동성은 4주 평균 아래다. 다만 동일가중 지수는 {{market.RSP.chg_1d}}%로 버텼고 IG OAS는 {{plumbing.ig_oas.delta|bp}}bp — 위험회피 쪽으로 기운 전환 국면.",
+  "cited_numbers": [
+   {
+    "value": 20,
+    "threshold": true
+   }
+  ]
+ },
+ "yesterday_check": [
+  {
+   "point": "고용보고서 뒤 5년물 5.0% 돌파",
+   "outcome": "5년물 {{market.US5Y.close}}%({{market.US5Y.chg_1d|+}}bp) — 미충족, 고용 쇼크에 오히려 하락",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 5.0,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "비트코인 50,000달러 하회와 VIX 20 돌파 동반",
+   "outcome": "비트코인 {{market.BTC.close|r0}}달러, VIX {{market.VIX.close}} — 충족, QQQ도 {{market.QQQ.chg_1d}}%",
+   "hit": true,
+   "cited_numbers": [
+    {
+     "value": 50000,
+     "threshold": true
+    },
+    {
+     "value": 20,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "SOFR−IORB 5bp 아래로 복귀",
+   "outcome": "{{plumbing.sofr_minus_iorb_bp}}bp — 충족, 월초 결제 압박 해소",
+   "hit": true,
+   "cited_numbers": [
+    {
+     "value": 5,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "금 4,000달러 회복과 달러인덱스 105 유지",
+   "outcome": "금 {{market.GOLD.close}}달러, 달러인덱스 {{market.DXY.close}} — 미충족",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 4000,
+     "threshold": true
+    },
+    {
+     "value": 105,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "AI 매출 의심: 집중 롱만 덜어냈다",
+   "anomaly_keys": [
+    "QQQ/RSP",
+    "VIX",
+    "SPY"
+   ],
+   "body": "QQQ {{market.QQQ.chg_1d}}%, 기술 {{market.XLK.chg_1d}}%인데 동일가중은 {{market.RSP.chg_1d}}%. OpenAI가 4분기 내부 매출 목표에 못 미친다는 보도와 엔비디아 10-Q 지연 보도가 겹치며 엔비디아·브로드컴·AMD가 각각 8% 안팎, 코어위브가 12% 빠졌다(보도). 매도는 AI 수익화 의심에 따른 대형 반도체 집중 포지션 축소이고, 시장 전체 디레버리징은 아니다. VIX {{market.VIX.chg_1d|+}}%인데 MOVE {{market.MOVE.chg_1d}}% — 공포는 주식 고유. 어제 무효화 조건(VIX 20 돌파+QQQ 하락)이 충족돼 코인 고유 사건이라는 판단은 철회한다. 무효화: RSP 1% 이상 하락과 HYG 52주 저점 이탈이 동반되면 전반 디레버리징으로 격상.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+    "https://www.proactiveinvestors.com/companies/news/1102960/markets-live-wall-street-technology-stocks-tumble-as-nvidia-filing-delay-and-openai-revenue-miss-rattle-investors-1102960.html"
+   ],
+   "cited_numbers": [
+    {
+     "value": 12,
+     "source": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+    },
+    {
+     "value": 8,
+     "source": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+    },
+    {
+     "value": 20,
+     "threshold": true
+    },
+    {
+     "value": 1,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "고용 감소 쇼크: 금리는 12월 이후 경로만 지웠다",
+   "anomaly_keys": [
+    "고용보고서 (NFP · 실업률)",
+    "US3M"
+   ],
+   "body": "비농업 고용 {{events.econ_results.0.metrics.payrolls.actual}}천 명(예상 +{{events.econ_results.0.metrics.payrolls.forecast}}천), 실업률 {{events.econ_results.0.metrics.unrate.actual}}%는 참가율 하락 탓. 5년물 {{market.US5Y.chg_1d}}bp, 30년물 {{market.US30Y.chg_1d}}bp로 앞쪽이 더 내렸지만 3개월물은 52주 최고, 다음 주 25bp 인상 확률은 여전히 94% 이상(보도). 채권은 12/9 인상은 그대로 두고 그 뒤 추가 인상만 덜어냈다. 금리 하락에도 주식이 빠진 건 금리가 아닌 AI 이익 문제라는 뜻. 무효화: 약한 지표에도 5년물이 5.0%를 다시 넘으면 기간 프리미엄·수급 요인으로 본다.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+   ],
+   "cited_numbers": [
+    {
+     "value": 25,
+     "source": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+    },
+    {
+     "value": 94,
+     "source": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+    },
+    {
+     "value": 5.0,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "비트코인 5만 달러 붕괴: 암호 리스크가 AI 매도와 엮였다",
+   "anomaly_keys": [
+    "BTC"
+   ],
+   "body": "비트코인 {{market.BTC.chg_1d}}%({{market.BTC.z_1d}}σ), 5일 {{market.BTC.chg_5d}}%로 52주 최저. 2년 만에 50,000달러 아래로, AI가 암호를 깰 수 있다는 우려가 전날 정보기관 경고에 이어 이어졌다(보도). 금 {{market.GOLD.chg_1d|+}}%, 은 {{market.SILVER.chg_1d|+}}%로 헤지 수요는 실물 금속 쪽에 머물렀다. 기술주와 같은 날 무너진 건 같은 고베타 성장 롱을 쥔 계좌의 동반 축소로 추정. 무효화: 기술주가 반등하는데 비트코인만 신저가를 이어가면 코인 고유 구조 문제로 본다.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+   ],
+   "cited_numbers": [
+    {
+     "value": 50000,
+     "source": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [
+  {
+   "key": "SOFR-IORB",
+   "reason": "배관 섹션에서 다룸 — 전날보다 좁아져 압박 완화 쪽"
+  },
+  {
+   "key": "DXY",
+   "reason": "고용 쇼크에 따른 금리 하락과 같은 이야기"
+  },
+  {
+   "key": "실업률 (UNRATE)",
+   "reason": "고용보고서 동인에서 함께 다룸"
+  }
+ ],
+ "plumbing": {
+  "body": "SOFR가 IORB 위 {{plumbing.sofr_minus_iorb_bp}}bp로 전날보다 좁아졌고 SRF 이용 {{plumbing.srf.accepted_b}}B — 월초 압박은 해소. 순유동성 {{plumbing.net_liquidity_b|r0}}B는 4주 평균 아래, TGA {{plumbing.tga_b|r0}}B, 역레포 {{plumbing.on_rrp_b}}B로 완충은 여전히 없다. IG OAS {{plumbing.ig_oas.delta|bp}}bp, CCC {{plumbing.ccc_oas.delta|bp|+}}bp로 신용은 주식 급락에 반응하지 않았다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "VIX",
+   "body": "S&P 500 200일선 아래에서 VIX 20 상향 돌파는 {{analogs.VIX.n|r0}}번. 20일 뒤 상승 비율 {{analogs.VIX.forward.SPY.20d.pct_positive|r0}}%, 중앙값 {{analogs.VIX.forward.SPY.20d.median}}%, 하위 10% {{analogs.VIX.forward.SPY.20d.p10}}%. 보유 시 최대 역행 중앙값 {{analogs.VIX.responses.SPY.max_adverse_20d.median}}%. 다음날 축소가 중앙값 기준 가장 나았지만(피한 손익 {{analogs.VIX.responses.SPY.sell_next_day_avoided.median|+}}%) 상승 비율은 반반이고, 60일로 늘리면 상승 비율 {{analogs.VIX.forward.SPY.60d.pct_positive|r0}}%·중앙값 {{analogs.VIX.forward.SPY.60d.median|+}}%. 2022-12-05는 FOMC 인상 주간 직전으로 지금과 닮았고 20일 {{analogs.VIX.closest.1.spy_20d}}%. 다른 점은 이번엔 신용이 조용하다는 것.",
+   "sources": [],
+   "cited_numbers": [
+    {
+     "value": 20,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "asset": "BTC",
+   "body": "같은 국면 비트코인 급락은 {{analogs.BTC.n|r0}}번뿐(n이 작아 기준점으로만). 20일 뒤 상승 비율 {{analogs.BTC.forward.BTC.20d.pct_positive|r0}}%, 중앙값 {{analogs.BTC.forward.BTC.20d.median}}%, 하위 10% {{analogs.BTC.forward.BTC.20d.p10}}%. 최대 역행 하위 10% {{analogs.BTC.responses.BTC.max_adverse_20d.p10}}%로 꼬리가 두껍다. 2022-11-07은 FTX 붕괴 초입으로 거래소 신용 사건이었고, 지금은 암호 기술 리스크라는 서사 문제라 회복 경로가 다를 수 있다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "헬스케어 {{sector_rank.0.chg_1d|+}}%, 부동산 {{sector_rank.1.chg_1d|+}}%, 필수소비재 {{sector_rank.2.chg_1d|+}}%가 위, 기술 {{market.XLK.chg_1d}}%가 꼴찌. 필수소비재는 52주 최고권 — 자금은 시장을 떠나지 않고 방어주로 옮겼다. 금리 하락에 유틸리티가 {{market.XLU.chg_1d}}%로 빠진 건 데이터센터 전력 테마로 AI와 묶여 팔린 것으로 추정.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "12/9 FOMC 25bp 인상 뒤 성명·점도표가 추가 인상을 열어두고 5년물 5.0% 재돌파(현재 {{market.US5Y.close}}%)",
+   "implication": "고용 약세에도 긴축 경로 유지 — 성장주·코인 압박 가중"
+  },
+  {
+   "condition": "RSP 1% 이상 하락과 HYG 76.24(52주 저점) 이탈 동반",
+   "implication": "대형 기술주 문제가 전반 디레버리징으로 확산"
+  },
+  {
+   "condition": "VIX 25 돌파(현재 {{market.VIX.close}})와 MOVE 100 동반 상승",
+   "implication": "주식 고유 공포가 금리 변동성까지 번짐 — 배관 압박 재점검 필요"
+  },
+  {
+   "condition": "12/10 CPI 뒤 10년물 5.17% 돌파(현재 {{market.US10Y.close}}%)",
+   "implication": "인플레 재가속 — 금리 하락으로 받친 방어주 회전도 흔들림"
+  },
+  {
+   "condition": "비트코인 45,000달러 하회",
+   "implication": "52주 신저가 연장 — 암호 리스크 서사가 가격에 고착"
+  }
+ ],
+ "risks": [
+  "OpenAI·엔비디아 우려가 해소되면 쏠린 숏이 되돌려지며 기술주가 급반등할 수 있다",
+  "FOMC가 약한 고용을 이유로 인상 뒤 동결을 강하게 시사하면 금리 급락과 함께 회전 방향이 뒤집힐 수 있다"
+ ],
+ "written_at": "2026-12-04T21:43:11Z",
+ "model": "claude-opus-5-5"
+}
