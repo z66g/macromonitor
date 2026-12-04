@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:42:06+00:00",
+ "updated": "2026-12-04T16:41:48+00:00",
  "results": {
   "2026-11-13|생산자물가 (PPI)": {
    "indicator": "ppi",
@@ -398,6 +398,70 @@
    "researched_at": "2026-12-03T16:41:45+00:00",
    "model": "claude-sonnet-5-5",
    "published_at": "2026-12-03T16:42:06+00:00"
+  },
+  "2026-12-04|고용보고서 (NFP · 실업률)": {
+   "indicator": "nfp",
+   "date": "2026-12-04",
+   "name": "고용보고서 (NFP · 실업률)",
+   "period": "2026-11",
+   "primary": "payrolls",
+   "metrics": {
+    "payrolls": {
+     "actual": -6,
+     "forecast": 90,
+     "previous": 165,
+     "previous_revised": 144,
+     "label": "비농업 고용 증감",
+     "unit": "K"
+    },
+    "unrate": {
+     "actual": 4.0,
+     "forecast": 4.1,
+     "previous": 4.1,
+     "previous_revised": null,
+     "label": "실업률",
+     "unit": "%"
+    }
+   },
+   "surprise": "below",
+   "interpretation": "비농업 고용 -6천 명으로 예상(+9만) 크게 하회, 실업률 4.0%는 경제활동 참가 감소 영향 — 고용 둔화 신호가 뚜렷하다.",
+   "sources": [
+    "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed",
+    "https://www.thestar.com.my/business/business-news/2026/11/30/steady-jobs-to-keep-fed-focused-on-inflation",
+    "https://dailycaller.com/2026/12/04/us-labor-market-stalls-as-employers-shed-6000-jobs-in-november/"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-04T16:41:33+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-04T16:41:48+00:00"
+  },
+  "2026-12-04|실업률 (UNRATE)": {
+   "indicator": "unrate",
+   "date": "2026-12-04",
+   "name": "실업률 (UNRATE)",
+   "period": "2026-11",
+   "primary": "unrate",
+   "metrics": {
+    "unrate": {
+     "actual": 4.0,
+     "forecast": 4.1,
+     "previous": 4.1,
+     "previous_revised": null,
+     "label": "실업률",
+     "unit": "%"
+    }
+   },
+   "surprise": "below",
+   "interpretation": "실업률 4.0%로 예상(4.1%)·직전치보다 0.1%p 낮지만 경제활동 참가율 하락(61.8%)에 따른 것.",
+   "sources": [
+    "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed",
+    "https://www.thestar.com.my/business/business-news/2026/11/30/steady-jobs-to-keep-fed-focused-on-inflation",
+    "https://dailycaller.com/2026/12/04/us-labor-market-stalls-as-employers-shed-6000-jobs-in-november/"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-04T16:41:33+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-04T16:41:48+00:00"
   }
  },
  "pending": {
