@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T04:02:04+00:00",
+  "checked_at": "2026-12-06T03:40:17+00:00",
   "status": "warn",
   "checks": [
     {
@@ -15,27 +15,27 @@
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 2.6h 전 · 실업률 2026-11 (발표 2026-12-04)"
+      "detail": "캐시 2.3h 전 · 실업률 2026-11 (발표 2026-12-04)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 2.3h 전"
+      "detail": "빈 시리즈 없음 · 캐시 1.9h 전"
     },
     {
       "name": "시세 스냅샷",
       "status": "ok",
-      "detail": "33종목 · 저장 0.1h 전 · 6h 넘은 종목 없음"
+      "detail": "33종목 · 저장 0.3h 전 · 6h 넘은 종목 없음"
     },
     {
       "name": "이벤트 캘린더",
       "status": "ok",
-      "detail": "45건 · error=None"
+      "detail": "46건 · error=None"
     },
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (347일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (346일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -50,17 +50,17 @@
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (33일 전)"
+      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (34일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "199건 · 번역 195건 (98%) · 수집 0.4h 전"
+      "detail": "199건 · 번역 199건 (100%) · 수집 0.1h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 1.0h 전 · 4건"
+      "detail": "생성 0.7h 전 · 5건"
     },
     {
       "name": "H.4.1 이력",
@@ -95,27 +95,7 @@
     {
       "name": "GitHub Actions 실패(24h)",
       "status": "warn",
-      "detail": "['Daily Facts (03:52Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (15:00Z)']"
-    }
-  ],
-  "diagnosis": [
-    {
-      "check": "헬스체크 실행 시각",
-      "likely_cause": "checked_at(12-05 04:02Z)이 19시간 넘게 지났고 12-05 23:00Z 예약 점검이 아직 커밋되지 않음 — GitHub schedule 지연·누락 가능성.",
-      "suggested_fix": ".github/workflows/health-check.yml 실행 이력을 확인하고 필요하면 workflow_dispatch로 수동 실행 (cron-job.org dispatch 이중화 검토).",
-      "confidence": "medium"
-    },
-    {
-      "check": "이벤트 결과",
-      "likely_cause": "2026-12-03 내구재 주문이 data/econ_results_ai.json에 한 번도 조사되지 않음(12-03 22:40Z·12-04 16:40Z 에이전트 실행 모두 해당 키 없음) — 발표 지연 여부는 이 세션에서 확인 불가.",
-      "suggested_fix": "ops/routines/econ.md 대상 선정 규칙과 Census 실제 발표일을 확인하고, 필요하면 다음 예약 실행(12-07 16:40Z)에서 내구재 주문을 재조사하게 할 것.",
-      "confidence": "low"
-    },
-    {
-      "check": "GitHub Actions 실패(24h)",
-      "likely_cause": "Daily Facts(03:52Z) 실패 — 12-04 세션 리포트는 이미 게시됐고 12-05는 토요일(세션 없음)이라 영향 작음, 원인은 로그 미확인.",
-      "suggested_fix": "scripts/build_daily_facts.py 해당 실행 로그 확인 (daily-facts.yml); 다음 화요일 세션 전 재발 여부 점검.",
-      "confidence": "low"
+      "detail": "['Daily Facts (03:52Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)', 'Generate News Digest (15:00Z)']"
     }
   ]
 }
