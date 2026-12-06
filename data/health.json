@@ -97,5 +97,25 @@
       "status": "warn",
       "detail": "['Daily Facts (03:52Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)', 'Generate News Digest (15:00Z)']"
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "헬스체크 실행 시점",
+      "likely_cause": "checked_at(12-06 03:40Z)이 20시간 전 — 23:00Z 예약 실행이 아직 커밋되지 않음; GitHub schedule 지연(최근 며칠 03~04Z 실행)으로 보이며 진단은 직전 점검 결과 기준.",
+      "suggested_fix": "health-check.yml 실행 이력 확인, 필요 시 cron-job.org dispatch로 보강.",
+      "confidence": "medium"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "내구재 주문 10월분은 11-25에 이미 게시됨(econ_results.json); 12-03 항목은 캘린더의 중복·오날짜 항목으로 보이며 11월분은 12-23 예정 — 실제 누락이 아닐 가능성.",
+      "suggested_fix": "data/econ_calendar.json의 2026-12-03|내구재 주문 출처(Worker /calendar 의 FRED release 95 일정)를 확인하고, 맞다면 health_check.py 누락 판정에서 제외.",
+      "confidence": "low"
+    },
+    {
+      "check": "GitHub Actions 실패(24h)",
+      "likely_cause": "Daily Facts 03:52Z 1회 실패는 GitHub schedule 지연·일시 오류로 보이며 이후 세션(12-04) 리포트는 정상 게시, 뉴스 다이제스트는 복구됨.",
+      "suggested_fix": "재발 시 daily-facts.yml 로그 확인; 현재 조치 불필요.",
+      "confidence": "medium"
+    }
   ]
 }
