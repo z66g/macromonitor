@@ -1,0 +1,176 @@
+{
+ "session": "2026-12-07",
+ "headline": "테슬라·엔비디아 개별 악재가 지수를 눌렀고, 채권은 인상 '다음'만 본다",
+ "regime": {
+  "label": "transition",
+  "one_liner": "S&P 500이 200일선 아래({{market.SPY.vs_200dma_pct}}%)에 머물고 VIX {{market.VIX.close}}, 하이일드 ETF는 52주 최저다. 순유동성은 4주 평균 위라 배관이 받치고 있어 위험회피로 기운 전환 국면으로 본다.",
+  "cited_numbers": []
+ },
+ "yesterday_check": [
+  {
+   "point": "RSP 1% 이상 하락과 HYG 76.24 이탈 동반",
+   "outcome": "RSP {{market.RSP.chg_1d}}%, HYG {{market.HYG.close}}로 52주 최저 — 신용 쪽만 충족, 전반 디레버리징 격상은 보류",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 1,
+     "threshold": true
+    },
+    {
+     "value": 76.24,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "VIX 25 돌파와 MOVE 100 동반 상승",
+   "outcome": "VIX {{market.VIX.close}}({{market.VIX.chg_1d|+}}%), MOVE {{market.MOVE.close|r1}} — 미충족",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 25,
+     "threshold": true
+    },
+    {
+     "value": 100,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "비트코인 45,000달러 하회",
+   "outcome": "12/6 기준 {{market.BTC.close|r0}}달러, 하루 {{market.BTC.chg_1d|+}}% 반등 — 미충족",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 45000,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "지배구조·딜 실패, 두 개별 악재가 지수를 끌었다",
+   "anomaly_keys": [
+    "QQQ",
+    "SPY"
+   ],
+   "body": "QQQ {{market.QQQ.chg_1d}}%, 기술 {{market.XLK.chg_1d}}%, 임의소비재 {{market.XLY.chg_1d}}%. 테슬라는 스페이스X 합병 협상이 가치평가 이견으로 끝나며 10% 안팎, 엔비디아는 10-Q 지연·내부통제 중대 결함 공시 여파로 5% 안팎 더 빠졌다(보도). 통신만 {{market.XLC.chg_1d|+}}%로 올랐다. 다만 이번엔 동일가중 {{market.RSP.chg_1d}}%, 러셀2000 {{market.IWM.chg_1d}}%도 같이 밀렸다 — 금요일처럼 대형주만의 문제가 아니라 FOMC 앞 위험 노출 전반을 줄인 것으로 본다. 하이일드 ETF가 52주 최저인 것도 같은 방향. 무효화: 엔비디아가 연장 기한(12/9) 안에 재작성 없이 10-Q를 내고 RSP가 먼저 회복하면 개별 악재로 되돌린다.",
+   "sources": [
+    "https://www.benzinga.com/markets/equities/26/12/63926426/stock-market-today-tesla-spacex-merger-talks-end-nvidia-10q",
+    "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+   ],
+   "cited_numbers": [
+    {
+     "value": 10,
+     "source": "https://www.benzinga.com/markets/equities/26/12/63926426/stock-market-today-tesla-spacex-merger-talks-end-nvidia-10q"
+    },
+    {
+     "value": 5,
+     "source": "https://www.benzinga.com/markets/equities/26/12/63926426/stock-market-today-tesla-spacex-merger-talks-end-nvidia-10q"
+    }
+   ]
+  },
+  {
+   "title": "인상은 끝난 가격, 3개월물은 그 너머를 산다",
+   "anomaly_keys": [
+    "US3M",
+    "DXY"
+   ],
+   "body": "3개월물 {{market.US3M.close}}%로 52주 최고, 5일 {{market.US3M.chg_5d|+}}bp. 반면 5년 {{market.US5Y.chg_1d|+}}bp, 10년 {{market.US10Y.chg_1d|+}}bp로 장기물은 쉬었다. 12/9 25bp 인상 확률은 94% 이상, 50bp도 5% 넘게 남아 있다(보도). 3개월물이 IORB {{plumbing.iorb}}% 위에 있는 건 이번 인상에 더해 1~2월 추가분 일부까지 가격에 넣었다는 뜻. 3년물 경매는 응찰률 {{events.auctions.0.btc}}배(6회 평균 {{events.auctions.0.btc_avg6}})로 해외 수요가 4월 이후 가장 강했다는 보도. 달러는 52주 고점 근처지만 이날 {{market.DXY.chg_1d}}%. 앞쪽은 매파 위험을 다 넣었고 장기물은 경매 수요와 기대인플레 하락(1년 3.5%)에 받쳤다. 무효화: 점도표가 추가 인상을 닫는데도 3개월물이 안 내려오면 단기물 공급 부담으로 본다.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+    "https://www.zerohedge.com/markets/stellar-3-year-auction-stops-through-most-foreign-demand-april"
+   ],
+   "cited_numbers": [
+    {
+     "value": 25,
+     "source": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html"
+    },
+    {
+     "value": 94,
+     "source": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html"
+    },
+    {
+     "value": 50,
+     "source": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html"
+    },
+    {
+     "value": 5,
+     "source": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html"
+    },
+    {
+     "value": 3.5,
+     "source": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html"
+    }
+   ]
+  },
+  {
+   "title": "비트코인: 강제 매도는 멈췄지만 반등은 작다",
+   "anomaly_keys": [
+    "BTC"
+   ],
+   "body": "5일 누적 {{market.BTC.chg_5d}}%({{market.BTC.z_5d}}σ), 200일선 대비 {{market.BTC.vs_200dma_pct}}%. 12/6 하루 {{market.BTC.chg_1d|+}}%로 숨을 돌렸지만 지난주 양자 경고·AI 매도 이후 새 촉매는 확인하지 못했다 — 청산이 일단락된 기술적 반등으로 추정. 현물 ETF 자금은 12/1까지 9거래일 연속 유출(보도)이라 받아줄 실수요가 아직 안 보인다. 팩트시트 값은 일요일 기준이라 월요일 주식 매도는 반영되지 않았다. 같은 국면 유사 사례는 {{analogs.BTC.n|r0}}건뿐이라 통계 기준점이 없다. 무효화: 45,000달러를 깨면 반등이 아니라 하락 연장으로 본다.",
+   "sources": [
+    "https://en.cryptonomist.ch/2026/12/01/bitcoin-price-rebound-2/"
+   ],
+   "cited_numbers": [
+    {
+     "value": 45000,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [
+  {
+   "key": "SOFR-IORB",
+   "reason": "배관 섹션에서 다룸 — 금요일보다 더 좁아져 압박은 사실상 해소"
+  }
+ ],
+ "plumbing": {
+  "body": "SOFR−IORB {{plumbing.sofr_minus_iorb_bp}}bp, SRF {{plumbing.srf.accepted_b}}B로 단기자금은 조용하다. 순유동성 {{plumbing.net_liquidity_b|r0}}B는 4주 평균 {{plumbing.nl_4w_avg_b|r0}}B 위 — TGA가 5일 {{plumbing.tga_daily.chg_5d_b}}B 줄며 돈을 풀었다. 역레포는 {{plumbing.on_rrp_b}}B로 완충이 없고 레포는 수축 국면. 인상 뒤 IORB가 올라가면 SOFR가 따라붙는지, 12/15 세금·국채 결제일에 다시 IORB 위로 벌어지는지가 관건. IG OAS {{plumbing.ig_oas.delta|bp|+}}bp, CCC {{plumbing.ccc_oas.delta|bp|+}}bp(12/4)로 신용은 천천히 넓어진다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "DXY",
+   "body": "S&P 500 200일선 아래에서 달러 52주 신고가는 {{analogs.DXY.n|r0}}번. S&P 500 20일 뒤 상승 비율 {{analogs.DXY.forward.SPY.20d.pct_positive|r0}}%, 중앙값 {{analogs.DXY.forward.SPY.20d.median|+}}%지만 하위 10%는 {{analogs.DXY.forward.SPY.20d.p10}}%, 60일로 늘리면 상승 비율 {{analogs.DXY.forward.SPY.60d.pct_positive|r0}}%로 떨어진다. 보유 시 최대 역행 중앙값 {{analogs.DXY.responses.SPY.max_adverse_20d.median}}%. 중앙값으론 보유가 가장 나았고 다음날 축소는 오히려 손해({{analogs.DXY.responses.SPY.sell_next_day_avoided.median}}%)였지만, 꼬리가 두꺼워 역행을 견딜 수 있을 때의 이야기다. 대표 사례는 모두 2022년: 9/21 FOMC 인상일 뒤 20일 {{analogs.DXY.closest.5.spy_20d|+}}%, 7/14 CPI 충격 뒤엔 {{analogs.DXY.closest.3.spy_20d|+}}%. 같은 점은 인상 중 달러 고점, 다른 점은 당시 인상 폭이 3배였고 사례가 한 해에 몰려 독립적이지 않다는 것.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "통신 {{sector_rank.0.chg_1d|+}}%만 올랐고 기술 {{market.XLK.chg_1d}}%, 산업재 {{market.XLI.chg_1d}}%, 임의소비재 {{market.XLY.chg_1d}}%가 바닥. 임의소비재 낙폭은 대부분 테슬라 몫. 눈여겨볼 곳은 산업재 — 개별 악재가 없는데 기술과 같은 폭으로 빠져, 경기민감 노출까지 덜어냈다. 필수소비재는 1년 범위 상위 {{market.XLP.pctile_1y|r0}}분위, 헬스케어 {{market.XLV.pctile_1y|r0}}분위로 방어주 쏠림이 3거래일째. 금리가 내렸는데도 유틸리티 {{market.XLU.chg_1d}}% — 금리보다 AI 전력 테마와 묶여 움직인다.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "12/9 FOMC 점도표가 2027년 추가 인상을 열어두고 5년물 5.0% 재돌파(현재 {{market.US5Y.close}}%)",
+   "implication": "인상 경로가 길어짐 — 성장주·코인 압박과 달러 신고가 연장"
+  },
+  {
+   "condition": "엔비디아 12/9 연장 기한까지 10-Q 미제출 또는 재무제표 재작성 언급",
+   "implication": "개별 지배구조 문제가 AI 대형주 전반 밸류에이션 할인으로 번짐"
+  },
+  {
+   "condition": "HYG 76 하회 지속과 CCC OAS 14% 돌파(현재 {{plumbing.ccc_oas.current}}%)",
+   "implication": "주식 조정이 신용으로 전이 — 전반 디레버리징으로 격상"
+  },
+  {
+   "condition": "12/10 CPI 뒤 10년물 5.17% 돌파(현재 {{market.US10Y.close}}%)",
+   "implication": "인상 뒤에도 인플레 재가속 — 장기물 기간 프리미엄 재확대"
+  },
+  {
+   "condition": "SOFR가 인상 뒤 새 IORB 위 5bp 이상(현재 {{plumbing.sofr_minus_iorb_bp}}bp)",
+   "implication": "역레포 완충 없는 상태에서 연말 자금 경색 재점검 필요"
+  }
+ ],
+ "risks": [
+  "엔비디아가 깨끗한 10-Q를 내고 FOMC가 인상 종료를 시사하면 쏠린 방어주 포지션이 빠르게 되돌려질 수 있다",
+  "연준이 인상 폭을 키우면 앞쪽 금리와 달러가 한 번 더 튀며 신용 전이가 앞당겨질 수 있다"
+ ],
+ "written_at": "2026-12-07T21:42:46Z",
+ "model": "claude-opus-5-5"
+}
