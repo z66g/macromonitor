@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25T21:34:13Z",
+  "updated": "2026-12-07T21:33:00Z",
   "entries": {
     "91282CRW3|2026-11-09": {
       "summary": "🎯 총평: Average\n1. Tail: +0.5 bp. WI 4.622% 대비 4.627%로 소폭 tail이 나 단기물 금리에 약한 상방 압력을 남겼다.\n2. BTC: 2.53x vs 6avg 2.64x. 2025년 8월 이후 최저 응찰률로 수요가 평균을 밑돌았다.\n3. Indirect 55.5% vs 6avg 63.02%. 해외 수요는 약 15개월 만에 최저로 뚜렷이 위축됐다. PD 9.5% vs 6avg 12.2%. 직접응찰(35.0%)이 빈자리를 메워 딜러 부담은 오히려 가벼웠다.\n4. 결론: 해외 수요 공백을 국내 직접응찰이 막아낸 무난한 결과지만, 리펀딩 주간 첫 경매부터 tail이 나며 프런트엔드 금리 하락 여력이 제한됨을 보여줬다.",
@@ -89,6 +89,17 @@
         "https://www.newsquawk.com/headlines/us-sells-usd-44bln-of-7-year-notes-tail-1bps"
       ],
       "researched_at": "2026-11-25T21:34:13Z",
+      "model": "claude-opus-5-5"
+    },
+    "91282CSB8|2026-12-07": {
+      "summary": "🎯 총평: Average\n1. Tail: -0.8 bp. WI 4.827% 대비 4.819%로 낙찰되는 stop-through라 단기물 금리에 약한 하방 압력을 줬다.\n2. BTC: 2.74x vs 6avg 2.64x. 응찰 배율이 직전 6회 평균을 웃돌아 수요가 탄탄했다.\n3. Indirect 70.2% vs 6avg 61.8%. 해외·기관 수요가 평균을 크게 웃돌며 물량을 흡수했다. PD 7.9% vs 6avg 11.0%. 딜러 떠안기 부담이 낮아 소화가 깔끔했다.\n4. 결론: 4.8%대 3년물에 해외 수요가 몰린 만큼 단기 구간 금리 상단이 막혀 있다는 신호이며, 딜러 재고 부담이 없어 유동성 측면의 압박도 제한적이다.",
+      "tail_bps": -0.8,
+      "wi_rate": 4.827,
+      "sources": [
+        "https://investinglive.com/forex/us-finds-strong-demand-in-three-year-treasury-note-sale/",
+        "https://www.rttnews.com/3721040/three-year-note-auction-attracts-above-average-demand.aspx"
+      ],
+      "researched_at": "2026-12-07T21:33:00Z",
       "model": "claude-opus-5-5"
     }
   }
