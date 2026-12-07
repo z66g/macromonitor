@@ -100,5 +100,25 @@
         "Generate News Digest (15:00Z)"
       ]
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "GitHub Actions 실패(24h)",
+      "likely_cause": "Gemini가 가끔 {items:[...]} 대신 최상위 리스트를 반환해 build_news_digest.py:164의 parsed.get('items')가 AttributeError로 종료(03:00Z·15:00Z 실패, 이후 06~21시Z 실행은 성공해 기존 다이제스트 유지).",
+      "suggested_fix": "scripts/build_news_digest.py에서 parsed가 list면 {'items': parsed}로 정규화하거나 dict가 아니면 재시도/실패 처리.",
+      "confidence": "high"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "내구재 주문(12-03)은 헬스체크(03:58Z) 이후 econ-results-merge가 게시해 현재는 해소됨; 실업수당은 연속청구(CCSA)가 에이전트가 쓴 기준기간 2026-11-28로 FRED에 아직 없어 보류 지속(연속청구는 신규청구보다 1주 늦은 기간이라 기간 라벨 오류 가능성).",
+      "suggested_fix": "data/econ_results_ai.json의 '2026-12-03|실업수당' continuing 기준기간 확인(ops/routines/econ.md), 이후 merge_econ_results.py 재검증 대기.",
+      "confidence": "medium"
+    },
+    {
+      "check": "점검 시각",
+      "likely_cause": "checked_at이 약 20시간 전이나 health-check.yml의 23:00Z 예약이 매일 03~04Z로 지연 실행되는 패턴(12-05~07 동일)이라 미실행이 아님.",
+      "suggested_fix": "조치 불필요(GitHub schedule 지연; 필요 시 cron-job.org dispatch 추가).",
+      "confidence": "high"
+    }
   ]
 }
