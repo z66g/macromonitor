@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:41:48+00:00",
+ "updated": "2026-12-07T22:41:14+00:00",
  "results": {
   "2026-11-13|생산자물가 (PPI)": {
    "indicator": "ppi",
@@ -398,6 +398,33 @@
    "researched_at": "2026-12-03T16:41:45+00:00",
    "model": "claude-sonnet-5-5",
    "published_at": "2026-12-03T16:42:06+00:00"
+  },
+  "2026-12-03|내구재 주문": {
+   "indicator": "durable",
+   "date": "2026-12-03",
+   "name": "내구재 주문",
+   "period": "2026-10",
+   "primary": "mom",
+   "metrics": {
+    "mom": {
+     "actual": 0.2,
+     "forecast": null,
+     "previous": 1.8,
+     "previous_revised": 2.0,
+     "label": "내구재 주문 MoM",
+     "unit": "%"
+    }
+   },
+   "surprise": null,
+   "interpretation": "10월 내구재 주문 확정치는 +0.2%로 11월 25일 속보치와 같고, 9월은 2.0%로 상향 수정된 상태 유지 — 핵심 자본재 수주는 1.2% 증가.",
+   "sources": [
+    "https://www.naw.org/mdm/news/u-s-durable-goods-orders-edge-up-0-2-in-october-up-12-8-yoy/",
+    "https://investinglive.com/news/us-factory-orders-for-the-month-of-october-rise-by-a-greater-1-0-versus-0-4-estimate/"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-07T22:41:00+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-07T22:41:14+00:00"
   },
   "2026-12-04|고용보고서 (NFP · 실업률)": {
    "indicator": "nfp",
