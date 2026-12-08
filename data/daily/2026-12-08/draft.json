@@ -1,0 +1,134 @@
+{
+ "session": "2026-12-08",
+ "headline": "FOMC 전날 소프트웨어만 되샀고, 10년물은 경매 수요에 {{market.US10Y.close|r2}}%에서 멈췄다",
+ "regime": {
+  "label": "transition",
+  "one_liner": "S&P 500이 반등했지만 동일가중은 보합, 러셀2000은 하락이라 폭이 좁다. 200일선 아래·VIX {{market.VIX.close}}에 3개월물·달러가 52주 고점권이고 순유동성만 4주 평균 위라 전환 국면을 유지한다.",
+  "cited_numbers": []
+ },
+ "yesterday_check": [
+  {
+   "point": "HYG 76 하회 지속과 CCC OAS 14% 돌파",
+   "outcome": "HYG {{market.HYG.close}}로 76 위에서 버텼고 CCC OAS {{plumbing.ccc_oas.current}}%(12/7) — 미충족, 신용 전이 판단 보류",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 76,
+     "threshold": true
+    },
+    {
+     "value": 14,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "엔비디아 12/9 연장 기한까지 10-Q 미제출",
+   "outcome": "아직 기한 전. 회사는 수요일까지 마무리한다는 입장이고 주가는 보합 근처에서 끝났다(보도) — 판정은 오늘",
+   "hit": false,
+   "cited_numbers": []
+  }
+ ],
+ "drivers": [
+  {
+   "title": "반등은 소프트웨어·통신 몇 종목의 되사기였다",
+   "anomaly_keys": [],
+   "body": "S&P 500 {{market.SPY.chg_1d|+}}%, QQQ {{market.QQQ.chg_1d|+}}%인데 동일가중 {{market.RSP.chg_1d}}%, 러셀2000 {{market.IWM.chg_1d|+}}%. 통신 {{market.XLC.chg_1d|+}}%·기술 {{market.XLK.chg_1d|+}}%가 끌었고 필수소비재 {{market.XLP.chg_1d|+}}%, 유틸리티 {{market.XLU.chg_1d|+}}%는 밀렸다. 마이크로소프트·크라우드스트라이크·팔란티어 등 소프트웨어가 올랐고 반도체는 약했으며, 엔비디아는 10-Q 기한을 앞두고 보합 근처에 그쳤다(보도). 확인된 새 촉매는 없어 3주 쌓인 방어주 쏠림 일부를 소프트웨어 숏 정리 자금으로 돌린 포지션 조정으로 본다. VIX {{market.VIX.chg_1d|+}}%는 FOMC 전 헤지를 덜 산 결과. 무효화: FOMC 뒤 RSP·IWM이 따라붙지 않고 QQQ만 다시 50일선({{market.QQQ.vs_50dma_pct}}% 아래)에서 밀리면 단발성 되사기로 본다.",
+   "sources": [
+    "https://www.tipranks.com/news/u-s-stocks-close-higher-and-snap-losing-streak",
+    "https://en.bloomingbit.io/feed/news/126189",
+    "https://time.news/u-s-stock-futures-rise-as-chip-stocks-rebound-before-fed-decision/"
+   ],
+   "cited_numbers": []
+  },
+  {
+   "title": "앞쪽은 인상을 다 샀고, 10년물은 실수요가 막았다",
+   "anomaly_keys": [
+    "US3M",
+    "SOFR-IORB",
+    "DXY"
+   ],
+   "body": "3개월물 {{market.US3M.close}}%로 52주 최고, 20일 {{market.US3M.chg_20d|+}}bp. 내일 25bp 인상 확률은 94.9%로 보도됐다. SOFR는 IORB 위 {{plumbing.sofr_minus_iorb_bp}}bp로 소폭 높지만 SRF {{plumbing.srf.accepted_b}}B라 자금 경색이 아니라 인상 직전 단기물이 새 금리대를 선반영한 결과로 본다. 10년물은 {{market.US10Y.close}}%로 보합. 10년물 경매는 WI 4.986% 대비 4.977% stop-through, 딜러 인수 4.0%로 6회 평균 7.08%의 절반 수준이었다. 5% 부근에서는 장기 실수요가 들어온다는 뜻이고, 달러 {{market.DXY.close}}가 52주 고점 {{market.DXY.high_52w}} 바로 아래에 있는 것도 같은 금리 우위 이야기다. 무효화: 인상 뒤에도 SOFR가 새 IORB 위 5bp 이상 벌어지면 배관 문제로 격상한다.",
+   "sources": [
+    "https://financefeeds.com/alphabet-goog-stock-287-tuesday-gains-after-shrugging-off-nvidia-drop-bull-297-bear-280/",
+    "https://investinglive.com/news/the-us-treasury-sells-39-b-of-10-year-notes-at-a-high-yield-of-4-977/",
+    "https://www.zerohedge.com/markets/strong-10y-auction-stops-through-dealers-drop-second-lowest-record"
+   ],
+   "cited_numbers": [
+    {
+     "value": 25,
+     "source": "https://financefeeds.com/alphabet-goog-stock-287-tuesday-gains-after-shrugging-off-nvidia-drop-bull-297-bear-280/"
+    },
+    {
+     "value": 94.9,
+     "source": "https://financefeeds.com/alphabet-goog-stock-287-tuesday-gains-after-shrugging-off-nvidia-drop-bull-297-bear-280/"
+    },
+    {
+     "value": 4.986,
+     "source": "https://investinglive.com/news/the-us-treasury-sells-39-b-of-10-year-notes-at-a-high-yield-of-4-977/"
+    },
+    {
+     "value": 4.977,
+     "source": "https://investinglive.com/news/the-us-treasury-sells-39-b-of-10-year-notes-at-a-high-yield-of-4-977/"
+    },
+    {
+     "value": 4.0,
+     "source": "https://investinglive.com/news/the-us-treasury-sells-39-b-of-10-year-notes-at-a-high-yield-of-4-977/"
+    },
+    {
+     "value": 7.08,
+     "source": "https://investinglive.com/news/the-us-treasury-sells-39-b-of-10-year-notes-at-a-high-yield-of-4-977/"
+    },
+    {
+     "value": 5,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [],
+ "plumbing": {
+  "body": "순유동성 {{plumbing.net_liquidity_b|r0}}B로 4주 평균 {{plumbing.nl_4w_avg_b|r0}}B 위. TGA가 5일 {{plumbing.tga_daily.chg_5d_b}}B 줄어 지급으로 돈을 풀었다. 역레포 {{plumbing.on_rrp_b}}B로 완충은 없고 레포 지표는 엇갈린다. IG OAS {{plumbing.ig_oas.delta|bp|+}}bp, CCC {{plumbing.ccc_oas.delta|bp|+}}bp(12/7)로 신용은 주식 반등을 따라오지 않았다. 12/15 세금·국채 결제일에 TGA가 다시 차오르며 이 완충이 되돌려지는지가 다음 점검.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "DXY",
+   "body": "S&P 500 200일선 아래 달러 52주 신고가 {{analogs.DXY.n|r0}}번을 달러 자신의 경로로 보면 고점이 오래 버티지 못했다. 5일 뒤 달러 상승 비율 {{analogs.DXY.forward.DXY.5d.pct_positive|r0}}%, 중앙값 {{analogs.DXY.forward.DXY.5d.median}}%, 20일 하위 10%는 {{analogs.DXY.forward.DXY.20d.p10}}%. 금은 5일 상승 비율 {{analogs.DXY.forward.GOLD.5d.pct_positive|r0}}%로 달러 고점 뒤 먼저 반응했다. 주식 쪽 20일 보유 중앙값 {{analogs.DXY.responses.SPY.hold_20d.median|+}}%보다 눈여겨볼 건 최대 역행 하위 10% {{analogs.DXY.responses.SPY.max_adverse_20d.p10}}%(2008년 포함)다. 2022-04-06(QT 속도 공개 의사록 직후, VIX {{analogs.DXY.closest.0.vix_level}})과 2022-08-22(잭슨홀 직전)은 20일 뒤 각각 {{analogs.DXY.closest.0.spy_20d|+}}%, {{analogs.DXY.closest.4.spy_20d|+}}% — 둘 다 연준이 긴축 강도를 재확인한 구간이었다. 이번 FOMC가 같은 역할을 할지가 갈림길이고, 사례가 2022년에 몰려 독립적이지 않다는 한계가 있다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "통신·기술이 위, 소재 {{market.XLB.chg_1d|+}}%·유틸리티가 아래. 어긋난 곳은 소재 — 구리 {{market.COPPER.chg_1d|+}}%, 은 {{market.SILVER.chg_1d|+}}%로 금속이 올랐는데 소재주는 빠졌다(원자재 반등 원인은 확인 못 함). 필수소비재는 1년 범위 {{market.XLP.pctile_1y|r0}}분위에서 처음 밀려 방어주 쏠림이 하루 쉬었다. 금리가 그대로인데 유틸리티가 빠진 것도 금리보다 자금 이동 쪽으로 읽힌다.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "12/9 FOMC 점도표가 2027년 추가 인상을 열어두고 5년물 5.0% 재돌파(현재 {{market.US5Y.close}}%)",
+   "implication": "인상 경로 연장 — 달러 105 돌파와 성장주 재압박"
+  },
+  {
+   "condition": "인상 뒤 SOFR가 새 IORB 위 5bp 이상 또는 SRF 이용 10B 초과",
+   "implication": "앞쪽 금리 상승이 선반영이 아니라 지준 부족 신호로 바뀜"
+  },
+  {
+   "condition": "엔비디아 12/9 기한 내 10-Q 미제출 또는 재작성 언급",
+   "implication": "반도체 약세가 소프트웨어 되사기까지 꺾음"
+  },
+  {
+   "condition": "12/10 CPI 뒤 10년물 5.10% 돌파(현재 {{market.US10Y.close}}%)",
+   "implication": "경매로 확인된 5% 실수요선이 뚫림 — 기간 프리미엄 재확대"
+  },
+  {
+   "condition": "RSP가 FOMC 뒤 2거래일 안에 1% 이상 오르지 못함",
+   "implication": "반등이 몇 종목 숏 정리에 그침 — 전환 국면이 위험회피로 기울 수 있음"
+  }
+ ],
+ "risks": [
+  "FOMC가 인상 종료를 분명히 하면 앞쪽 금리와 달러가 동시에 꺾이며 쏠린 방어주·달러 롱이 빠르게 되돌려질 수 있다",
+  "엔비디아 10-Q에 예상 밖 재작성 내용이 나오면 AI 대형주 전반 밸류에이션 할인으로 번질 수 있다"
+ ],
+ "written_at": "2026-12-08T21:42:19Z",
+ "model": "claude-opus-5-5"
+}
