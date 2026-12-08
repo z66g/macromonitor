@@ -100,5 +100,25 @@
         "Generate News Digest (00:44Z)"
       ]
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "점검 실행 지연",
+      "likely_cause": "checked_at(07:59Z)이 15시간 넘음 — health-check.yml의 23:00Z schedule이 GitHub 지연(최근 3~9시간 지연 패턴)으로 아직 실행되지 않은 것으로 보임, 오늘 점검 미실행.",
+      "suggested_fix": "health-check.yml을 cron-job.org dispatch로 전환하거나 지연이 계속되면 Actions 상태 확인.",
+      "confidence": "medium"
+    },
+    {
+      "check": "GitHub Actions 실패(24h)",
+      "likely_cause": "Gemini가 items 요소를 객체가 아닌 리스트로 반환해 build_news_digest.py 164행 poor(x)/x.get에서 AttributeError(간헐적 출력 형식 오류, 18:00Z·15:00Z·22:36Z 실패, 그 외 성공).",
+      "suggested_fix": "scripts/build_news_digest.py에서 parsed['items']의 dict 아닌 요소를 걸러내고 형식 오류 시 재시도.",
+      "confidence": "high"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "실업수당 청구 continuing(CCSA)은 신규 청구보다 1주 늦게 FRED에 반영되어 2026-11-28 주차가 아직 보류 — 다음 목요일 발표 전후 해소될 가능성이 큼.",
+      "suggested_fix": "해소 안 되면 data/econ_spec.json의 해당 지표 FRED 계열/기준기간 확인.",
+      "confidence": "low"
+    }
   ]
 }
