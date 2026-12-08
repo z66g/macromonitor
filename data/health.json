@@ -1,26 +1,26 @@
 {
-  "checked_at": "2026-12-07T03:58:22+00:00",
+  "checked_at": "2026-12-08T07:59:38+00:00",
   "status": "warn",
   "checks": [
     {
       "name": "T1 순유동성",
       "status": "ok",
-      "detail": "NL $5819.05B score 0.55% asOf 2026-12-04 · {'walcl': 'H.4.1 reserve_credit (2026-12-03)', 'tga': 'DTS daily (2026-12-03)', 'rrp': 'FRED RRPONTSYD daily'}"
+      "detail": "NL $5835.26B score 1.13% asOf 2026-12-07 · {'walcl': 'H.4.1 reserve_credit (2026-12-03)', 'tga': 'DTS daily (2026-12-04)', 'rrp': 'FRED RRPONTSYD daily'}"
     },
     {
       "name": "국채 수익률",
       "status": "ok",
-      "detail": "DGS10 5.08 asOf 2026-12-03"
+      "detail": "DGS10 5.01 asOf 2026-12-04"
     },
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 2.6h 전 · 실업률 2026-11 (발표 2026-12-04)"
+      "detail": "캐시 0.6h 전 · 실업률 2026-11 (발표 2026-12-04)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 2.2h 전"
+      "detail": "빈 시리즈 없음 · 캐시 0.2h 전"
     },
     {
       "name": "시세 스냅샷",
@@ -30,12 +30,12 @@
     {
       "name": "이벤트 캘린더",
       "status": "ok",
-      "detail": "48건 · error=None"
+      "detail": "49건 · error=None"
     },
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (345일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (344일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -45,22 +45,22 @@
     {
       "name": "DTS TGA",
       "status": "ok",
-      "detail": "최신 2026-12-03 $888.1B"
+      "detail": "최신 2026-12-04 $871.7B"
     },
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (35일 전)"
+      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (36일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "199건 · 번역 197건 (99%) · 수집 0.4h 전"
+      "detail": "199건 · 번역 198건 (99%) · 수집 0.4h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 1.9h 전 · 2건"
+      "detail": "생성 5.0h 전 · 2건"
     },
     {
       "name": "H.4.1 이력",
@@ -75,7 +75,7 @@
     {
       "name": "경매 데이터 스키마",
       "status": "ok",
-      "detail": "156건 · 갱신 2026-12-04T21:00"
+      "detail": "157건 · 갱신 2026-12-07T21:00"
     },
     {
       "name": "경매 요약",
@@ -85,40 +85,20 @@
     {
       "name": "이벤트 결과",
       "status": "warn",
-      "detail": "게시 16건 · 누락 ['2026-12-03|내구재 주문'] · 3일 넘은 보류 ['2026-12-03|실업수당 청구 (신규·연속) 주간 발표'] · 거부 없음"
+      "detail": "게시 17건 · 누락 없음 · 3일 넘은 보류 ['2026-12-03|실업수당 청구 (신규·연속) 주간 발표'] · 거부 없음"
     },
     {
       "name": "데일리 리포트",
       "status": "ok",
-      "detail": "세션 2026-12-04: 게시됨"
+      "detail": "세션 2026-12-07: 게시됨"
     },
     {
       "name": "GitHub Actions 실패(24h)",
       "status": "warn",
       "detail": [
-        "Generate News Digest (03:00Z)",
-        "Generate News Digest (15:00Z)"
+        "Generate News Digest (06:00Z)",
+        "Generate News Digest (00:44Z)"
       ]
-    }
-  ],
-  "diagnosis": [
-    {
-      "check": "GitHub Actions 실패(24h)",
-      "likely_cause": "Gemini가 가끔 {items:[...]} 대신 최상위 리스트를 반환해 build_news_digest.py:164의 parsed.get('items')가 AttributeError로 종료(03:00Z·15:00Z 실패, 이후 06~21시Z 실행은 성공해 기존 다이제스트 유지).",
-      "suggested_fix": "scripts/build_news_digest.py에서 parsed가 list면 {'items': parsed}로 정규화하거나 dict가 아니면 재시도/실패 처리.",
-      "confidence": "high"
-    },
-    {
-      "check": "이벤트 결과",
-      "likely_cause": "내구재 주문(12-03)은 헬스체크(03:58Z) 이후 econ-results-merge가 게시해 현재는 해소됨; 실업수당은 연속청구(CCSA)가 에이전트가 쓴 기준기간 2026-11-28로 FRED에 아직 없어 보류 지속(연속청구는 신규청구보다 1주 늦은 기간이라 기간 라벨 오류 가능성).",
-      "suggested_fix": "data/econ_results_ai.json의 '2026-12-03|실업수당' continuing 기준기간 확인(ops/routines/econ.md), 이후 merge_econ_results.py 재검증 대기.",
-      "confidence": "medium"
-    },
-    {
-      "check": "점검 시각",
-      "likely_cause": "checked_at이 약 20시간 전이나 health-check.yml의 23:00Z 예약이 매일 03~04Z로 지연 실행되는 패턴(12-05~07 동일)이라 미실행이 아님.",
-      "suggested_fix": "조치 불필요(GitHub schedule 지연; 필요 시 cron-job.org dispatch 추가).",
-      "confidence": "high"
     }
   ]
 }
