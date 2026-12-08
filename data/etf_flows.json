@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-07T10:40:43.358528+00:00",
+  "updated": "2026-12-08T12:32:16.222354+00:00",
   "source": "farside.co.uk",
-  "cumTotal": 49.467,
+  "cumTotal": 49.681,
   "dailyFlows": [
+    {
+      "date": "2026-12-08",
+      "netFlow": 0.0,
+      "cumFlow": 49.681
+    },
+    {
+      "date": "2026-12-07",
+      "netFlow": 0.214,
+      "cumFlow": 49.681
+    },
     {
       "date": "2026-12-04",
       "netFlow": -0.536,
@@ -2992,16 +3002,6 @@
       "date": "2024-08-02",
       "netFlow": -0.237,
       "cumFlow": 17.504
-    },
-    {
-      "date": "2024-08-01",
-      "netFlow": 0.051,
-      "cumFlow": 17.741
-    },
-    {
-      "date": "2024-07-31",
-      "netFlow": 0.0,
-      "cumFlow": 17.69
     }
   ]
 }
