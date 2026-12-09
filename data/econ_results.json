@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:41:14+00:00",
+ "updated": "2026-12-09T22:41:19+00:00",
  "results": {
   "2026-11-13|생산자물가 (PPI)": {
    "indicator": "ppi",
@@ -489,6 +489,34 @@
    "researched_at": "2026-12-04T16:41:33+00:00",
    "model": "claude-sonnet-5-5",
    "published_at": "2026-12-04T16:41:48+00:00"
+  },
+  "2026-12-09|FOMC 회의 (금리 결정)": {
+   "indicator": "fomc",
+   "date": "2026-12-09",
+   "name": "FOMC 회의 (금리 결정)",
+   "period": "2026-12-09",
+   "primary": "upper",
+   "metrics": {
+    "upper": {
+     "actual": 4.25,
+     "forecast": 4.25,
+     "previous": 4.0,
+     "previous_revised": null,
+     "label": "기준금리 상단",
+     "unit": "%"
+    }
+   },
+   "surprise": "inline",
+   "interpretation": "FOMC가 정책금리를 25bp 인상해 목표범위 4.00~4.25%로 결정, 시장 예상(4.25%)에 부합.",
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+    "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026",
+    "https://www.latintimes.com/reuters-poll-fed-rate-hike-december-2026-602361"
+   ],
+   "verified": "source",
+   "researched_at": "2026-12-09T22:41:06+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-09T22:41:19+00:00"
   }
  },
  "pending": {
