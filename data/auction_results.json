@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-08T21:00:44.483750+00:00",
-  "count": 158,
+  "updated": "2026-12-09T21:00:47.484940+00:00",
+  "count": 159,
   "results": [
+    {
+      "security_type": "Bill",
+      "security_term": "17-Week",
+      "group_term": "17-Week",
+      "auction_date": "2026-12-09",
+      "issue_date": "2026-12-15",
+      "maturity_date": "2027-04-13",
+      "cusip": "912797XR3",
+      "offering_amt": 75000000000.0,
+      "total_accepted": 75000345800.0,
+      "total_tendered": 212190855800.0,
+      "interest_rate": null,
+      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261209_1.pdf",
+      "_analysis": {
+        "btc": 2.83,
+        "high_yield": 4.335,
+        "pd_pct": 34.8,
+        "di_pct": 6.0,
+        "in_pct": 59.3,
+        "pd_accepted": 25729670000.0,
+        "di_accepted": 4428160000.0,
+        "in_accepted": 43849425000.0,
+        "btc_avg6": 3.01,
+        "pd_avg6": 38.08,
+        "in_avg6": 55.4,
+        "tail_bps": null,
+        "wi_rate": null,
+        "grade": {
+          "btc": "strong",
+          "tail": null,
+          "pd": "weak"
+        },
+        "score_pct": 50
+      },
+      "summary": null
+    },
     {
       "security_type": "Note",
       "security_term": "9-Year 11-Month",
@@ -37,6 +73,7 @@
         "score_pct": 100
       },
       "summary": "🎯 총평: Average\n1. Tail: -0.9 bp. WI 4.986% 대비 4.977%로 낙찰된 stop-through라 10년물이 5% 아래로 안착하는 데 힘을 보탰다.\n2. BTC: 2.64x vs 6avg 2.6x. 응찰 배율이 직전 6회 평균을 소폭 웃돌아 전월(2.46x)의 수요 둔화가 회복됐다.\n3. Indirect 73.4% vs 6avg 76.18%. 해외 수요는 평균에 약간 못 미쳤지만 전월 급감에서 반등했다. PD 4.0% vs 6avg 7.08%. 딜러 떠안기가 평균의 절반 수준이라 재고 부담은 거의 없다.\n4. 결론: Direct가 공백을 메운 깔끔한 소화로 장기물 기간 프리미엄 확대 압력은 일단 완화됐지만, 해외 비중이 평균을 밑돈 점은 5% 부근 금리 상단에서의 수요 한계를 남긴다.",
+      "telegram_sent": true,
       "_ai": {
         "sources": [
           "https://investinglive.com/news/the-us-treasury-sells-39-b-of-10-year-notes-at-a-high-yield-of-4-977/",
@@ -44,8 +81,7 @@
         ],
         "researched_at": "2026-12-08T21:33:02Z",
         "model": "claude-opus-5-5"
-      },
-      "telegram_sent": true
+      }
     },
     {
       "security_type": "Bill",
