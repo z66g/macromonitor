@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:41:19+00:00",
+ "updated": "2026-12-10T16:41:39+00:00",
  "results": {
   "2026-11-13|생산자물가 (PPI)": {
    "indicator": "ppi",
@@ -517,10 +517,115 @@
    "researched_at": "2026-12-09T22:41:06+00:00",
    "model": "claude-sonnet-5-5",
    "published_at": "2026-12-09T22:41:19+00:00"
+  },
+  "2026-12-09|세인트루이스 FSI": {
+   "indicator": "stlfsi",
+   "date": "2026-12-09",
+   "name": "세인트루이스 FSI",
+   "period": "2026-12-04",
+   "primary": "index",
+   "metrics": {
+    "index": {
+     "actual": -0.4519,
+     "forecast": null,
+     "previous": -0.143,
+     "previous_revised": null,
+     "label": "STLFSI",
+     "unit": "pt"
+    }
+   },
+   "surprise": null,
+   "interpretation": "STLFSI -0.45로 직전주(-0.14)보다 하락, 평균(0) 아래에서 금융 스트레스 완화.",
+   "sources": [
+    "https://data.finzdata.com/macro/stlfsi4"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-10T16:41:25+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-10T16:41:39+00:00"
+  },
+  "2026-12-10|소비자물가 (CPI)": {
+   "indicator": "cpi",
+   "date": "2026-12-10",
+   "name": "소비자물가 (CPI)",
+   "period": "2026-11",
+   "primary": "yoy",
+   "metrics": {
+    "yoy": {
+     "actual": 3.7,
+     "forecast": 3.7,
+     "previous": 3.7,
+     "previous_revised": null,
+     "label": "CPI YoY",
+     "unit": "%"
+    },
+    "mom": {
+     "actual": -0.1,
+     "forecast": -0.1,
+     "previous": 0.4,
+     "previous_revised": null,
+     "label": "CPI MoM",
+     "unit": "%"
+    },
+    "core_yoy": {
+     "actual": 2.9,
+     "forecast": 2.9,
+     "previous": null,
+     "previous_revised": null,
+     "label": "근원 CPI YoY",
+     "unit": "%"
+    },
+    "core_mom": {
+     "actual": 0.2,
+     "forecast": 0.2,
+     "previous": 0.3,
+     "previous_revised": null,
+     "label": "근원 CPI MoM",
+     "unit": "%"
+    }
+   },
+   "surprise": "inline",
+   "interpretation": "헤드라인 3.7%(MoM -0.1%)·근원 2.9%(MoM 0.2%) 모두 예상과 부합 — 휘발유 하락이 월간 헤드라인을 낮췄고 근원 YoY는 전년 낮은 기저 영향으로 상승.",
+   "sources": [
+    "https://www.investing.com/news/economic-indicators/us-consumer-prices-rise-37-yearonyear-in-november-5079480",
+    "https://www.stocktitan.net/articles/november-2026-cpi-inflation-report",
+    "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-10T16:41:25+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-10T16:41:39+00:00"
+  },
+  "2026-12-10|실업수당 청구 (신규·연속) 주간 발표": {
+   "indicator": "claims",
+   "date": "2026-12-10",
+   "name": "실업수당 청구 (신규·연속) 주간 발표",
+   "period": "2026-12-05",
+   "primary": "initial",
+   "metrics": {
+    "initial": {
+     "actual": 193,
+     "forecast": 191,
+     "previous": 181,
+     "previous_revised": null,
+     "label": "신규 청구",
+     "unit": "K"
+    }
+   },
+   "surprise": "above",
+   "interpretation": "신규 청구 19.3만 건으로 예상(19.1만) 소폭 상회했으나 4주 평균은 하락 — 여전히 역사적 저수준.",
+   "sources": [
+    "https://investinglive.com/news/us-initial-jobless-claims-shows-193k-vs-191k-expected/",
+    "https://whtc.com/2026/12/10/us-weekly-jobless-claims-increase-moderately-3/"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-10T16:41:25+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-10T16:41:39+00:00"
   }
  },
- "pending": {
-  "2026-12-03|실업수당 청구 (신규·연속) 주간 발표": "continuing: FRED CCSA 2026-11-28 미반영"
- },
- "rejects": {}
+ "pending": {},
+ "rejects": {
+  "2026-12-03|실업수당 청구 (신규·연속) 주간 발표": "continuing 실제치 1730 ≠ FRED CCSA 2026-11-28 1661 (허용 ±8.3)"
+ }
 }
