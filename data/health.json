@@ -97,5 +97,19 @@
       "status": "ok",
       "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)', 'Generate News Digest (15:00Z)']"
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "헬스체크 실행 지연",
+      "likely_cause": "checked_at(11:00 UTC)이 12시간 넘게 지났고 23:00 UTC 정기 점검 결과가 아직 없음 — GitHub schedule 지연·누락 가능성(최근 며칠도 07:26·11:00에 실행).",
+      "suggested_fix": "health-check.yml의 schedule 지연이 반복되면 cron-job.org dispatch를 추가하라.",
+      "confidence": "medium"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "'2026-12-03|실업수당 청구' 보류 항목이 12-10 16:41 UTC 병합 이후 pending이 비어 있음. 다만 results에도 없고 rejects도 없어 소멸 경위 불명 — 이 점검 결과는 병합 전 상태라 낡았음.",
+      "suggested_fix": "다음 헬스체크에서 해당 항목이 해소되지 않으면 scripts/merge_econ_results.py의 pending 만료 처리와 data/econ_results_ai.json 해당 항목을 확인하라.",
+      "confidence": "low"
+    }
   ]
 }
