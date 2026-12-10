@@ -1,30 +1,14 @@
 {
- "updated": "2026-12-09T01:50:29+00:00",
- "calendar_saved_at": "2026-12-08T19:55:16.112Z",
- "today_kst": "2026-12-09",
+ "updated": "2026-12-10T06:14:45+00:00",
+ "calendar_saved_at": "2026-12-10T01:55:17.780Z",
+ "today_kst": "2026-12-10",
  "events": [
-  {
-   "key": "2026-12-02|세인트루이스 FSI",
-   "date": "2026-12-02",
-   "name": "세인트루이스 FSI",
-   "indicator": "stlfsi",
-   "imp": "medium",
-   "estimated": false
-  },
   {
    "key": "2026-12-03|내구재 주문",
    "date": "2026-12-03",
    "name": "내구재 주문",
    "indicator": "durable",
    "imp": "medium",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-09|FOMC 회의 (금리 결정)",
-   "date": "2026-12-09",
-   "name": "FOMC 회의 (금리 결정)",
-   "indicator": "fomc",
-   "imp": "high",
    "estimated": false
   },
   {
@@ -152,6 +136,14 @@
    "date": "2026-12-30",
    "name": "세인트루이스 FSI",
    "indicator": "stlfsi",
+   "imp": "medium",
+   "estimated": false
+  },
+  {
+   "key": "2026-12-31|실업수당 청구 (신규·연속) 주간 발표",
+   "date": "2026-12-31",
+   "name": "실업수당 청구 (신규·연속) 주간 발표",
+   "indicator": "claims",
    "imp": "medium",
    "estimated": false
   }
