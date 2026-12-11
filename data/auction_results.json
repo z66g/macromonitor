@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T21:00:47.895803+00:00",
-  "count": 161,
+  "updated": "2026-12-11T21:00:50.515741+00:00",
+  "count": 159,
   "results": [
     {
       "security_type": "Bond",
@@ -37,6 +37,7 @@
         "score_pct": 67
       },
       "summary": "🎯 총평: Average\n1. Tail: +1.1 bp. WI 5.289% 대비 5.300%로 낙찰된 6월 이후 최대 tail이라, 5.3% 부근 장기물 금리에 상방 압력을 더했다.\n2. BTC: 2.57x vs 6avg 2.44x. 응찰 배율은 직전 6회 평균과 전월(2.36x)을 모두 웃돌아 총수요 자체는 양호했다.\n3. Indirect 70.8% vs 6avg 70.73%. 해외 수요는 평균 수준에서 안정적이었다. PD 8.1% vs 6avg 9.45%. 딜러 떠안기가 평균보다 낮아 재고 부담은 크지 않다.\n4. 결론: 응찰은 충분했지만 가격에서 양보를 요구한 소화라, 30년물 5%대 기간 프리미엄이 쉽게 꺾이지 않으며 장기금리 하락 기대를 제약한다.",
+      "telegram_sent": true,
       "_ai": {
         "sources": [
           "https://pro.thestreet.com/stock-market-today/2026-12-10",
@@ -44,8 +45,7 @@
         ],
         "researched_at": "2026-12-10T21:33:23Z",
         "model": "claude-opus-5-5"
-      },
-      "telegram_sent": true
+      }
     },
     {
       "security_type": "Bill",
@@ -2078,78 +2078,6 @@
           "btc": "neutral",
           "tail": null,
           "pd": "neutral"
-        },
-        "score_pct": 50
-      },
-      "summary": null
-    },
-    {
-      "security_type": "Bill",
-      "security_term": "26-Week",
-      "group_term": "26-Week",
-      "auction_date": "2026-10-26",
-      "issue_date": "2026-10-29",
-      "maturity_date": "2027-04-29",
-      "cusip": "912797WW3",
-      "offering_amt": 82000000000.0,
-      "total_accepted": 82000319200.0,
-      "total_tendered": 215871459200.0,
-      "interest_rate": null,
-      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261026_2.pdf",
-      "_analysis": {
-        "btc": 2.63,
-        "high_yield": 4.21,
-        "pd_pct": 33.4,
-        "di_pct": 11.5,
-        "in_pct": 55.1,
-        "pd_accepted": 26841170000.0,
-        "di_accepted": 9258107000.0,
-        "in_accepted": 44322003000.0,
-        "btc_avg6": 2.73,
-        "pd_avg6": 28.28,
-        "in_avg6": 61.85,
-        "tail_bps": null,
-        "wi_rate": null,
-        "grade": {
-          "btc": "strong",
-          "tail": null,
-          "pd": "weak"
-        },
-        "score_pct": 50
-      },
-      "summary": null
-    },
-    {
-      "security_type": "Bill",
-      "security_term": "13-Week",
-      "group_term": "13-Week",
-      "auction_date": "2026-10-26",
-      "issue_date": "2026-10-29",
-      "maturity_date": "2027-01-28",
-      "cusip": "912797VU8",
-      "offering_amt": 95000000000.0,
-      "total_accepted": 95000167000.0,
-      "total_tendered": 291862595100.0,
-      "interest_rate": null,
-      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261026_1.pdf",
-      "_analysis": {
-        "btc": 3.07,
-        "high_yield": 4.05,
-        "pd_pct": 24.1,
-        "di_pct": 6.7,
-        "in_pct": 69.2,
-        "pd_accepted": 22309272500.0,
-        "di_accepted": 6173439000.0,
-        "in_accepted": 64107909400.0,
-        "btc_avg6": 2.73,
-        "pd_avg6": 35.15,
-        "in_avg6": 57.42,
-        "tail_bps": null,
-        "wi_rate": null,
-        "grade": {
-          "btc": "strong",
-          "tail": null,
-          "pd": "weak"
         },
         "score_pct": 50
       },
