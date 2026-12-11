@@ -1,0 +1,164 @@
+{
+ "session": "2026-12-11",
+ "headline": "유가는 전쟁 프리미엄을, 유틸리티는 AI 전력 수요를 덜어냈다, 반등은 반도체에 갇혔다",
+ "regime": {
+  "label": "transition",
+  "one_liner": "VIX가 {{market.VIX.chg_1d}}% 꺾이고 자금시장 배관은 조용하지만, S&P 500은 200일선 대비 {{market.SPY.vs_200dma_pct}}%로 아래에 있고 동일가중은 5일 {{market.RSP.chg_5d}}%다. 반등이 반도체 대형주에만 몰려 위험선호 복귀가 아닌 전환 국면으로 본다."
+ },
+ "yesterday_check": [
+  {
+   "point": "달러인덱스 106 돌파",
+   "outcome": "미돌파 — {{market.DXY.close}}({{market.DXY.chg_1d|+}}%), 52주 고점 바로 아래에서 멈췄다",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 106,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "HYG 75 하회와 CCC OAS 14% 돌파",
+   "outcome": "미충족 — HYG {{market.HYG.close}}, CCC OAS {{plumbing.ccc_oas.current}}%(+{{plumbing.ccc_oas.delta|bp}}bp). 신용 전이는 아직 없다",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 75,
+     "threshold": true
+    },
+    {
+     "value": 14,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "VIX 30 돌파 또는 3거래일 안에 22 아래 복귀",
+   "outcome": "돌파 없이 {{market.VIX.close}}({{market.VIX.chg_1d}}%)로 내려왔다. 22 복귀 여부는 12/15까지 판정",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 30,
+     "threshold": true
+    },
+    {
+     "value": 22,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "원유보다 에너지주가 더 빠졌다 — 전쟁 프리미엄 정리",
+   "anomaly_keys": [
+    "XLE",
+    "WTI"
+   ],
+   "body": "WTI {{market.WTI.chg_1d}}%({{market.WTI.z_1d}}σ), 에너지 섹터 {{market.XLE.chg_1d}}%({{market.XLE.z_1d}}σ). 하원이 의회 승인 없는 대이란 군사작전 중단 결의를 213대 208로 통과시켰고 이스라엘에서 네타냐후 체제가 끝났다(Reuters·CNBC). 트럼프의 우크라이나 연말 휴전 발표도 겹쳤다(보도 기준). 원유보다 에너지주의 σ가 컸다는 점이 핵심이다 — 지정학 헤지로 에너지주를 들고 있던 주식 자금이 원유 트레이더보다 서둘러 나갔다. 공급이 늘어서가 아니라 위험 프리미엄을 덜어낸 하루로 본다. 10년물 {{market.US10Y.chg_1d|+}}bp도 기대인플레 완화와 맞는다. 무효화: 상원이 11월처럼 결의를 막고 WTI가 82 위로 돌아오면 프리미엄 재가격이다.",
+   "sources": [
+    "https://ca.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5008394",
+    "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+   ],
+   "cited_numbers": [
+    {
+     "value": 213,
+     "source": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+    },
+    {
+     "value": 208,
+     "source": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+    },
+    {
+     "value": 82,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "금리가 내린 날 유틸리티가 빠졌다 — AI 말단 할인, 칩은 회복",
+   "anomaly_keys": [
+    "XLU",
+    "RSP",
+    "QQQ/RSP"
+   ],
+   "body": "유틸리티 {{market.XLU.chg_1d}}%({{market.XLU.z_1d}}σ), 5일 {{market.XLU.chg_5d}}%. 10년물이 내린 날 채권 대용주가 빠졌으니 금리 이야기가 아니다. 텍사스 전력망 운영자 ERCOT 검증에서 계획 데이터센터의 67%가 고객 계약 없는 투기성 신청이었다는 보도(Fortune, FT 인용)가 전력 수요 성장 프리미엄을 깎았다. 반면 나스닥100 {{market.QQQ.chg_1d|+}}%, 동일가중 {{market.RSP.chg_1d}}% — 반도체가 전날 급락을 되돌렸고 네오클라우드는 계속 밀렸다(Yahoo Finance). 시장은 AI를 버린 게 아니라 부채로 짓는 말단(전력·데이터센터 임대)과 현금을 버는 칩을 가르는 중으로 본다. 동일가중 5일 {{market.RSP.chg_5d}}%({{market.RSP.z_5d}}σ)는 그 정리 비용을 시장 전체가 치른 흔적이다. 무효화: 12/17 텍사스 규제위 심의 뒤 XLU가 반등하고 RSP가 QQQ를 따라붙으면 일회성 정리다.",
+   "sources": [
+    "https://fortune.com/2026/12/11/stocks-ai-financing-data-centers-texas-dont-have-customers/",
+    "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+   ],
+   "cited_numbers": [
+    {
+     "value": 67,
+     "source": "https://fortune.com/2026/12/11/stocks-ai-financing-data-centers-texas-dont-have-customers/"
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [
+  {
+   "key": "US3M",
+   "reason": "12/9 연준 인상을 그대로 반영한 수준 — 새 정보 없음, 관전 포인트의 SOFR 점검으로 대체"
+  },
+  {
+   "key": "DXY",
+   "reason": "전일 리포트의 현금 수요 이야기와 같은 흐름, 유사 국면 통계로만 다룬다"
+  }
+ ],
+ "plumbing": {
+  "body": "순유동성 {{plumbing.net_liquidity_b|r0}}B로 4주 평균 {{plumbing.nl_4w_avg_b|r0}}B 위, TGA는 5일 {{plumbing.tga_daily.chg_5d_b|r0}}B 줄며 지준을 풀었다. SOFR−IORB {{plumbing.sofr_minus_iorb_bp}}bp, SRF {{plumbing.srf.accepted_b}}B로 인상 후 첫 주 자금시장은 조용하다. 다만 역레포가 {{plumbing.on_rrp_b}}B로 바닥이라 12/15 세금·국채 결제일 수요를 받아낼 완충이 없다. CCC OAS가 {{plumbing.ccc_oas.current}}%로 +{{plumbing.ccc_oas.delta|bp}}bp, HYG는 1년 {{market.HYG.pctile_1y|r0}}분위 — 주식 반등을 하이일드가 따라오지 않는다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "WTI",
+   "body": "S&P 500이 200일선 아래일 때 WTI가 하루 −2σ 넘게 빠진 {{analogs.WTI.n|r0}}번 중 20일 뒤 S&P 500 상승 비율 {{analogs.WTI.forward.SPY.20d.pct_positive|r0}}%, 중앙값 {{analogs.WTI.forward.SPY.20d.median|+}}%. 다음날 추가가 중앙값 {{analogs.WTI.responses.SPY.add_next_day_20d.median|+}}%로 가장 나았고 다음날 매도는 중앙값 {{analogs.WTI.responses.SPY.sell_next_day_avoided.median}}%를 놓쳤다. 나쁜 경우: 하위 10% {{analogs.WTI.forward.SPY.20d.p10}}%, 최악 {{analogs.WTI.forward.SPY.20d.worst}}%, 보유 중 최대 역행 하위 10% {{analogs.WTI.responses.SPY.max_adverse_20d.p10}}%. 2016-01-06(중국 수요 충격, 20일 {{analogs.WTI.closest.3.spy_20d|+}}%)보다 2022-06-17(긴축 중 원자재 하락, 20일 {{analogs.WTI.closest.4.spy_20d|+}}%)에 가깝다 — 이번엔 수요 붕괴가 아니라 전쟁 프리미엄 축소다. 다른 점: 당시 VIX {{analogs.WTI.closest.4.vix_level}}보다 지금이 낮아 공포 해소 여지가 작다.",
+   "sources": [],
+   "cited_numbers": [
+    {
+     "value": 2,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "asset": "DXY",
+   "body": "200일선 아래에서 달러가 52주 고점을 찍은 {{analogs.DXY.n|r0}}번 중 20일 뒤 S&P 500 중앙값 {{analogs.DXY.forward.SPY.20d.median|+}}%지만 하위 10%가 {{analogs.DXY.forward.SPY.20d.p10}}%로 꼬리가 두껍고, 60일 상승 비율은 {{analogs.DXY.forward.SPY.60d.pct_positive|r0}}%로 낮다. 대표 사례가 모두 2022년 긴축기에 몰려 있어 표본이 사실상 한 국면이다. 당시는 금리차가 달러를 끌었지만 이번 주는 10년물이 내리는데 달러가 버텼다 — 현금 수요형이라 신용이 흔들리면 꼬리 쪽 경로에 더 가깝다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "통신 {{sector_rank.0.chg_1d|+}}%·기술 {{sector_rank.1.chg_1d|+}}%가 앞장섰고 에너지·유틸리티가 바닥. 필수소비재 {{market.XLP.chg_1d}}%까지 빠져 방어주에서 성장주로 옮겨 탄 날이다. 금융 {{market.XLF.chg_1d}}%는 금리 하락과 신용 우려가 같이 눌렀다. 다만 기술은 50일선 대비 {{market.XLK.vs_50dma_pct}}%라 추세 복귀라기보다 과매도 되돌림이다.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "상원의 이란 전쟁권한 결의 처리 — 부결 후 WTI 82 재돌파(현재 {{market.WTI.close}})",
+   "implication": "프리미엄 축소가 성급했다는 뜻, 에너지주 되돌림과 기대인플레 재상승"
+  },
+  {
+   "condition": "12/15 결제일 SOFR가 IORB 4.15% 위 5bp 이상 또는 SRF 10B 초과",
+   "implication": "역레포 완충이 없는 상태의 지준 부족 신호 — 배관이 주식 변동에 가세"
+  },
+  {
+   "condition": "12/15 PPI 뒤 10년물 5.00% 재돌파(현재 {{market.US10Y.close}}%)",
+   "implication": "유가 하락을 디스인플레로 읽은 금리 하락이 틀림 — 1월 추가 인상 가격 반영 강화"
+  },
+  {
+   "condition": "12/17 텍사스 규제위 심의 뒤 XLU 40 하회(현재 {{market.XLU.close}})",
+   "implication": "AI 전력 수요 할인이 2라운드로 — 데이터센터 신용 쪽 점검 필요"
+  },
+  {
+   "condition": "12/18 네 마녀의 날까지 RSP 208 하회(현재 {{market.RSP.close}})",
+   "implication": "칩 반등과 별개로 시장 폭이 더 무너짐 — 좁은 랠리의 취약성 확대"
+  }
+ ],
+ "risks": [
+  "Waller가 1월 추가 인상을 시사해 PPI가 강하면 금리 하락분이 빠르게 되돌려질 수 있다",
+  "상원 부결이나 호르무즈 물동량 정체가 확인되면 원유 프리미엄이 하루 만에 복구될 수 있다",
+  "12/18 파생상품 동시 만기 전후 옵션 포지션 해소로 지수 변동이 커질 수 있다"
+ ],
+ "written_at": "2026-12-11T21:43:25Z",
+ "model": "claude-opus-5-5"
+}
