@@ -1,16 +1,8 @@
 {
- "updated": "2026-12-10T06:14:45+00:00",
- "calendar_saved_at": "2026-12-10T01:55:17.780Z",
- "today_kst": "2026-12-10",
+ "updated": "2026-12-11T08:02:28+00:00",
+ "calendar_saved_at": "2026-12-11T07:55:19.590Z",
+ "today_kst": "2026-12-11",
  "events": [
-  {
-   "key": "2026-12-03|내구재 주문",
-   "date": "2026-12-03",
-   "name": "내구재 주문",
-   "indicator": "durable",
-   "imp": "medium",
-   "estimated": false
-  },
   {
    "key": "2026-12-09|세인트루이스 FSI",
    "date": "2026-12-09",
@@ -25,14 +17,6 @@
    "name": "소비자물가 (CPI)",
    "indicator": "cpi",
    "imp": "high",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-10|실업수당 청구 (신규·연속) 주간 발표",
-   "date": "2026-12-10",
-   "name": "실업수당 청구 (신규·연속) 주간 발표",
-   "indicator": "claims",
-   "imp": "medium",
    "estimated": false
   },
   {
@@ -145,6 +129,22 @@
    "name": "실업수당 청구 (신규·연속) 주간 발표",
    "indicator": "claims",
    "imp": "medium",
+   "estimated": false
+  },
+  {
+   "key": "2027-01-01|고용보고서 (NFP · 실업률)",
+   "date": "2027-01-01",
+   "name": "고용보고서 (NFP · 실업률)",
+   "indicator": "nfp",
+   "imp": "high",
+   "estimated": false
+  },
+  {
+   "key": "2027-01-01|실업률 (UNRATE)",
+   "date": "2027-01-01",
+   "name": "실업률 (UNRATE)",
+   "indicator": "unrate",
+   "imp": "high",
    "estimated": false
   }
  ]
