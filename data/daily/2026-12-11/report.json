@@ -1034,5 +1034,5 @@
  ],
  "verified_at": "2026-12-11T21:43:39+00:00",
  "draft_hash": "99e54ae9bd8eeecd34f1609345d613100173068261747fb3fa4daafd912a1c53",
- "telegram_sent": false
+ "telegram_sent": true
 }
