@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:59:34.382834+00:00",
+  "updated": "2026-12-12T01:39:14.555013+00:00",
   "upcoming": [
     {
       "type": "Bill",
@@ -24,6 +24,86 @@
       "issueDate": "2026-12-17",
       "offeringAmt": 90000000000.0,
       "cusip": "912797VU8"
+    },
+    {
+      "type": "Bill",
+      "term": "17-Week",
+      "auctionDate": "2026-12-16",
+      "issueDate": "2026-12-22",
+      "offeringAmt": 0.0,
+      "cusip": "912797XS1"
+    },
+    {
+      "type": "Bill",
+      "term": "4-Week",
+      "auctionDate": "2026-12-17",
+      "issueDate": "2026-12-22",
+      "offeringAmt": 0.0,
+      "cusip": "912797WQ6"
+    },
+    {
+      "type": "Bill",
+      "term": "8-Week",
+      "auctionDate": "2026-12-17",
+      "issueDate": "2026-12-22",
+      "offeringAmt": 0.0,
+      "cusip": "912797WZ6"
+    },
+    {
+      "type": "Bill",
+      "term": "13-Week",
+      "auctionDate": "2026-12-21",
+      "issueDate": "2026-12-24",
+      "offeringAmt": 0.0,
+      "cusip": "912797WL7"
+    },
+    {
+      "type": "Bill",
+      "term": "26-Week",
+      "auctionDate": "2026-12-21",
+      "issueDate": "2026-12-24",
+      "offeringAmt": 0.0,
+      "cusip": "912797XN2"
+    },
+    {
+      "type": "Bill",
+      "term": "52-Week",
+      "auctionDate": "2026-12-22",
+      "issueDate": "2026-12-24",
+      "offeringAmt": 0.0,
+      "cusip": "912797XL6"
+    },
+    {
+      "type": "Bill",
+      "term": "6-Week",
+      "auctionDate": "2026-12-22",
+      "issueDate": "2026-12-24",
+      "offeringAmt": 0.0,
+      "cusip": "912797VV6"
+    },
+    {
+      "type": "Bond",
+      "term": "19-Year 11-Month",
+      "auctionDate": "2026-12-22",
+      "issueDate": "2026-12-28",
+      "offeringAmt": 0.0,
+      "cusip": "912810UZ9"
+    },
+    {
+      "type": "FRN",
+      "term": "1-Year 10-Month",
+      "auctionDate": "2026-12-23",
+      "issueDate": "2026-12-28",
+      "offeringAmt": 0.0,
+      "cusip": "91282CRS2"
+    },
+    {
+      "type": "TIPS",
+      "term": "4-Year 10-Month",
+      "auctionDate": "2026-12-23",
+      "issueDate": "2026-12-31",
+      "offeringAmt": 0.0,
+      "cusip": "91282CRR4"
     }
   ],
   "auctioned": [
