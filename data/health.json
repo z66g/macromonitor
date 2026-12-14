@@ -97,5 +97,19 @@
       "status": "ok",
       "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)', 'Generate News Digest (15:00Z)', 'Generate News Digest (12:00Z)']"
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "헬스체크 실행",
+      "likely_cause": "checked_at(2026-12-14 10:25 UTC)이 13시간 전이라 오늘 23:00 UTC 정기 점검 결과가 아직 커밋되지 않음 (GitHub schedule 지연·누락 가능성).",
+      "suggested_fix": ".github/workflows/health-check.yml 최근 실행 내역 확인 후 필요하면 수동 dispatch.",
+      "confidence": "medium"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "2026-12-03 실업수당 청구 항목이 FRED 대조 불일치로 거부(rejects)됨 — 11일 전 항목이 계속 남아 있는 것으로 보이며 신규 누락은 없음.",
+      "suggested_fix": "data/econ_results.json의 rejects 확인, 필요 시 scripts/merge_econ_results.py·data/econ_spec.json의 ICSA/CCSA 기준기간 정의 점검.",
+      "confidence": "low"
+    }
   ]
 }
