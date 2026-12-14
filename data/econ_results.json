@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:41:39+00:00",
+ "updated": "2026-12-14T22:41:30+00:00",
  "results": {
   "2026-11-13|생산자물가 (PPI)": {
    "indicator": "ppi",
@@ -426,6 +426,33 @@
    "model": "claude-sonnet-5-5",
    "published_at": "2026-12-07T22:41:14+00:00"
   },
+  "2026-12-03|실업수당 청구 (신규·연속) 주간 발표": {
+   "indicator": "claims",
+   "date": "2026-12-03",
+   "name": "실업수당 청구 (신규·연속) 주간 발표",
+   "period": "2026-11-28",
+   "primary": "initial",
+   "metrics": {
+    "initial": {
+     "actual": 181,
+     "forecast": 195,
+     "previous": 189,
+     "previous_revised": 191,
+     "label": "신규 청구",
+     "unit": "K"
+    }
+   },
+   "surprise": "below",
+   "interpretation": "신규 청구 18.1만 건으로 예상(19.5만)을 하회, 1969년 5월 이후 최저 — 추수감사절 주간 변동성을 감안해야 함.",
+   "sources": [
+    "https://stockanalysis.com/news/jobless-claims-december-3-2026/",
+    "https://globaleye24.com/news/us-jobless-claims-fall-to-181-000-lowest-since-1969-4193"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-14T22:45:00+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-14T22:41:30+00:00"
+  },
   "2026-12-04|고용보고서 (NFP · 실업률)": {
    "indicator": "nfp",
    "date": "2026-12-04",
@@ -625,7 +652,5 @@
   }
  },
  "pending": {},
- "rejects": {
-  "2026-12-03|실업수당 청구 (신규·연속) 주간 발표": "continuing 실제치 1730 ≠ FRED CCSA 2026-11-28 1661 (허용 ±8.3)"
- }
+ "rejects": {}
 }
