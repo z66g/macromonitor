@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T08:11:51+00:00",
- "calendar_saved_at": "2026-12-12T07:55:22.955Z",
- "today_kst": "2026-12-12",
+ "updated": "2026-12-15T12:38:13+00:00",
+ "calendar_saved_at": "2026-12-15T07:55:14.776Z",
+ "today_kst": "2026-12-15",
  "events": [
   {
    "key": "2026-12-09|세인트루이스 FSI",
@@ -145,6 +145,14 @@
    "name": "실업률 (UNRATE)",
    "indicator": "unrate",
    "imp": "high",
+   "estimated": false
+  },
+  {
+   "key": "2027-01-04|ISM 제조업 PMI",
+   "date": "2027-01-04",
+   "name": "ISM 제조업 PMI",
+   "indicator": "ism_mfg",
+   "imp": "medium",
    "estimated": false
   }
  ]
