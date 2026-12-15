@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:45:00+00:00",
+ "updated": "2026-12-15T16:41:11+00:00",
  "entries": {
   "2026-11-13|생산자물가 (PPI)": {
    "period": "2026-10",
@@ -436,6 +436,31 @@
     "https://data.finzdata.com/macro/stlfsi4"
    ],
    "researched_at": "2026-12-10T16:41:25+00:00",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-12-15|생산자물가 (PPI)": {
+   "period": "2026-11",
+   "metrics": {
+    "mom": {
+     "actual": -0.1,
+     "forecast": null,
+     "previous": 0.3,
+     "previous_revised": null
+    },
+    "yoy": {
+     "actual": 5.7,
+     "forecast": 5.9,
+     "previous": 6.5,
+     "previous_revised": 6.3
+    }
+   },
+   "interpretation": "최종수요 PPI 전월비 -0.1%, 전년비 5.7%로 예상(5.9%) 하회 — 에너지 하락이 주도했고 근원은 월 0.4%로 예상(0.2%)을 웃돌아 내용은 엇갈림.",
+   "sources": [
+    "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335",
+    "https://stockanalysis.com/news/ppi-inflation-november-2026/",
+    "https://www.bls.gov/news.release/ppi.nr0.htm"
+   ],
+   "researched_at": "2026-12-15T16:41:11+00:00",
    "model": "claude-sonnet-5-5"
   }
  }
