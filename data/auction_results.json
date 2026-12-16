@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-15T21:00:47.161451+00:00",
+  "updated": "2026-12-16T21:00:53.758114+00:00",
   "count": 158,
   "results": [
+    {
+      "security_type": "Bill",
+      "security_term": "17-Week",
+      "group_term": "17-Week",
+      "auction_date": "2026-12-16",
+      "issue_date": "2026-12-22",
+      "maturity_date": "2027-04-20",
+      "cusip": "912797XS1",
+      "offering_amt": 75000000000.0,
+      "total_accepted": 75001165700.0,
+      "total_tendered": 235488395000.0,
+      "interest_rate": null,
+      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261216_1.pdf",
+      "_analysis": {
+        "btc": 3.14,
+        "high_yield": 4.365,
+        "pd_pct": 30.7,
+        "di_pct": 5.1,
+        "in_pct": 64.2,
+        "pd_accepted": 22564457500.0,
+        "di_accepted": 3771899000.0,
+        "in_accepted": 47212113200.0,
+        "btc_avg6": 2.97,
+        "pd_avg6": 38.03,
+        "in_avg6": 55.63,
+        "tail_bps": null,
+        "wi_rate": null,
+        "grade": {
+          "btc": "strong",
+          "tail": null,
+          "pd": "weak"
+        },
+        "score_pct": 50
+      },
+      "summary": null
+    },
     {
       "security_type": "Bill",
       "security_term": "6-Week",
@@ -5752,42 +5788,6 @@
           "pd": "strong"
         },
         "score_pct": 75
-      },
-      "summary": null
-    },
-    {
-      "security_type": "Note",
-      "security_term": "3-Year",
-      "group_term": "3-Year",
-      "auction_date": "2025-11-10",
-      "issue_date": "2025-11-17",
-      "maturity_date": "2028-11-15",
-      "cusip": "91282CPK1",
-      "offering_amt": 58000000000.0,
-      "total_accepted": null,
-      "total_tendered": null,
-      "interest_rate": 3.5,
-      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/R_20251110_4.pdf",
-      "_analysis": {
-        "btc": 2.85,
-        "high_yield": 3.579,
-        "pd_pct": 9.7,
-        "di_pct": 27.3,
-        "in_pct": 63.0,
-        "pd_accepted": 5611000000.0,
-        "di_accepted": 15775500000.0,
-        "in_accepted": 36356991600.0,
-        "btc_avg6": 2.58,
-        "pd_avg6": 13.77,
-        "in_avg6": 62.37,
-        "tail_bps": null,
-        "wi_rate": null,
-        "grade": {
-          "btc": "strong",
-          "tail": null,
-          "pd": "strong"
-        },
-        "score_pct": 100
       },
       "summary": null
     }
