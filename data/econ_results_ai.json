@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:41:11+00:00",
+ "updated": "2026-12-16T16:41:06+00:00",
  "entries": {
   "2026-11-13|생산자물가 (PPI)": {
    "period": "2026-10",
@@ -461,6 +461,24 @@
     "https://www.bls.gov/news.release/ppi.nr0.htm"
    ],
    "researched_at": "2026-12-15T16:41:11+00:00",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-12-16|소매판매": {
+   "period": "2026-11",
+   "metrics": {
+    "mom": {
+     "actual": 0.0,
+     "forecast": 0.0,
+     "previous": 0.2,
+     "previous_revised": 0.3
+    }
+   },
+   "interpretation": "소매판매 월간 0.0%로 예상(0.0%)에 부합 — 휘발유 가격 하락이 헤드라인을 눌렀고, 일부 품목을 제외한 근원은 0.7%로 예상(0.4%)을 상회.",
+   "sources": [
+    "https://whbl.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/",
+    "https://www.investing.com/economic-calendar/retail-sales-256"
+   ],
+   "researched_at": "2026-12-16T16:41:06+00:00",
    "model": "claude-sonnet-5-5"
   }
  }
