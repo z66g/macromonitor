@@ -1,26 +1,26 @@
 {
-  "checked_at": "2026-12-15T16:23:12+00:00",
-  "status": "ok",
+  "checked_at": "2026-12-16T10:03:35+00:00",
+  "status": "warn",
   "checks": [
     {
       "name": "T1 순유동성",
       "status": "ok",
-      "detail": "NL $5881.19B score 2.02% asOf 2026-12-14 · {'walcl': 'H.4.1 reserve_credit (2026-12-10)', 'tga': 'DTS daily (2026-12-11)', 'rrp': 'FRED RRPONTSYD daily'}"
+      "detail": "NL $5844.79B score 1.26% asOf 2026-12-15 · {'walcl': 'H.4.1 reserve_credit (2026-12-10)', 'tga': 'DTS daily (2026-12-14)', 'rrp': 'FRED RRPONTSYD daily'}"
     },
     {
       "name": "국채 수익률",
       "status": "ok",
-      "detail": "DGS10 4.88 asOf 2026-12-11"
+      "detail": "DGS10 4.86 asOf 2026-12-14"
     },
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 3.0h 전 · 실업률 2026-11 (발표 2026-12-04)"
+      "detail": "캐시 2.6h 전 · 실업률 2026-11 (발표 2026-12-04)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 2.6h 전"
+      "detail": "빈 시리즈 없음 · 캐시 2.3h 전"
     },
     {
       "name": "시세 스냅샷",
@@ -35,7 +35,7 @@
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (337일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (336일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -45,22 +45,22 @@
     {
       "name": "DTS TGA",
       "status": "ok",
-      "detail": "최신 2026-12-11 $811.4B"
+      "detail": "최신 2026-12-14 $847.8B"
     },
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (43일 전)"
+      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (44일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "201건 · 번역 200건 (100%) · 수집 0.3h 전"
+      "detail": "201건 · 번역 201건 (100%) · 수집 0.5h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 1.4h 전 · 5건"
+      "detail": "생성 1.0h 전 · 4건"
     },
     {
       "name": "H.4.1 이력",
@@ -75,7 +75,7 @@
     {
       "name": "경매 데이터 스키마",
       "status": "ok",
-      "detail": "158건 · 갱신 2026-12-14T21:00"
+      "detail": "158건 · 갱신 2026-12-15T21:00"
     },
     {
       "name": "경매 요약",
@@ -84,18 +84,18 @@
     },
     {
       "name": "이벤트 결과",
-      "status": "ok",
-      "detail": "게시 22건 · 누락 없음 · 3일 넘은 보류 없음 · 거부 없음"
+      "status": "warn",
+      "detail": "게시 23건 · 누락 없음 · 3일 넘은 보류 없음 · 거부 ['2026-11-13|생산자물가 (PPI)']"
     },
     {
       "name": "데일리 리포트",
       "status": "ok",
-      "detail": "세션 2026-12-14: 게시됨"
+      "detail": "세션 2026-12-15: 게시됨"
     },
     {
       "name": "GitHub Actions 실패(24h)",
-      "status": "ok",
-      "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)']"
+      "status": "warn",
+      "detail": "['Daily Facts (09:58Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (03:00Z)', 'Generate News Digest (00:00Z)']"
     }
   ]
 }
