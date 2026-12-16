@@ -1,16 +1,8 @@
 {
- "updated": "2026-12-16T07:41:36+00:00",
- "calendar_saved_at": "2026-12-16T01:55:16.155Z",
- "today_kst": "2026-12-16",
+ "updated": "2026-12-16T23:00:54+00:00",
+ "calendar_saved_at": "2026-12-16T19:55:16.133Z",
+ "today_kst": "2026-12-17",
  "events": [
-  {
-   "key": "2026-12-09|세인트루이스 FSI",
-   "date": "2026-12-09",
-   "name": "세인트루이스 FSI",
-   "indicator": "stlfsi",
-   "imp": "medium",
-   "estimated": false
-  },
   {
    "key": "2026-12-10|소비자물가 (CPI)",
    "date": "2026-12-10",
@@ -160,6 +152,14 @@
    "date": "2027-01-06",
    "name": "ISM 서비스업 PMI",
    "indicator": "ism_svc",
+   "imp": "medium",
+   "estimated": false
+  },
+  {
+   "key": "2027-01-07|실업수당 청구 (신규·연속) 주간 발표",
+   "date": "2027-01-07",
+   "name": "실업수당 청구 (신규·연속) 주간 발표",
+   "indicator": "claims",
    "imp": "medium",
    "estimated": false
   }
