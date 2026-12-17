@@ -1,41 +1,41 @@
 {
-  "checked_at": "2026-12-16T10:03:35+00:00",
+  "checked_at": "2026-12-17T02:57:58+00:00",
   "status": "warn",
   "checks": [
     {
       "name": "T1 순유동성",
       "status": "ok",
-      "detail": "NL $5844.79B score 1.26% asOf 2026-12-15 · {'walcl': 'H.4.1 reserve_credit (2026-12-10)', 'tga': 'DTS daily (2026-12-14)', 'rrp': 'FRED RRPONTSYD daily'}"
+      "detail": "NL $5747.35B score -0.85% asOf 2026-12-16 · {'walcl': 'H.4.1 reserve_credit (2026-12-10)', 'tga': 'DTS daily (2026-12-15)', 'rrp': 'FRED RRPONTSYD daily'}"
     },
     {
       "name": "국채 수익률",
       "status": "ok",
-      "detail": "DGS10 4.86 asOf 2026-12-14"
+      "detail": "DGS10 4.84 asOf 2026-12-15"
     },
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 2.6h 전 · 실업률 2026-11 (발표 2026-12-04)"
+      "detail": "캐시 1.5h 전 · 실업률 2026-11 (발표 2026-12-04)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 2.3h 전"
+      "detail": "빈 시리즈 없음 · 캐시 1.2h 전"
     },
     {
       "name": "시세 스냅샷",
       "status": "ok",
-      "detail": "33종목 · 저장 0.1h 전 · 6h 넘은 종목 없음"
+      "detail": "33종목 · 저장 0.0h 전 · 6h 넘은 종목 없음"
     },
     {
       "name": "이벤트 캘린더",
       "status": "ok",
-      "detail": "46건 · error=None"
+      "detail": "44건 · error=None"
     },
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (336일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (335일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -45,22 +45,22 @@
     {
       "name": "DTS TGA",
       "status": "ok",
-      "detail": "최신 2026-12-14 $847.8B"
+      "detail": "최신 2026-12-15 $935.7B"
     },
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (44일 전)"
+      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (45일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "201건 · 번역 201건 (100%) · 수집 0.5h 전"
+      "detail": "201건 · 번역 201건 (100%) · 수집 0.4h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 1.0h 전 · 4건"
+      "detail": "생성 1.4h 전 · 2건"
     },
     {
       "name": "H.4.1 이력",
@@ -75,7 +75,7 @@
     {
       "name": "경매 데이터 스키마",
       "status": "ok",
-      "detail": "158건 · 갱신 2026-12-15T21:00"
+      "detail": "158건 · 갱신 2026-12-16T21:00"
     },
     {
       "name": "경매 요약",
@@ -85,37 +85,17 @@
     {
       "name": "이벤트 결과",
       "status": "warn",
-      "detail": "게시 23건 · 누락 없음 · 3일 넘은 보류 없음 · 거부 ['2026-11-13|생산자물가 (PPI)']"
+      "detail": "게시 24건 · 누락 없음 · 3일 넘은 보류 없음 · 거부 ['2026-11-13|생산자물가 (PPI)']"
     },
     {
       "name": "데일리 리포트",
       "status": "ok",
-      "detail": "세션 2026-12-15: 게시됨"
+      "detail": "세션 2026-12-16: 게시됨"
     },
     {
       "name": "GitHub Actions 실패(24h)",
-      "status": "warn",
-      "detail": "['Daily Facts (09:58Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (03:00Z)', 'Generate News Digest (00:00Z)']"
-    }
-  ],
-  "diagnosis": [
-    {
-      "check": "헬스체크 실행",
-      "likely_cause": "checked_at(2026-12-16 10:03 UTC)이 약 13.5시간 전이라 오늘 23:00 UTC 정기 점검 결과가 아직 커밋되지 않음 (최근 실행이 매번 10~16시 UTC로 지연되는 GitHub schedule 지연 패턴).",
-      "suggested_fix": ".github/workflows/health-check.yml 실행 내역 확인 후 필요하면 수동 dispatch, 또는 cron-job.org dispatch로 전환.",
-      "confidence": "medium"
-    },
-    {
-      "check": "이벤트 결과",
-      "likely_cause": "2026-11-13 PPI mom 실제치 0.3이 FRED PPIFIS(0.087)와 달라 거부됨 — 한 달 넘은 기존 거부 항목이 rejects에 남아 있는 것이며 신규 누락은 없음 (지표 정의/계열 불일치 가능).",
-      "suggested_fix": "data/econ_spec.json의 PPI 항목(FRED 계열 PPIFINAL vs PPIFIS, 기준기간)과 scripts/merge_econ_results.py 대조 로직 점검.",
-      "confidence": "low"
-    },
-    {
-      "check": "GitHub Actions 실패(24h)",
-      "likely_cause": "Daily Facts(09:58Z) 1회 실패 후 복구, 뉴스 다이제스트 2건도 이후 성공으로 복구됨 — 일시적 실패로 보임. 데일리 리포트 2026-12-15 세션은 게시됨.",
-      "suggested_fix": "재발 시 .github/workflows/daily-facts.yml 해당 실행 로그 확인(scripts/build_daily_facts.py).",
-      "confidence": "medium"
+      "status": "ok",
+      "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)', 'Daily Facts (09:58Z)', 'Generate News Digest (03:00Z)']"
     }
   ]
 }
