@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:41:06+00:00",
+ "updated": "2026-12-17T16:41:05Z",
  "entries": {
   "2026-11-13|생산자물가 (PPI)": {
    "period": "2026-10",
@@ -479,6 +479,49 @@
     "https://www.investing.com/economic-calendar/retail-sales-256"
    ],
    "researched_at": "2026-12-16T16:41:06+00:00",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-12-17|실업수당 청구 (신규·연속) 주간 발표": {
+   "period": "2026-12-12",
+   "metrics": {
+    "initial": {
+     "actual": 181,
+     "forecast": 194,
+     "previous": 193,
+     "previous_revised": 195
+    },
+    "continuing": {
+     "actual": 1683,
+     "forecast": null,
+     "previous": 1661,
+     "previous_revised": null
+    }
+   },
+   "interpretation": "신규 청구 18.1만 건으로 예상(19.4만) 하회, 1969년 이후 최저 — 다만 연말 계절성과 일부 주 사이버 공격 영향으로 하락폭이 과장됐을 수 있고 연속 청구는 168.3만으로 증가.",
+   "sources": [
+    "https://www.fxstreet.com/news/united-states-weekly-initial-jobless-claims-decline-to-181k-vs-194k-expected-202612171333",
+    "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-lowest-in-more-than-57-years-5092711",
+    "https://gsmglobalnews.com/article/d20261217-gap0542-claims1.html"
+   ],
+   "researched_at": "2026-12-17T16:41:05Z",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-12-17|주택착공": {
+   "period": "2026-11",
+   "metrics": {
+    "starts": {
+     "actual": 1191,
+     "forecast": 1260,
+     "previous": 1309,
+     "previous_revised": 1282
+    }
+   },
+   "interpretation": "주택착공 연율 119.1만 가구로 예상(126.0만) 하회, 10월 수정치(128.2만) 대비 7.1% 감소 — 허가도 119.1만으로 8.2% 줄어 선행 신호도 약함.",
+   "sources": [
+    "https://stockanalysis.com/news/us-housing-starts-november-2026/",
+    "https://mlq.ai/news/us-housing-starts-fall-71-to-119-million-as-building-permits-drop-82/"
+   ],
+   "researched_at": "2026-12-17T16:41:05Z",
    "model": "claude-sonnet-5-5"
   }
  }
