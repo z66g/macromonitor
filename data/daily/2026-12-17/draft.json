@@ -1,0 +1,184 @@
+{
+ "session": "2026-12-17",
+ "headline": "엔비디아 꼬리위험이 걷히자 숏이 덮였다, 금리는 같이 올랐다",
+ "regime": {
+  "label": "transition",
+  "one_liner": "S&P 500 {{market.SPY.chg_1d|+}}%, VIX {{market.VIX.chg_1d}}%로 위험선호가 하루 만에 돌아왔고 동일가중은 200일선을 회복했다. 그러나 10년물이 {{market.US10Y.chg_1d|+}}bp 오르고 순유동성은 4주 평균 아래라 추세 전환보다 규제 리스크 해소에 따른 되감기 구간으로 본다."
+ },
+ "yesterday_check": [
+  {
+   "point": "네 마녀의 날 전후 RSP 200일선 회복",
+   "outcome": "충족 — RSP {{market.RSP.chg_1d|+}}%로 200일선 위 {{market.RSP.vs_200dma_pct|+}}%. 11개 섹터가 모두 올랐다",
+   "hit": true
+  },
+  {
+   "point": "달러인덱스 107 돌파 + VIX 25 상회",
+   "outcome": "미발생 — 달러인덱스 {{market.DXY.close}}({{market.DXY.chg_1d}}%), VIX {{market.VIX.close}}",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 107,
+     "threshold": true
+    },
+    {
+     "value": 25,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "SOFR−IORB 5bp 이상 유지 또는 SRF 사용",
+   "outcome": "미발생 — 스프레드 {{plumbing.sofr_minus_iorb_bp}}bp, SRF 사용 {{plumbing.srf.accepted_b}}",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 5,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "10년물 5.00% 재돌파",
+   "outcome": "종가 기준 미충족 — {{market.US10Y.close}}%({{market.US10Y.chg_1d|+}}bp)로 바로 아래에서 마감",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 5.0,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "HYG 75.95 하회",
+   "outcome": "미발생 — HYG {{market.HYG.close}}({{market.HYG.chg_1d|+}}%)",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 75.95,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "청문회가 지운 건 실적이 아니라 꼬리위험",
+   "anomaly_keys": [
+    "SPY",
+    "QQQ/RSP",
+    "QQQ",
+    "XLK"
+   ],
+   "body": "기술 섹터 {{market.XLK.chg_1d|+}}%({{market.XLK.z_1d|+}}σ), 나스닥100 {{market.QQQ.chg_1d|+}}%, 동일가중 {{market.RSP.chg_1d|+}}%. 러트닉 상무장관이 상원에서 엔비디아 칩이 회사에서 중국으로 직접 갔을 가능성은 낮고 젠슨 황이 밀수를 몰랐다고 본다고 답했다(NBC·CNBC). 새 수요 정보는 없다. 경영진·제재 꼬리위험에 걸어 둔 숏·풋 헤지가 네 마녀의 날 하루 전 덮인 것으로 본다(VIX {{market.VIX.chg_1d}}%). 10년물이 올랐는데 주가가 뛴 건 할인율이 아니라 리스크 프리미엄이 움직였다는 뜻. 무효화: 12/18 만기 뒤 이틀 안에 나스닥100이 상승분 절반 이상을 반납하면 수급성 되감기였을 뿐이다.",
+   "sources": [
+    "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+    "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+   ],
+   "cited_numbers": []
+  },
+  {
+   "title": "구리 급반등은 숏커버, 수요 신호로 읽기엔 이르다",
+   "anomaly_keys": [
+    "COPPER"
+   ],
+   "body": "구리 {{market.COPPER.chg_1d|+}}%({{market.COPPER.z_1d|+}}σ), 은 {{market.SILVER.chg_1d|+}}%, 금 {{market.GOLD.chg_1d|+}}%. LME 구리는 화요일 1년 저점에서 반등했고 ING는 최근 매도 뒤 숏커버가 주도한 것으로 봤다.(Business Recorder·Mining.com). 같은 날 발표된 주택착공은 {{events.econ_results.0.metrics.starts.actual}}K로 예상 {{events.econ_results.0.metrics.starts.forecast}}K를 밑돌았는데 구리는 무시했다 — 실수요가 아니라 포지션 정리라는 방증. 200일선 대비 {{market.COPPER.vs_200dma_pct}}%. 무효화: 5일 이상 상승분을 지키고 중국 수요 지표가 개선되면 바닥 형성으로 본다.",
+   "sources": [
+    "https://www.brecorder.com/news/40454056/copper-hits-20-day-high-as-equities-rally",
+    "https://www.mining.com/copper-price-surges-back-above-12000-as-short-sellers-retreat/",
+    "https://www.tipranks.com/news/the-fly-commod/speculators-rush-to-cover-bearish-copper-bets"
+   ],
+   "cited_numbers": []
+  },
+  {
+   "title": "금리는 질서 있게 올랐다 — 고용·ECB 인상, 단기자금은 진정",
+   "anomaly_keys": [
+    "US3M",
+    "SOFR-IORB",
+    "주택착공",
+    "RSP"
+   ],
+   "body": "10년물 {{market.US10Y.chg_1d|+}}bp로 {{market.US10Y.close}}%, 5년물 {{market.US5Y.chg_1d|+}}bp, 3개월물 {{market.US3M.close}}%로 52주 신고가. 신규 실업수당 청구가 181K로 예상 194K를 밑돌았고 ECB는 예금금리를 2.50%에서 2.75%로 올렸다(FXStreet). MOVE {{market.MOVE.chg_1d|+}}%로 변동성 공포 없는 재가격이다. SOFR−IORB {{plumbing.sofr_minus_iorb_bp}}bp지만 SRF 사용은 없다 — 세금일 결제 잔여로 본다. 무효화: 10년물 5% 위 마감에 MOVE가 같이 뛰면 기간 프리미엄 급등이다.",
+   "sources": [
+    "https://www.fxstreet.com/news/fx-today-ecb-raises-boe-holds-and-the-boj-decides-on-friday-202612171749"
+   ],
+   "cited_numbers": [
+    {
+     "value": 181,
+     "source": "https://www.fxstreet.com/news/fx-today-ecb-raises-boe-holds-and-the-boj-decides-on-friday-202612171749"
+    },
+    {
+     "value": 194,
+     "source": "https://www.fxstreet.com/news/fx-today-ecb-raises-boe-holds-and-the-boj-decides-on-friday-202612171749"
+    },
+    {
+     "value": 2.5,
+     "source": "https://www.fxstreet.com/news/fx-today-ecb-raises-boe-holds-and-the-boj-decides-on-friday-202612171749"
+    },
+    {
+     "value": 2.75,
+     "source": "https://www.fxstreet.com/news/fx-today-ecb-raises-boe-holds-and-the-boj-decides-on-friday-202612171749"
+    },
+    {
+     "value": 5,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [],
+ "plumbing": {
+  "body": "순유동성 {{plumbing.net_liquidity_b}}B로 4주 평균 {{plumbing.nl_4w_avg_b}}B 아래 — 유동성 국면은 위험 회피 쪽이다. 12/15 세금일에 TGA가 하루 {{plumbing.tga_daily.chg_1d_b|+}}B 늘어 준비금을 흡수했고 역레포 {{plumbing.on_rrp_b}}B로 완충 여력도 없다. SRF 미사용, IG OAS {{plumbing.ig_oas.current|bp}}bp 그대로 — 빡빡하지만 막히지 않았다. 랠리의 연료는 유동성이 아니었다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "SPY",
+   "body": "200일선 아래에서 S&P 500이 2σ 이상 오른 날 {{analogs.SPY.n|r0}}건. 20일 뒤 중앙값 {{analogs.SPY.forward.SPY.20d.median|+}}%, 상승 비율 {{analogs.SPY.forward.SPY.20d.pct_positive|r0}}%. 하위 10%는 {{analogs.SPY.forward.SPY.20d.p10}}%, 20일 내 최대 역행 중앙값 {{analogs.SPY.responses.SPY.max_adverse_20d.median}}%. 다음날 추가는 중앙값 {{analogs.SPY.responses.SPY.add_next_day_20d.median|+}}%로 보유보다 약간 나았지만 최악 {{analogs.SPY.responses.SPY.add_next_day_20d.worst}}%를 견딜 때의 이야기다. 2011-11-30(중앙은행 공동 달러 유동성 조치)처럼 정책 한 건이 꼬리위험을 지운 날과 닮았지만, 그때는 완화, 지금은 인상 국면이다.",
+   "sources": [],
+   "cited_numbers": [
+    {
+     "value": 2,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "asset": "COPPER",
+   "body": "S&P 500 200일선 아래 국면에서 구리 급등일 {{analogs.COPPER.n|r0}}건 — 사례가 적다. 20일 뒤 구리 중앙값 {{analogs.COPPER.forward.COPPER.20d.median}}%, 상승 비율 {{analogs.COPPER.forward.COPPER.20d.pct_positive|r0}}%, 하위 10% {{analogs.COPPER.forward.COPPER.20d.p10}}%. 같은 기간 S&P 500 중앙값도 {{analogs.COPPER.forward.SPY.20d.median}}%. 예외인 2022-07-07(인상 국면)은 20일 뒤 S&P 500 {{analogs.COPPER.closest.5.spy_20d|+}}%. 2008년 사례가 나쁜 꼬리를 키웠을 수 있다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "11개 섹터 전부 상승이지만 결은 다르다. 기술 {{sector_rank.0.chg_1d|+}}% 다음이 에너지 {{market.XLE.chg_1d|+}}% — WTI {{market.WTI.chg_1d|+}}%, 이란의 유조선 공격 보도(미검증). 필수소비재 {{market.XLP.chg_1d|+}}%, 헬스케어 {{market.XLV.chg_1d|+}}%가 꼴찌 — 방어주를 팔아 기술주로 옮긴 하루. 5일로 보면 기술 {{market.XLK.chg_5d|+}}% 대 필수소비재 {{market.XLP.chg_5d}}%로 쏠림이 커졌다.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "12/18 네 마녀의 날 뒤 이틀 안에 나스닥100이 {{market.QQQ.chg_1d|+}}% 상승분 절반 이상 반납",
+   "implication": "청문회 랠리는 헤지 청산뿐 — 유사 국면의 하위 꼬리 쪽"
+  },
+  {
+   "condition": "10년물 5.00% 위 종가 + MOVE 95 상회(현재 {{market.US10Y.close}}%, MOVE {{market.MOVE.close|r1}})",
+   "implication": "질서 있는 재가격에서 기간 프리미엄 급등으로 — 주식·채권 동반 약세"
+  },
+  {
+   "condition": "RSP 200일선 재이탈(현재 위 {{market.RSP.vs_200dma_pct|+}}%)",
+   "implication": "폭 회복은 하루짜리 — 대형 기술주만의 반등으로 되돌아감"
+  },
+  {
+   "condition": "구리 52주 저점 5.22 하회(현재 {{market.COPPER.close}})",
+   "implication": "숏커버 소진, 경기 둔화 가격 재개"
+  },
+  {
+   "condition": "12/23 PCE 뒤 3개월물 4.35% 돌파 또는 SOFR−IORB 5bp 이상",
+   "implication": "1월 인상 가격 강화 또는 연말 준비금 부족 — 위험자산 랠리의 연료가 끊김"
+  }
+ ],
+ "risks": [
+  "엔비디아 관련 기소가 경영진·회사로 확대되면 이날 걷힌 꼬리위험이 그대로 되돌아온다",
+  "이란의 유조선 공격 확대로 유가가 다시 뛰면 인상 경로와 장기금리가 함께 밀려 올라간다"
+ ],
+ "written_at": "2026-12-17T21:43:02Z",
+ "model": "claude-opus-5-5"
+}
