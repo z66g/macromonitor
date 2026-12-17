@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:41:21+00:00",
+ "updated": "2026-12-17T16:41:18+00:00",
  "results": {
   "2026-11-13|생산자물가 (PPI)": {
    "indicator": "ppi",
@@ -712,10 +712,42 @@
    "researched_at": "2026-12-16T16:41:06+00:00",
    "model": "claude-sonnet-5-5",
    "published_at": "2026-12-16T16:41:21+00:00"
+  },
+  "2026-12-17|주택착공": {
+   "indicator": "housing",
+   "date": "2026-12-17",
+   "name": "주택착공",
+   "period": "2026-11",
+   "primary": "starts",
+   "metrics": {
+    "starts": {
+     "actual": 1191,
+     "forecast": 1260,
+     "previous": 1309,
+     "previous_revised": 1282,
+     "label": "주택착공 (연율)",
+     "unit": "K"
+    }
+   },
+   "surprise": "below",
+   "interpretation": "주택착공 연율 119.1만 가구로 예상(126.0만) 하회, 10월 수정치(128.2만) 대비 7.1% 감소 — 허가도 119.1만으로 8.2% 줄어 선행 신호도 약함.",
+   "sources": [
+    "https://stockanalysis.com/news/us-housing-starts-november-2026/",
+    "https://mlq.ai/news/us-housing-starts-fall-71-to-119-million-as-building-permits-drop-82/"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-17T16:41:05Z",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-17T16:41:18+00:00"
   }
  },
- "pending": {},
+ "pending": {
+  "2026-12-17|실업수당 청구 (신규·연속) 주간 발표": "continuing: FRED CCSA 2026-12-12 미반영"
+ },
  "rejects": {
-  "2026-11-13|생산자물가 (PPI)": "mom 실제치 0.3 ≠ FRED PPIFIS 2026-10-01 0.08699 (허용 ±0.1)"
+  "2026-11-13|생산자물가 (PPI)": "mom 실제치 0.3 ≠ FRED PPIFIS 2026-10-01 0.08699 (허용 ±0.1)",
+  "2026-11-18|주택착공": "starts 실제치 1309 ≠ FRED HOUST 2026-10-01 1282 (허용 ±6.41)",
+  "2026-11-25|주택착공": "starts 실제치 1309 ≠ FRED HOUST 2026-10-01 1282 (허용 ±6.41)",
+  "2026-12-10|실업수당 청구 (신규·연속) 주간 발표": "initial 실제치 193 ≠ FRED ICSA 2026-12-05 195 (허용 ±0.975)"
  }
 }
