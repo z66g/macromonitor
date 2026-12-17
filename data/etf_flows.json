@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16T12:57:02.372267+00:00",
+  "updated": "2026-12-17T07:52:50.852630+00:00",
   "source": "farside.co.uk",
-  "cumTotal": 49.498,
+  "cumTotal": 49.216,
   "dailyFlows": [
     {
       "date": "2026-12-16",
-      "netFlow": 0.0,
-      "cumFlow": 49.498
+      "netFlow": -0.282,
+      "cumFlow": 49.216
     },
     {
       "date": "2026-12-15",
