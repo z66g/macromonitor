@@ -1,16 +1,8 @@
 {
- "updated": "2026-12-16T23:00:54+00:00",
- "calendar_saved_at": "2026-12-16T19:55:16.133Z",
- "today_kst": "2026-12-17",
+ "updated": "2026-12-17T20:32:37+00:00",
+ "calendar_saved_at": "2026-12-17T19:55:14.870Z",
+ "today_kst": "2026-12-18",
  "events": [
-  {
-   "key": "2026-12-10|소비자물가 (CPI)",
-   "date": "2026-12-10",
-   "name": "소비자물가 (CPI)",
-   "indicator": "cpi",
-   "imp": "high",
-   "estimated": false
-  },
   {
    "key": "2026-12-15|생산자물가 (PPI)",
    "date": "2026-12-15",
@@ -32,14 +24,6 @@
    "date": "2026-12-16",
    "name": "소매판매",
    "indicator": "retail",
-   "imp": "medium",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-17|실업수당 청구 (신규·연속) 주간 발표",
-   "date": "2026-12-17",
-   "name": "실업수당 청구 (신규·연속) 주간 발표",
-   "indicator": "claims",
    "imp": "medium",
    "estimated": false
   },
