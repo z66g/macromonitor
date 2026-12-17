@@ -97,5 +97,19 @@
       "status": "ok",
       "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)', 'Daily Facts (09:58Z)', 'Generate News Digest (03:00Z)']"
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "헬스체크 실행",
+      "likely_cause": "checked_at(2026-12-17 02:57Z)이 20시간 넘게 지나 오늘 23:00Z 점검 결과가 아직 커밋되지 않음(GitHub schedule 지연·누락 가능).",
+      "suggested_fix": "health-check.yml 최근 실행 이력을 확인하고 필요하면 수동 dispatch.",
+      "confidence": "medium"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "2026-11-13 PPI mom 실제치 0.3이 FRED PPIFIS 값(0.087)과 허용오차를 넘어 불일치해 거부됨 — 에이전트 추출값 오류 또는 FRED 계열(PPI 최종수요 vs 사용 지표) 불일치. 같은 사례가 주택착공·실업수당에도 있음.",
+      "suggested_fix": "data/econ_spec.json의 PPI 항목 FRED 대조 계열·변환(mom)을 점검하고 data/econ_results_ai.json 값 재확인.",
+      "confidence": "low"
+    }
   ]
 }
