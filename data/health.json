@@ -97,5 +97,13 @@
       "status": "warn",
       "detail": "['Fetch ICI MMF Weekly (01:30Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (18:00Z)', 'Generate News Digest (17:18Z)', 'Generate News Digest (06:00Z)', 'Generate News Digest (03:00Z)']"
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "헬스체크 실행",
+      "likely_cause": "checked_at(2026-12-18 01:54Z)이 21시간 넘게 지나 오늘 23:00Z 점검이 아직 커밋되지 않음 — 오늘 점검이 실행되지 않음(GitHub schedule 지연·누락 가능, 어제도 01:54Z에 지연 실행됨).",
+      "suggested_fix": "health-check.yml 실행 이력 확인 후 필요하면 workflow_dispatch; 지연이 반복되면 cron-job.org dispatch를 주 트리거로 추가.",
+      "confidence": "medium"
+    }
   ]
 }
