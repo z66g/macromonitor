@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T21:00:46.657080+00:00",
-  "count": 159,
+  "updated": "2026-12-18T21:00:53.952066+00:00",
+  "count": 156,
   "results": [
     {
       "security_type": "Bill",
@@ -1892,78 +1892,6 @@
         "btc_avg6": 2.9,
         "pd_avg6": 35.48,
         "in_avg6": 56.25,
-        "tail_bps": null,
-        "wi_rate": null,
-        "grade": {
-          "btc": "strong",
-          "tail": null,
-          "pd": "weak"
-        },
-        "score_pct": 50
-      },
-      "summary": null
-    },
-    {
-      "security_type": "Bill",
-      "security_term": "26-Week",
-      "group_term": "26-Week",
-      "auction_date": "2026-11-02",
-      "issue_date": "2026-11-05",
-      "maturity_date": "2027-05-06",
-      "cusip": "912797WX1",
-      "offering_amt": 82000000000.0,
-      "total_accepted": 82000675500.0,
-      "total_tendered": 236990644500.0,
-      "interest_rate": null,
-      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261102_2.pdf",
-      "_analysis": {
-        "btc": 2.89,
-        "high_yield": 4.15,
-        "pd_pct": 24.4,
-        "di_pct": 10.9,
-        "in_pct": 64.6,
-        "pd_accepted": 19411975000.0,
-        "di_accepted": 8690000000.0,
-        "in_accepted": 51384164000.0,
-        "btc_avg6": 2.71,
-        "pd_avg6": 28.33,
-        "in_avg6": 60.9,
-        "tail_bps": null,
-        "wi_rate": null,
-        "grade": {
-          "btc": "strong",
-          "tail": null,
-          "pd": "weak"
-        },
-        "score_pct": 50
-      },
-      "summary": null
-    },
-    {
-      "security_type": "Bill",
-      "security_term": "13-Week",
-      "group_term": "13-Week",
-      "auction_date": "2026-11-02",
-      "issue_date": "2026-11-05",
-      "maturity_date": "2027-02-04",
-      "cusip": "912797VV6",
-      "offering_amt": 95000000000.0,
-      "total_accepted": 95000513000.0,
-      "total_tendered": 273600789800.0,
-      "interest_rate": null,
-      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261102_1.pdf",
-      "_analysis": {
-        "btc": 2.88,
-        "high_yield": 4.04,
-        "pd_pct": 34.0,
-        "di_pct": 10.1,
-        "in_pct": 55.9,
-        "pd_accepted": 31393380000.0,
-        "di_accepted": 9310000000.0,
-        "in_accepted": 51574375300.0,
-        "btc_avg6": 2.8,
-        "pd_avg6": 32.82,
-        "in_avg6": 59.77,
         "tail_bps": null,
         "wi_rate": null,
         "grade": {
@@ -5788,42 +5716,6 @@
           "pd": "neutral"
         },
         "score_pct": 25
-      },
-      "summary": null
-    },
-    {
-      "security_type": "Note",
-      "security_term": "10-Year",
-      "group_term": "10-Year",
-      "auction_date": "2025-11-12",
-      "issue_date": "2025-11-17",
-      "maturity_date": "2035-11-15",
-      "cusip": "91282CPJ4",
-      "offering_amt": 42000000000.0,
-      "total_accepted": null,
-      "total_tendered": null,
-      "interest_rate": 4.0,
-      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/R_20251112_2.pdf",
-      "_analysis": {
-        "btc": 2.43,
-        "high_yield": 4.074,
-        "pd_pct": 10.5,
-        "di_pct": 22.6,
-        "in_pct": 67.0,
-        "pd_accepted": 4374668000.0,
-        "di_accepted": 9439000000.0,
-        "in_accepted": 28043344200.0,
-        "btc_avg6": 2.54,
-        "pd_avg6": 9.72,
-        "in_avg6": 70.22,
-        "tail_bps": null,
-        "wi_rate": null,
-        "grade": {
-          "btc": "neutral",
-          "tail": null,
-          "pd": "strong"
-        },
-        "score_pct": 75
       },
       "summary": null
     }
