@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:41:05Z",
+ "updated": "2026-12-18T16:41:25+00:00",
  "entries": {
   "2026-11-13|생산자물가 (PPI)": {
    "period": "2026-10",
@@ -522,6 +522,24 @@
     "https://mlq.ai/news/us-housing-starts-fall-71-to-119-million-as-building-permits-drop-82/"
    ],
    "researched_at": "2026-12-17T16:41:05Z",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-12-18|소비자심리 (미시간)": {
+   "period": "2026-12",
+   "metrics": {
+    "sentiment": {
+     "actual": 56.4,
+     "forecast": 55.7,
+     "previous": 51.5,
+     "previous_revised": null
+    }
+   },
+   "interpretation": "12월 최종 56.4로 예상(55.7) 상회, 잠정치(55.7)·11월(51.5)보다 상승 — 기대지수 개선이 주도, 1년 기대인플레는 3.5%로 둔화.",
+   "sources": [
+    "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/",
+    "https://finwire.io/news/stock-markets-news/us-umich-final-december-consumer-sentiment-564-vs-557-expected"
+   ],
+   "researched_at": "2026-12-18T16:41:25+00:00",
    "model": "claude-sonnet-5-5"
   }
  }
