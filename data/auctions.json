@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:07:21.138749+00:00",
+  "updated": "2026-12-18T20:37:34.326763+00:00",
   "upcoming": [
     {
       "type": "Bill",
@@ -50,12 +50,84 @@
       "cusip": "91282CRS2"
     },
     {
+      "type": "Bill",
+      "term": "17-Week",
+      "auctionDate": "2026-12-23",
+      "issueDate": "2026-12-29",
+      "offeringAmt": 0.0,
+      "cusip": "912797XT9"
+    },
+    {
+      "type": "Bill",
+      "term": "4-Week",
+      "auctionDate": "2026-12-24",
+      "issueDate": "2026-12-29",
+      "offeringAmt": 0.0,
+      "cusip": "912797WR4"
+    },
+    {
+      "type": "Bill",
+      "term": "8-Week",
+      "auctionDate": "2026-12-24",
+      "issueDate": "2026-12-29",
+      "offeringAmt": 0.0,
+      "cusip": "912797XA0"
+    },
+    {
       "type": "TIPS",
       "term": "4-Year 10-Month",
       "auctionDate": "2026-12-23",
       "issueDate": "2026-12-31",
       "offeringAmt": 24000000000.0,
       "cusip": "91282CRR4"
+    },
+    {
+      "type": "Bill",
+      "term": "13-Week",
+      "auctionDate": "2026-12-28",
+      "issueDate": "2026-12-31",
+      "offeringAmt": 0.0,
+      "cusip": "912797WM5"
+    },
+    {
+      "type": "Note",
+      "term": "2-Year",
+      "auctionDate": "2026-12-28",
+      "issueDate": "2026-12-31",
+      "offeringAmt": 0.0,
+      "cusip": "91282CSC6"
+    },
+    {
+      "type": "Bill",
+      "term": "26-Week",
+      "auctionDate": "2026-12-28",
+      "issueDate": "2026-12-31",
+      "offeringAmt": 0.0,
+      "cusip": "912797XP7"
+    },
+    {
+      "type": "Note",
+      "term": "5-Year",
+      "auctionDate": "2026-12-28",
+      "issueDate": "2026-12-31",
+      "offeringAmt": 0.0,
+      "cusip": "91282CSD4"
+    },
+    {
+      "type": "Bill",
+      "term": "6-Week",
+      "auctionDate": "2026-12-29",
+      "issueDate": "2026-12-31",
+      "offeringAmt": 0.0,
+      "cusip": "912797WB9"
+    },
+    {
+      "type": "Note",
+      "term": "7-Year",
+      "auctionDate": "2026-12-29",
+      "issueDate": "2026-12-31",
+      "offeringAmt": 0.0,
+      "cusip": "91282CSE2"
     }
   ],
   "auctioned": [
