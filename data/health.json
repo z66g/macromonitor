@@ -97,5 +97,25 @@
       "status": "warn",
       "detail": "['Fetch ICI MMF Weekly (19:46Z)', 'Fetch ICI MMF Weekly (09:37Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (23:50Z)', 'Generate News Digest (15:00Z)', 'Generate News Digest (09:00Z)']"
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "점검 최신성",
+      "likely_cause": "checked_at(01:51Z)이 21시간 전 — 오늘 23:00Z 점검이 아직 커밋되지 않음. 최근 사흘 모두 01~03Z에 지연 실행돼 GitHub schedule 지연으로 보임.",
+      "suggested_fix": "health-check.yml 실행 여부 확인, 지연이 반복되면 cron-job.org dispatch 추가.",
+      "confidence": "medium"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "12-16 세인트루이스 FSI 누락(주간 FRED 반영 지연 가능성)과 과거 거부 4건(11~12월)은 FRED 대조 불일치로 거부된 이력.",
+      "suggested_fix": "data/econ_spec.json의 STLFSI 항목·FRED_PROXY_ALLOW 확인 후 data/econ_results_ai.json 재조사.",
+      "confidence": "low"
+    },
+    {
+      "check": "GitHub Actions 실패(24h)",
+      "likely_cause": "Fetch ICI MMF Weekly 2회 실패(ici.org 접속·엑셀 열 변경 가능), 이후 복구 표시.",
+      "suggested_fix": "scripts/fetch_ici.py 실패 로그 확인, 재발 시 열 위치 검증.",
+      "confidence": "low"
+    }
   ]
 }
