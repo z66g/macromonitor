@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:41:45+00:00",
+ "updated": "2026-12-21T16:41:27+00:00",
  "results": {
   "2026-11-13|생산자물가 (PPI)": {
    "indicator": "ppi",
@@ -686,6 +686,33 @@
    "model": "claude-sonnet-5-5",
    "published_at": "2026-12-15T16:41:25+00:00"
   },
+  "2026-12-16|세인트루이스 FSI": {
+   "indicator": "stlfsi",
+   "date": "2026-12-16",
+   "name": "세인트루이스 FSI",
+   "period": "2026-12-11",
+   "primary": "index",
+   "metrics": {
+    "index": {
+     "actual": -0.2243,
+     "forecast": null,
+     "previous": -0.4519,
+     "previous_revised": null,
+     "label": "STLFSI",
+     "unit": "pt"
+    }
+   },
+   "surprise": null,
+   "interpretation": "STLFSI -0.22로 직전주(-0.45)보다 상승했으나 여전히 평균(0) 아래 — 금융 스트레스는 평균 이하 수준.",
+   "sources": [
+    "https://alfred.stlouisfed.org/release?rd=2027-10-20&rid=187",
+    "https://data.finzdata.com/macro/stlfsi4"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-21T16:40:52+00:00",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-21T16:41:27+00:00"
+  },
   "2026-12-16|소매판매": {
    "indicator": "retail",
    "date": "2026-12-16",
@@ -772,8 +799,6 @@
   "2026-12-17|실업수당 청구 (신규·연속) 주간 발표": "continuing: FRED CCSA 2026-12-12 미반영"
  },
  "rejects": {
-  "2026-11-13|생산자물가 (PPI)": "mom 실제치 0.3 ≠ FRED PPIFIS 2026-10-01 0.08699 (허용 ±0.1)",
-  "2026-11-18|주택착공": "starts 실제치 1309 ≠ FRED HOUST 2026-10-01 1282 (허용 ±6.41)",
   "2026-11-25|주택착공": "starts 실제치 1309 ≠ FRED HOUST 2026-10-01 1282 (허용 ±6.41)",
   "2026-12-10|실업수당 청구 (신규·연속) 주간 발표": "initial 실제치 193 ≠ FRED ICSA 2026-12-05 195 (허용 ±0.975)"
  }
