@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:33:23Z",
+  "updated": "2026-12-22T21:33:07Z",
   "entries": {
     "91282CRW3|2026-11-09": {
       "summary": "🎯 총평: Average\n1. Tail: +0.5 bp. WI 4.622% 대비 4.627%로 소폭 tail이 나 단기물 금리에 약한 상방 압력을 남겼다.\n2. BTC: 2.53x vs 6avg 2.64x. 2025년 8월 이후 최저 응찰률로 수요가 평균을 밑돌았다.\n3. Indirect 55.5% vs 6avg 63.02%. 해외 수요는 약 15개월 만에 최저로 뚜렷이 위축됐다. PD 9.5% vs 6avg 12.2%. 직접응찰(35.0%)이 빈자리를 메워 딜러 부담은 오히려 가벼웠다.\n4. 결론: 해외 수요 공백을 국내 직접응찰이 막아낸 무난한 결과지만, 리펀딩 주간 첫 경매부터 tail이 나며 프런트엔드 금리 하락 여력이 제한됨을 보여줬다.",
@@ -122,6 +122,17 @@
         "https://helious.io/news/auc-912810UY2-2026-12-10/30-year-bond-auction-in-line"
       ],
       "researched_at": "2026-12-10T21:33:23Z",
+      "model": "claude-opus-5-5"
+    },
+    "912810UZ9|2026-12-22": {
+      "summary": "🎯 총평: Average\n1. Tail: +0.1 bp. WI 5.439% 대비 5.440%로 사실상 WI에 맞춰 낙찰돼 20년물 금리에 추가 압력은 거의 남기지 않았다.\n2. BTC: 2.80x vs 6avg 2.64x. 응찰률이 6회 평균을 뚜렷이 웃돌아 5%대 중반 금리에서 수요는 탄탄했다.\n3. Indirect 61.6% vs 6avg 62.42%. 해외 수요는 평균과 비슷한 수준을 유지했다. PD 6.3% vs 6avg 12.67%. 직접응찰(32.2%)이 크게 늘어 딜러 인수가 평균의 절반으로 줄었고 재고 부담은 가벼웠다.\n4. 결론: 연말 소규모 리오프닝이 국내 실수요로 무난히 소화돼 장기물 기간 프리미엄의 추가 확대 압력은 일단 제한적이다.",
+      "tail_bps": 0.1,
+      "wi_rate": 5.439,
+      "sources": [
+        "https://www.newsquawk.com/headlines/us-sells-usd-13bln-of-20-year-bonds-tails-01bps",
+        "https://helious.io/news/auc-912810UZ9-2026-12-22/20-year-bond-auction-in-line"
+      ],
+      "researched_at": "2026-12-22T21:33:07Z",
       "model": "claude-opus-5-5"
     }
   }
