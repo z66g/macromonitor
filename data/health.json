@@ -101,5 +101,25 @@
         "Generate News Digest (15:00Z)"
       ]
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "ICI MMF",
+      "likely_cause": "fetch-ici.yml 최근 3회(12-18·19·21) 모두 ici.org 엑셀 조회가 HTTP 403(Akamai 차단)으로 실패해 주차가 12-09에 멈춤",
+      "suggested_fix": "scripts/fetch_ici.py의 요청 User-Agent를 봇임을 밝힌 UA로 확인·조정하고, 계속 막히면 대체 경로 검토",
+      "confidence": "medium"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "실업수당 청구 12-17 연속청구는 FRED CCSA(12-12 주) 미반영 보류(정상 범위 지연 가능), 주택착공·12-10 신규청구 거부는 에이전트 수치가 FRED와 불일치하는 검증 거부(재조사 필요)",
+      "suggested_fix": "data/econ_results_ai.json 해당 항목 재조사 또는 scripts/merge_econ_results.py 허용오차 점검; 보류는 FRED 반영 후 자동 재검증",
+      "confidence": "medium"
+    },
+    {
+      "check": "GitHub Actions 실패(24h)",
+      "likely_cause": "ICI 403 외에 Generate News Digest 2회 실패(로그 미확인, Gemini 호출 오류 추정), 다이제스트는 1.3h 전 생성되어 일시적",
+      "suggested_fix": "generate-news-digest.yml 실패 로그와 scripts/build_news_digest.py 검증 실패 여부 확인",
+      "confidence": "low"
+    }
   ]
 }
