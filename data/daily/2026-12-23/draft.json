@@ -1,0 +1,218 @@
+{
+ "session": "2026-12-23",
+ "headline": "근원 PCE 3년 최고에도 주식은 올랐다, 인플레 부담은 단기금리가 떠안았다",
+ "regime": {
+  "label": "transition",
+  "one_liner": "S&P 500은 12/15 저점 대비 {{market.SPY.chg_5d|+}}% 반등했지만 아직 200일선 바로 아래({{market.SPY.vs_200dma_pct}}%)이고, 3개월물 {{market.US3M.close}}%·10년물 {{market.US10Y.close}}%로 금리는 1월 인상을 계속 가격한다. VIX {{market.VIX.close}}로 공포는 걷혔지만 긴축 경로는 그대로인 전환 구간으로 본다."
+ },
+ "yesterday_check": [
+  {
+   "point": "PCE 뒤 3개월물 4.35% 돌파",
+   "outcome": "{{market.US3M.close}}%로 또 52주 신고가지만 기준선 아래",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 4.35,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "나스닥100 50일선 아래 3거래일 + VIX 20 위",
+   "outcome": "나스닥100은 50일선 위({{market.QQQ.vs_50dma_pct|+}}%)로 복귀, VIX {{market.VIX.close}}",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 20,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "WTI 90달러 위 종가",
+   "outcome": "{{market.WTI.close}}달러로 오히려 하락",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 90,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "10년물 5.10% 위 + MOVE 95 상회",
+   "outcome": "10년물 {{market.US10Y.close}}%, MOVE {{market.MOVE.close|r1}} — 미충족",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 5.1,
+     "threshold": true
+    },
+    {
+     "value": 95,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "SOFR−IORB 5bp 이상 또는 SRF 10B 이상",
+   "outcome": "{{plumbing.sofr_minus_iorb_bp|r0}}bp, SRF {{plumbing.srf.accepted_b|r0}}B",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 5,
+     "threshold": true
+    },
+    {
+     "value": 10,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "뜨거운 PCE를 주식은 넘겼다 — 이미 1월 인상이 가격에 있었다",
+   "anomaly_keys": [
+    "SPY",
+    "RSP",
+    "QQQ",
+    "VIX"
+   ],
+   "body": "11월 근원 PCE 전년 3.4%로 예상 3.3%를 넘어 3년 최고, 헤드라인 3.8%(CNBC). 그런데 S&P 500 +0.8%, 나스닥 +1.1%(AP)로 전날 칩 법안 매도를 되돌렸다. 나쁜 숫자에 오른 건 시장이 이미 1월 25bp 인상을 약 85% 가격하고 있었기 때문으로 본다(Quartz). 12/15 저점 대비 S&P 500 {{market.SPY.chg_5d|+}}%, 동일가중 {{market.RSP.chg_5d|+}}%로 폭도 넓고 VIX {{market.VIX.close}}는 1년 하위권. 반등 주체는 연말 헤지를 푼 쪽과 숏 커버로 추정한다. 무효화: 다음 주 FOMC 의사록에서 추가 인상 논의가 드러나 3개월물이 4.40%를 넘으면 '반영 끝' 가정이 깨진다.",
+   "sources": [
+    "https://cnbc.com/2026/12/23/pce-inflation-november.html",
+    "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-wednesday-22595812.php",
+    "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
+   ],
+   "cited_numbers": [
+    {
+     "value": 3.4,
+     "source": "https://cnbc.com/2026/12/23/pce-inflation-november.html"
+    },
+    {
+     "value": 3.3,
+     "source": "https://cnbc.com/2026/12/23/pce-inflation-november.html"
+    },
+    {
+     "value": 3.8,
+     "source": "https://cnbc.com/2026/12/23/pce-inflation-november.html"
+    },
+    {
+     "value": 0.8,
+     "source": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-wednesday-22595812.php"
+    },
+    {
+     "value": 1.1,
+     "source": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-wednesday-22595812.php"
+    },
+    {
+     "value": 25,
+     "source": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
+    },
+    {
+     "value": 85,
+     "source": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
+    },
+    {
+     "value": 4.4,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "천연가스 급락은 날씨 프리미엄 소멸 — 에너지 주식은 따라가지 않았다",
+   "anomaly_keys": [
+    "NATGAS"
+   ],
+   "body": "천연가스 {{market.NATGAS.chg_1d}}%로 {{market.NATGAS.close}}달러, 60일 변동성 대비 {{market.NATGAS.z_1d}}σ. 당일 촉매는 확인하지 못했다. 1월 초 기온 전망이 크게 따뜻해지며 Henry Hub가 지난주 10% 넘게 빠진 흐름(FXEmpire)의 연장으로, 연휴 전 겨울 프리미엄을 걸었던 롱이 정리된 것으로 추정한다. WTI도 원유 재고 깜짝 증가 보도(ZeroHedge, 낮은 확신도) 속 {{market.WTI.close}}달러로 밀렸다. 무효화: 기온 모델이 다시 한파로 돌아서는데도 가격이 3.00달러 아래로 밀리면 날씨가 아니라 공급 과잉 재평가다.",
+   "sources": [
+    "https://www.fxempire.com/forecasts/article/natural-gas-prices-fall-as-warmer-forecasts-cut-demand-expectations-1654407",
+    "https://www.zerohedge.com/energy/wti-extends-slide-after-surprise-crude-build-cushing-jump-spr-drained-10th-straight-week"
+   ],
+   "cited_numbers": [
+    {
+     "value": 10,
+     "source": "https://www.fxempire.com/forecasts/article/natural-gas-prices-fall-as-warmer-forecasts-cut-demand-expectations-1654407"
+    },
+    {
+     "value": 3.0,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [
+  {
+   "key": "SOFR-IORB",
+   "reason": "배관 섹션에서 다룸 — 스프레드가 전일과 같고 SRF 사용이 없어 연말 계절성 범위로 판단"
+  },
+  {
+   "key": "TLT",
+   "reason": "장기금리 상승은 단기금리·PCE 이야기와 같은 축 — 배관·관전 포인트에서 다룸"
+  },
+  {
+   "key": "US30Y",
+   "reason": "TLT와 같은 이야기"
+  },
+  {
+   "key": "데이터 주의",
+   "reason": "팩트시트의 주식·금리·VIX 1일 변동은 12/22 봉이 빠져 12/21 대비 이틀 변동으로 계산됐다(5일 변동은 12/15 대비 6거래일). 그래서 1일 수치는 보도(AP)를 인용하고 섹터 순위는 이틀 누적으로 읽었다."
+  }
+ ],
+ "plumbing": {
+  "body": "SOFR−IORB {{plumbing.sofr_minus_iorb_bp|r0}}bp(12/22 기준), SRF {{plumbing.srf.accepted_b|r0}}B — 연말 압박은 아직 계절성 범위다. TGA는 5일 +{{plumbing.tga_daily.chg_5d_b|r0}}B로 {{plumbing.tga_b|r0}}B까지 쌓여 준비금을 빨아들였고 역레포 {{plumbing.on_rrp_b|r1}}B로 완충재는 바닥. 순유동성 {{plumbing.net_liquidity_b|r0}}B는 4주 평균 {{plumbing.nl_4w_avg_b|r0}}B 아래. Reuters는 연말 자금 압박을 '완만'으로 보면서 부채한도 위험을 더 크게 본다(Kitco 전재). IG OAS {{plumbing.ig_oas.current}}%로 신용 전이는 없다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "SPY",
+   "body": "200일선 아래에서 5일 급등이 나온 {{analogs.SPY.n|r0}}건. 5일 뒤 중앙값 {{analogs.SPY.forward.SPY.5d.median|+}}%로 숨 고르기가 흔했고, 20일 뒤 상승 비율 {{analogs.SPY.forward.SPY.20d.pct_positive|r0}}%·중앙값 {{analogs.SPY.forward.SPY.20d.median|+}}%·하위 10% {{analogs.SPY.forward.SPY.20d.p10}}%. 다음날 추가(중앙값 {{analogs.SPY.responses.SPY.add_next_day_20d.median|+}}%, 하위 10% {{analogs.SPY.responses.SPY.add_next_day_20d.p10}}%)보다 5일 대기 후 진입(중앙값 {{analogs.SPY.responses.SPY.wait5_then_add_20d.median|+}}%, 하위 10% {{analogs.SPY.responses.SPY.wait5_then_add_20d.p10}}%)이 나쁜 경우가 얕았다. 보유 시 최대 역행 중앙값 {{analogs.SPY.responses.SPY.max_adverse_20d.median}}%. 2011-10-10은 유럽 위기 진정 반등으로 20일 뒤 {{analogs.SPY.closest.2.spy_20d|+}}%였지만 당시 연준은 완화 쪽이었다 — 인상 경로 위의 지금과 가장 다른 점. 사례가 적고 트리거가 6거래일 기준이라 기준점으로만 쓴다.",
+   "sources": [],
+   "cited_numbers": []
+  },
+  {
+   "asset": "NATGAS",
+   "body": "천연가스 −2.5σ 이상 하루 급락 {{analogs.NATGAS.n|r0}}건. 다음날은 {{analogs.NATGAS.forward.NATGAS.1d.pct_positive|r0}}% 반등했지만 20일 뒤 중앙값 {{analogs.NATGAS.forward.NATGAS.20d.median|+}}%·하위 10% {{analogs.NATGAS.forward.NATGAS.20d.p10}}%로 기술적 반등이 추세를 바꾸진 못했다. 보유 시 최대 역행 중앙값 {{analogs.NATGAS.responses.NATGAS.max_adverse_20d.median}}%. 2008년 7~9월은 원자재 거품 붕괴, 2022-06-30은 LNG 수출 터미널 사고로 수요가 막힌 공급 충격이라 날씨 주도인 지금과 성격이 다르다.",
+   "sources": [],
+   "cited_numbers": [
+    {
+     "value": -2.5,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "sectors": {
+  "body": "12/21 종가 대비 이틀 누적으로 보면 11개 섹터 중 기술({{market.XLK.chg_1d}}%)만 하락 — 칩 법안 충격을 PCE 날 반등으로 다 메우지 못했다. 같은 기간 에너지 {{sector_rank.0.chg_1d|+}}%, 부동산 {{sector_rank.1.chg_1d|+}}%, 필수소비재 {{sector_rank.2.chg_1d|+}}%가 상위로, 장기금리가 높은데도 금리 민감 방어주가 앞선 건 성장 둔화 헤지 수요로 읽는다. 통신은 20일 {{market.XLC.chg_20d|+}}%로 가장 강한 축.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "FOMC 의사록(12/30) 뒤 3개월물 4.40% 돌파(현재 {{market.US3M.close}}%)",
+   "implication": "1월 이후 추가 인상까지 가격 — 반등의 연료였던 헤지 해제가 거꾸로 돈다"
+  },
+  {
+   "condition": "10년물 5.10% 위 종가 + MOVE 95 상회(현재 {{market.US10Y.close}}%·{{market.MOVE.close|r1}})",
+   "implication": "정책 재가격에서 기간 프리미엄 국면으로 — 주식·채권 동반 약세"
+  },
+  {
+   "condition": "S&P 500(SPY) 200일선 위 3거래일 안착 또는 728 하회(현재 {{market.SPY.close}})",
+   "implication": "안착이면 반등이 추세로, 하회면 유사 국면의 5일 숨 고르기 경로"
+  },
+  {
+   "condition": "연말 SOFR−IORB 5bp 이상 또는 SRF 하루 20B 이상(현재 {{plumbing.sofr_minus_iorb_bp|r0}}bp)",
+   "implication": "계절성을 넘는 준비금 부족 — TGA 적립과 겹치면 위험자산 유동성 압박"
+  },
+  {
+   "condition": "천연가스 3.00달러 하회(현재 {{market.NATGAS.close}})",
+   "implication": "날씨 프리미엄을 넘어 공급 과잉 재평가 — 에너지 인플레 기대 완화 재료"
+  }
+ ],
+ "risks": [
+  "의사록이 추가 인상 논의를 드러내면 '이미 반영' 가정이 깨지고 좁은 연말 유동성 속에서 하락 폭이 커질 수 있다.",
+  "칩 법안 서명에 중국이 희토류 수출 금지로 맞서면(검토 보도) 기술주 이틀 낙폭이 공급망 전반으로 번질 수 있다."
+ ],
+ "written_at": "2026-12-23T21:43:29Z",
+ "model": "claude-opus-5-5"
+}
