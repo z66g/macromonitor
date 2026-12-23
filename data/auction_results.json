@@ -63,16 +63,24 @@
         "btc_avg6": 2.54,
         "pd_avg6": 7.15,
         "in_avg6": 67.42,
-        "tail_bps": null,
-        "wi_rate": null,
+        "tail_bps": -1.3,
+        "wi_rate": 2.725,
         "grade": {
           "btc": "strong",
-          "tail": null,
+          "tail": "strong",
           "pd": "strong"
         },
         "score_pct": 100
       },
-      "summary": null
+      "summary": "🎯 총평: Strong\n1. Tail: -1.3 bp (stop-through, WI 2.725% → 낙찰 2.712%). 2008년 이후 최고 수준 실질금리에 수요가 몰려 5년 실질금리 상단을 눌러주는 결과.\n2. BTC: 2.62x vs 6avg 2.54x. 응찰 배율이 평균을 웃돌아 높은 실질금리를 매수 기회로 본 실수요가 확인됨.\n3. Indirect 72.3% vs 6avg 67.42%. 해외·자산운용 수요가 평균보다 뚜렷하게 강함. PD 4.7% vs 6avg 7.15%. 딜러 떠안은 물량이 평균 이하로 재고 부담 거의 없음.\n4. 결론: 실질금리 2.7%대에서 강한 흡수가 확인돼 실질금리 추가 급등 위험은 줄었으나, 높은 실질금리 자체는 유동성 여건을 계속 조이는 요인.",
+      "_ai": {
+        "sources": [
+          "https://www.newsquawk.com/headlines/us-sells-usd-24bln-of-5-year-tips-stop-through-13bps",
+          "https://tipswatch.com/2026/12/23/5-year-tips-reopening-gets-real-yield-of-2-712-highest-in-18-years/"
+        ],
+        "researched_at": "2026-12-23T21:33:13Z",
+        "model": "claude-opus-5-5"
+      }
     },
     {
       "security_type": "Bill",
