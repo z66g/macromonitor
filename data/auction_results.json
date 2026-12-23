@@ -1,7 +1,115 @@
 {
-  "updated": "2026-12-22T21:01:13.240325+00:00",
-  "count": 157,
+  "updated": "2026-12-23T21:01:13.749143+00:00",
+  "count": 160,
   "results": [
+    {
+      "security_type": "FRN",
+      "security_term": "1-Year 10-Month",
+      "group_term": "2-Year",
+      "auction_date": "2026-12-23",
+      "issue_date": "2026-12-28",
+      "maturity_date": "2028-10-31",
+      "cusip": "91282CRS2",
+      "offering_amt": 28000000000.0,
+      "total_accepted": 28000112700.0,
+      "total_tendered": 79512329700.0,
+      "interest_rate": null,
+      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261223_1.pdf",
+      "_analysis": {
+        "btc": 2.84,
+        "high_yield": null,
+        "pd_pct": 36.1,
+        "di_pct": 0.7,
+        "in_pct": 63.2,
+        "pd_accepted": 10090870000.0,
+        "di_accepted": 200000000.0,
+        "in_accepted": 17684913000.0,
+        "btc_avg6": 3.01,
+        "pd_avg6": 35.12,
+        "in_avg6": 64.62,
+        "tail_bps": null,
+        "wi_rate": null,
+        "grade": {
+          "btc": "strong",
+          "tail": null,
+          "pd": "weak"
+        },
+        "score_pct": 50
+      },
+      "summary": null
+    },
+    {
+      "security_type": "TIPS",
+      "security_term": "4-Year 10-Month",
+      "group_term": "5-Year",
+      "auction_date": "2026-12-23",
+      "issue_date": "2026-12-31",
+      "maturity_date": "2031-10-15",
+      "cusip": "91282CRR4",
+      "offering_amt": 24000000000.0,
+      "total_accepted": 24000017100.0,
+      "total_tendered": 62887082800.0,
+      "interest_rate": 2.25,
+      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261223_3.pdf",
+      "_analysis": {
+        "btc": 2.62,
+        "high_yield": 2.712,
+        "pd_pct": 4.7,
+        "di_pct": 23.0,
+        "in_pct": 72.3,
+        "pd_accepted": 1115000000.0,
+        "di_accepted": 5488934300.0,
+        "in_accepted": 17244184000.0,
+        "btc_avg6": 2.54,
+        "pd_avg6": 7.15,
+        "in_avg6": 67.42,
+        "tail_bps": null,
+        "wi_rate": null,
+        "grade": {
+          "btc": "strong",
+          "tail": null,
+          "pd": "strong"
+        },
+        "score_pct": 100
+      },
+      "summary": null
+    },
+    {
+      "security_type": "Bill",
+      "security_term": "17-Week",
+      "group_term": "17-Week",
+      "auction_date": "2026-12-23",
+      "issue_date": "2026-12-29",
+      "maturity_date": "2027-04-27",
+      "cusip": "912797XT9",
+      "offering_amt": 75000000000.0,
+      "total_accepted": 75000206000.0,
+      "total_tendered": 222172081000.0,
+      "interest_rate": null,
+      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261223_2.pdf",
+      "_analysis": {
+        "btc": 2.96,
+        "high_yield": 4.435,
+        "pd_pct": 37.6,
+        "di_pct": 7.7,
+        "in_pct": 54.7,
+        "pd_accepted": 27775825000.0,
+        "di_accepted": 5676950000.0,
+        "in_accepted": 40354175000.0,
+        "btc_avg6": 2.95,
+        "pd_avg6": 36.07,
+        "in_avg6": 58.1,
+        "tail_bps": null,
+        "wi_rate": null,
+        "grade": {
+          "btc": "strong",
+          "tail": null,
+          "pd": "weak"
+        },
+        "score_pct": 50
+      },
+      "summary": null
+    },
     {
       "security_type": "Bond",
       "security_term": "19-Year 11-Month",
@@ -37,6 +145,7 @@
         "score_pct": 100
       },
       "summary": "🎯 총평: Average\n1. Tail: +0.1 bp. WI 5.439% 대비 5.440%로 사실상 WI에 맞춰 낙찰돼 20년물 금리에 추가 압력은 거의 남기지 않았다.\n2. BTC: 2.80x vs 6avg 2.64x. 응찰률이 6회 평균을 뚜렷이 웃돌아 5%대 중반 금리에서 수요는 탄탄했다.\n3. Indirect 61.6% vs 6avg 62.42%. 해외 수요는 평균과 비슷한 수준을 유지했다. PD 6.3% vs 6avg 12.67%. 직접응찰(32.2%)이 크게 늘어 딜러 인수가 평균의 절반으로 줄었고 재고 부담은 가벼웠다.\n4. 결론: 연말 소규모 리오프닝이 국내 실수요로 무난히 소화돼 장기물 기간 프리미엄의 추가 확대 압력은 일단 제한적이다.",
+      "telegram_sent": true,
       "_ai": {
         "sources": [
           "https://www.newsquawk.com/headlines/us-sells-usd-13bln-of-20-year-bonds-tails-01bps",
@@ -44,8 +153,7 @@
         ],
         "researched_at": "2026-12-22T21:33:07Z",
         "model": "claude-opus-5-5"
-      },
-      "telegram_sent": true
+      }
     },
     {
       "security_type": "Bill",
@@ -2798,9 +2906,9 @@
         "pd_accepted": 167000000.0,
         "di_accepted": 1068130000.0,
         "in_accepted": 6707611400.0,
-        "btc_avg6": 2.58,
-        "pd_avg6": 5.73,
-        "in_avg6": 75.57,
+        "btc_avg6": 2.61,
+        "pd_avg6": 6.02,
+        "in_avg6": 75.44,
         "tail_bps": -0.3,
         "wi_rate": 5.061,
         "grade": {
@@ -4742,9 +4850,9 @@
         "pd_accepted": 223000000.0,
         "di_accepted": 1722000000.0,
         "in_accepted": 7018875700.0,
-        "btc_avg6": 2.54,
-        "pd_avg6": 6.38,
-        "in_avg6": 75.02,
+        "btc_avg6": 2.58,
+        "pd_avg6": 6.9,
+        "in_avg6": 74.72,
         "tail_bps": null,
         "wi_rate": null,
         "grade": {
