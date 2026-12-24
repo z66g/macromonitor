@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:59:47+00:00",
+ "updated": "2026-12-24T16:41:33+00:00",
  "results": {
   "2026-11-13|생산자물가 (PPI)": {
    "indicator": "ppi",
@@ -793,15 +793,43 @@
    "researched_at": "2026-12-18T16:41:25+00:00",
    "model": "claude-sonnet-5-5",
    "published_at": "2026-12-18T16:41:45+00:00"
+  },
+  "2026-12-23|GDP 성장률": {
+   "indicator": "gdp",
+   "date": "2026-12-23",
+   "name": "GDP 성장률",
+   "period": "2026-Q3",
+   "primary": "qoq_saar",
+   "metrics": {
+    "qoq_saar": {
+     "actual": 4.3,
+     "forecast": null,
+     "previous": 4.3,
+     "previous_revised": null,
+     "label": "실질 GDP (전기비 연율)",
+     "unit": "%"
+    }
+   },
+   "surprise": null,
+   "interpretation": "3분기 실질 GDP 연율 4.3%로 2차 추정치와 동일 — 소비는 하향, 투자·수출은 상향 조정됐고 GDI는 4.6%로 상향.",
+   "sources": [
+    "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/",
+    "https://trendandticker.com/news/markets/capital-markets/2026-12-23/third-quarter-gdp-final-estimate-4-3-percent-goods-industries"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-24T16:41:13Z",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-24T16:41:33+00:00"
   }
  },
  "pending": {
-  "2026-12-17|실업수당 청구 (신규·연속) 주간 발표": "continuing: FRED CCSA 2026-12-12 미반영"
+  "2026-12-24|실업수당 청구 (신규·연속) 주간 발표": "continuing: FRED CCSA 2026-12-19 미반영"
  },
  "rejects": {
   "2026-11-25|주택착공": "starts 실제치 1309 ≠ FRED HOUST 2026-10-01 1282 (허용 ±6.41)",
   "2026-11-25|내구재 주문": "mom 실제치 0.2 ≠ FRED DGORDER 2026-10-01 0.06676 (허용 ±0.1)",
   "2026-12-03|내구재 주문": "mom 실제치 0.2 ≠ FRED DGORDER 2026-10-01 0.06676 (허용 ±0.1)",
-  "2026-12-10|실업수당 청구 (신규·연속) 주간 발표": "initial 실제치 193 ≠ FRED ICSA 2026-12-05 195 (허용 ±0.975)"
+  "2026-12-10|실업수당 청구 (신규·연속) 주간 발표": "initial 실제치 193 ≠ FRED ICSA 2026-12-05 195 (허용 ±0.975)",
+  "2026-12-17|실업수당 청구 (신규·연속) 주간 발표": "continuing 실제치 1683 ≠ FRED CCSA 2026-12-12 1652 (허용 ±8.26)"
  }
 }
