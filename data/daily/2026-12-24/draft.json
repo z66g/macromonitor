@@ -1,0 +1,200 @@
+{
+ "session": "2026-12-24",
+ "headline": "무역휴전 연장에 S&P 500 200일선 회복, 천연가스는 겨울 프리미엄을 털었다",
+ "regime": {
+  "label": "transition",
+  "one_liner": "S&P 500이 200일선 위({{market.SPY.vs_200dma_pct|+}}%)로 올라서고 VIX {{market.VIX.close}}로 위험선호는 돌아왔지만, 3개월물 {{market.US3M.close}}%·10년물 {{market.US10Y.close}}%는 1월 인상 경로를 그대로 가격하고 순유동성은 4주 평균 아래다. 위험선호와 긴축 가격이 공존하는 전환 구간으로 본다."
+ },
+ "yesterday_check": [
+  {
+   "point": "FOMC 의사록(12/30) 뒤 3개월물 4.40% 돌파",
+   "outcome": "의사록 전, {{market.US3M.close}}%",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 4.4,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "10년물 5.10% 위 + MOVE 95 상회",
+   "outcome": "10년물 {{market.US10Y.close}}%, MOVE {{market.MOVE.close|r1}}",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 5.1,
+     "threshold": true
+    },
+    {
+     "value": 95,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "S&P 500 200일선 위 3거래일 안착 또는 728 하회",
+   "outcome": "200일선 위 {{market.SPY.vs_200dma_pct|+}}%로 첫날 회복, 안착 여부는 다음 주",
+   "hit": true,
+   "cited_numbers": [
+    {
+     "value": 728,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "SOFR−IORB 5bp 이상 또는 SRF 20B 이상",
+   "outcome": "{{plumbing.sofr_minus_iorb_bp|r0}}bp로 확대됐지만 기준선 아래, SRF {{plumbing.srf.accepted_b|r0}}B",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 5,
+     "threshold": true
+    },
+    {
+     "value": 20,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "천연가스 3.00달러 하회",
+   "outcome": "{{market.NATGAS.close}}달러까지 밀렸지만 기준선 위",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 3.0,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "휴전 연장이 폭을 넓혔다 — 반도체만 법안에 묶였다",
+   "anomaly_keys": [
+    "SPY",
+    "RSP"
+   ],
+   "body": "S&P 500(SPY) {{market.SPY.chg_1d|+}}%로 50일선과 200일선을 함께 넘었고 동일가중 {{market.RSP.chg_1d|+}}%가 지수를 앞섰다. 촉매는 1월 10일 만료 예정이던 미·중 무역휴전을 2027년 7월 10일까지 연장한다는 발표(Reuters). 기술 {{market.XLK.chg_1d|+}}%만 처진 건 칩 수출 통제 법안과 중국의 희토류 보복 검토 때문(서울경제). 매수 주체는 휴장 전 헤지 해제·숏 커버로 추정한다. 무효화: 다음 주 SPY가 200일선 아래로 닫히면 얇은 장의 착시.",
+   "sources": [
+    "https://finance.yahoo.com/news/us-china-agree-6-month-211850248.html",
+    "https://en.sedaily.com/world/2026/12/25/wall-street-rallies-on-santa-hopes-but-chip-stocks-slip"
+   ],
+   "cited_numbers": []
+  },
+  {
+   "title": "천연가스 급락은 크리스마스이브 하루에 몰렸다",
+   "anomaly_keys": [
+    "NATGAS"
+   ],
+   "body": "천연가스 {{market.NATGAS.chg_1d}}%로 {{market.NATGAS.close}}달러, {{market.NATGAS.z_1d}}σ. 12/23 결제가는 3.543달러로 약 1% 하락(WSJ) — 전일 리포트의 급락 수치는 데이터 오류였고 실제 매도는 이날 몰렸다(NGI). 따뜻한 1월 예보·재고 과잉(FXEmpire)에 1월물 만기(12/29)를 앞둔 겨울 롱이 얇은 장에서 정리된 것으로 본다. 무효화: 한파 예보에도 3.00달러를 깨면 공급 과잉 재평가.",
+   "sources": [
+    "https://www.archynewsy.com/natural-gas-futures-settle-lower-first-triple-digit-storage-draw/",
+    "https://naturalgasintel.com/news/natural-gas-bears-feast-on-christmas-eve-sell-off/",
+    "https://www.fxempire.com/forecasts/article/natural-gas-news-january-outlook-turns-warmer-as-inventory-surplus-grows-1655101"
+   ],
+   "cited_numbers": [
+    {
+     "value": 3.543,
+     "source": "https://www.archynewsy.com/natural-gas-futures-settle-lower-first-triple-digit-storage-draw/"
+    },
+    {
+     "value": 1,
+     "source": "https://www.archynewsy.com/natural-gas-futures-settle-lower-first-triple-digit-storage-draw/"
+    },
+    {
+     "value": 3.0,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "연말 단기자금: SOFR는 IORB 위, 3개월물은 1월 인상을 가격",
+   "anomaly_keys": [
+    "SOFR-IORB",
+    "US3M"
+   ],
+   "body": "SOFR {{plumbing.sofr.rate}}%로 IORB 위 {{plumbing.sofr_minus_iorb_bp|r0}}bp, 하루 {{plumbing.sofr.chg_bp|+}}bp 올랐지만 SRF는 {{plumbing.srf.accepted_b|r0}}B. 국채 발행·준비금 감소 속 딜러가 연말 대차대조표를 아끼는 계절성으로 보고, 연준은 10B 국채 매입을 예고했다(Reuters). 신용 전이는 없다(IG OAS {{plumbing.ig_oas.current}}%). 3개월물 {{market.US3M.close}}%는 1월 25bp 인상 확률 약 83%(TradingView)를 반영. 무효화: 12/31 SRF가 작년 연말 기록 74.6B를 넘으면 계절성 이상.",
+   "sources": [
+    "https://www.kitco.com/news/off-the-wire/2026-12-18/us-funding-markets-face-modest-year-end-stress-debt-ceiling-risks-loom",
+    "https://www.tradingview.com/news/binance_news:182d08a5f094b:0-treasury-yields-little-changed-as-holiday-shortened-trading-week-begins/"
+   ],
+   "cited_numbers": [
+    {
+     "value": 10,
+     "source": "https://www.kitco.com/news/off-the-wire/2026-12-18/us-funding-markets-face-modest-year-end-stress-debt-ceiling-risks-loom"
+    },
+    {
+     "value": 74.6,
+     "source": "https://www.kitco.com/news/off-the-wire/2026-12-18/us-funding-markets-face-modest-year-end-stress-debt-ceiling-risks-loom"
+    },
+    {
+     "value": 25,
+     "source": "https://www.tradingview.com/news/binance_news:182d08a5f094b:0-treasury-yields-little-changed-as-holiday-shortened-trading-week-begins/"
+    },
+    {
+     "value": 83,
+     "source": "https://www.tradingview.com/news/binance_news:182d08a5f094b:0-treasury-yields-little-changed-as-holiday-shortened-trading-week-begins/"
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [],
+ "plumbing": {
+  "body": "순유동성 {{plumbing.net_liquidity_b|r0}}B로 4주 평균({{plumbing.nl_4w_avg_b|r0}}B) 아래, 위험회피 쪽 판정 유지. TGA 5일 {{plumbing.tga_daily.chg_5d_b|+}}B로 일부 환류, 역레포 {{plumbing.on_rrp_b}}B로 완충재는 바닥. STLFSI {{plumbing.stlfsi|r2}}로 금융여건은 완화적 — 압박은 단기자금 시장 안에 있다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "SPY",
+   "body": "200일선 위 국면에서 200일선 상향 돌파 {{analogs.SPY.n|r0}}건. 20일 뒤 상승 비율 {{analogs.SPY.forward.SPY.20d.pct_positive|r0}}%·중앙값 {{analogs.SPY.forward.SPY.20d.median|+}}%·하위 10% {{analogs.SPY.forward.SPY.20d.p10}}%로 돌파 자체는 약한 신호다. 다음날 추가가 중앙값 {{analogs.SPY.responses.SPY.add_next_day_20d.median|+}}%로 나았지만 최대 역행 하위 10% {{analogs.SPY.responses.SPY.max_adverse_20d.p10}}%를 견딜 때 이야기다. 2025-03-24 돌파 뒤엔 4월 관세 충격으로 20일 {{analogs.SPY.closest.3.spy_20d}}%, 2026-04-08은 {{analogs.SPY.closest.5.spy_20d|+}}%. 정책 충격이 결과를 갈랐다.",
+   "sources": [],
+   "cited_numbers": []
+  },
+  {
+   "asset": "NATGAS",
+   "body": "S&P 500이 200일선 위인 국면에서 천연가스 −2.8σ 이상 급락 {{analogs.NATGAS.n|r0}}건. 20일 뒤 상승 비율 {{analogs.NATGAS.forward.NATGAS.20d.pct_positive|r0}}%·중앙값 {{analogs.NATGAS.forward.NATGAS.20d.median|+}}%·하위 10% {{analogs.NATGAS.forward.NATGAS.20d.p10}}%. 다음날 정리로 피한 손실 중앙값 {{analogs.NATGAS.responses.NATGAS.sell_next_day_avoided.median|+}}%가 가장 나았다. 가장 가까운 2025-12-30(하루 {{analogs.NATGAS.closest.5.move_1d}}%)도 연말 따뜻한 예보 국면이었다.",
+   "sources": [],
+   "cited_numbers": [
+    {
+     "value": -2.8,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "sectors": {
+  "body": "11개 섹터 모두 상승. 통신 {{sector_rank.0.chg_1d|+}}%·부동산 {{sector_rank.1.chg_1d|+}}%·금융 {{sector_rank.2.chg_1d|+}}%가 앞서고 기술 {{sector_rank.10.chg_1d|+}}%가 꼴찌. 통신은 5일 {{market.XLC.chg_5d|+}}%·20일 {{market.XLC.chg_20d|+}}%로 1년 백분위 {{market.XLC.pctile_1y|r0}} — 수출 통제 위험이 큰 반도체에서 플랫폼으로 자금이 옮겨간다. 부동산 강세는 금리 하락 베팅보다 방어적 리밸런싱으로 읽는다.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "FOMC 의사록(12/30) 뒤 3개월물 4.40% 돌파(현재 {{market.US3M.close}}%)",
+   "implication": "1월 이후 추가 인상까지 가격"
+  },
+  {
+   "condition": "S&P 500(SPY) 200일선 위 3거래일 안착 또는 734 하회(현재 {{market.SPY.close}})",
+   "implication": "안착이면 돌파가 추세로, 하회면 얇은 장의 착시"
+  },
+  {
+   "condition": "12/31 SOFR−IORB 10bp 이상 또는 SRF 75B 이상(현재 {{plumbing.sofr_minus_iorb_bp|r0}}bp)",
+   "implication": "연준 국채 매입으로도 메우지 못한 준비금 부족"
+  },
+  {
+   "condition": "천연가스 1월물 만기(12/29)까지 3.00달러 하회(현재 {{market.NATGAS.close}})",
+   "implication": "날씨 프리미엄을 넘어 공급 과잉 재평가"
+  },
+  {
+   "condition": "칩 법안 서명 뒤 기술(XLK) 5일 −3% 이하(현재 5일 {{market.XLK.chg_5d|+}}%)",
+   "implication": "중국 희토류 보복이 휴전 연장 효과를 지우는 신호"
+  }
+ ],
+ "risks": [
+  "칩 수출 통제 법안 서명에 중국이 희토류 수출 통제로 맞서면(Reuters 보도) 휴전 연장 효과가 바로 지워질 수 있다.",
+  "의사록이 추가 인상 논의를 드러내면 연말 얇은 유동성 속에서 3개월물과 주식이 함께 재가격될 수 있다."
+ ],
+ "written_at": "2026-12-24T21:43:16Z",
+ "model": "claude-opus-5-5"
+}
