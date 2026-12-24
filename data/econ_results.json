@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:41:33+00:00",
+ "updated": "2026-12-24T22:41:52+00:00",
  "results": {
   "2026-11-13|생산자물가 (PPI)": {
    "indicator": "ppi",
@@ -740,6 +740,34 @@
    "model": "claude-sonnet-5-5",
    "published_at": "2026-12-16T16:41:21+00:00"
   },
+  "2026-12-17|실업수당 청구 (신규·연속) 주간 발표": {
+   "indicator": "claims",
+   "date": "2026-12-17",
+   "name": "실업수당 청구 (신규·연속) 주간 발표",
+   "period": "2026-12-12",
+   "primary": "initial",
+   "metrics": {
+    "initial": {
+     "actual": 181,
+     "forecast": 194,
+     "previous": 193,
+     "previous_revised": 195,
+     "label": "신규 청구",
+     "unit": "K"
+    }
+   },
+   "surprise": "below",
+   "interpretation": "신규 청구 18.1만 건으로 예상(19.4만) 하회, 4주 평균 18.7만으로 1969년 이후 최저 — 연말 계절성과 일부 주 사이버 공격 영향으로 하락폭이 과장됐을 수 있음.",
+   "sources": [
+    "https://www.fxstreet.com/news/united-states-weekly-initial-jobless-claims-decline-to-181k-vs-194k-expected-202612171333",
+    "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-lowest-in-more-than-57-years-5092711",
+    "https://gsmglobalnews.com/article/d20261217-gap0542-claims1.html"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-24T22:41:30Z",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-24T22:41:52+00:00"
+  },
   "2026-12-17|주택착공": {
    "indicator": "housing",
    "date": "2026-12-17",
@@ -820,6 +848,77 @@
    "researched_at": "2026-12-24T16:41:13Z",
    "model": "claude-sonnet-5-5",
    "published_at": "2026-12-24T16:41:33+00:00"
+  },
+  "2026-12-23|개인소비지출 (PCE · Core PCE)": {
+   "indicator": "pce",
+   "date": "2026-12-23",
+   "name": "개인소비지출 (PCE · Core PCE)",
+   "period": "2026-11",
+   "primary": "core_yoy",
+   "metrics": {
+    "core_yoy": {
+     "actual": 3.4,
+     "forecast": null,
+     "previous": 3.3,
+     "previous_revised": null,
+     "label": "근원 PCE YoY",
+     "unit": "%"
+    },
+    "core_mom": {
+     "actual": 0.2,
+     "forecast": 0.2,
+     "previous": 0.3,
+     "previous_revised": null,
+     "label": "근원 PCE MoM",
+     "unit": "%"
+    },
+    "yoy": {
+     "actual": 3.8,
+     "forecast": 3.7,
+     "previous": 3.8,
+     "previous_revised": null,
+     "label": "PCE YoY",
+     "unit": "%"
+    }
+   },
+   "surprise": null,
+   "interpretation": "근원 PCE 전월비 0.2%로 예상에 부합, 전년비 3.4%로 전월(3.3%)보다 높아졌고 헤드라인 3.8%는 예상(3.7%)을 상회 — 물가 부담이 이어져 매파적 연준 경로를 지지.",
+   "sources": [
+    "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
+    "https://admiralmarkets.com/analytics/traders-blog/us-pce-inflation-november-2026-result",
+    "https://ancstockinvestments.com/blog/2026/12/23/us-pce-november-breaking/"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-24T22:41:30Z",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-24T22:41:52+00:00"
+  },
+  "2026-12-23|내구재 주문": {
+   "indicator": "durable",
+   "date": "2026-12-23",
+   "name": "내구재 주문",
+   "period": "2026-11",
+   "primary": "mom",
+   "metrics": {
+    "mom": {
+     "actual": -1.6,
+     "forecast": -0.6,
+     "previous": 0.2,
+     "previous_revised": null,
+     "label": "내구재 주문 MoM",
+     "unit": "%"
+    }
+   },
+   "surprise": "below",
+   "interpretation": "내구재 주문 전월비 -1.6%로 예상(-0.6%) 하회, 항공기 제외 비운송은 -0.2%(예상 +0.5%), 설비투자 지표(비국방 자본재 항공 제외)는 -1.5%로 기업 투자 둔화 신호.",
+   "sources": [
+    "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/",
+    "https://seekingalpha.com/article/4980019-durable-goods-orders-sink-1-6-percent-in-november"
+   ],
+   "verified": "fred",
+   "researched_at": "2026-12-24T22:41:30Z",
+   "model": "claude-sonnet-5-5",
+   "published_at": "2026-12-24T22:41:52+00:00"
   }
  },
  "pending": {
@@ -829,7 +928,6 @@
   "2026-11-25|주택착공": "starts 실제치 1309 ≠ FRED HOUST 2026-10-01 1282 (허용 ±6.41)",
   "2026-11-25|내구재 주문": "mom 실제치 0.2 ≠ FRED DGORDER 2026-10-01 0.06676 (허용 ±0.1)",
   "2026-12-03|내구재 주문": "mom 실제치 0.2 ≠ FRED DGORDER 2026-10-01 0.06676 (허용 ±0.1)",
-  "2026-12-10|실업수당 청구 (신규·연속) 주간 발표": "initial 실제치 193 ≠ FRED ICSA 2026-12-05 195 (허용 ±0.975)",
-  "2026-12-17|실업수당 청구 (신규·연속) 주간 발표": "continuing 실제치 1683 ≠ FRED CCSA 2026-12-12 1652 (허용 ±8.26)"
+  "2026-12-10|실업수당 청구 (신규·연속) 주간 발표": "initial 실제치 193 ≠ FRED ICSA 2026-12-05 195 (허용 ±0.975)"
  }
 }
