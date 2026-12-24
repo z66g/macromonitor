@@ -97,5 +97,31 @@
       "status": "warn",
       "detail": "['Fetch ICI MMF Weekly (02:42Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)', 'Generate News Digest (15:00Z)', 'Generate News Digest (03:00Z)']"
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "헬스체크 실행 시각",
+      "likely_cause": "checked_at(2026-12-24 02:59Z)이 현재(23:33Z)보다 20시간 넘게 오래됨 — 오늘 23:00Z 점검이 아직 커밋되지 않았고, 최근 점검은 GitHub schedule 지연(평소 23:00Z 예정이 약 4시간 늦게 실행)으로 보임.",
+      "suggested_fix": "health-check.yml 실행 여부 확인, 지연이 반복되면 cron-job.org dispatch 트리거 추가.",
+      "confidence": "medium"
+    },
+    {
+      "check": "ICI MMF",
+      "likely_cause": "최신 주차가 2026-12-09로, 12-16 주차 발표분이 아직 반영되지 않음. 연말 주간 발표 지연과 fetch-ici.yml의 GitHub schedule 지연·실패(02:42Z)가 겹친 것으로 보임.",
+      "suggested_fix": "Actions에서 fetch-ici.yml 최근 실행 로그 확인 후 수동 dispatch(fetch-ici). 엑셀 열 위치 변경이면 scripts/fetch_ici.py 수정.",
+      "confidence": "medium"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "3일 넘은 보류였던 12-17 청구 건은 이후 에이전트 수정 커밋(4987152, 12-24)으로 해소됐고 현재 보류는 12-24 연속청구(FRED CCSA 미반영)뿐으로 정상 지연. 거부 4건은 과거 FRED 대조 불일치 기록이 남아 있는 것.",
+      "suggested_fix": "조치 불필요. 다음 점검까지 CCSA 반영 여부만 확인(merge_econ_results.py 3시간 재검증).",
+      "confidence": "medium"
+    },
+    {
+      "check": "GitHub Actions 실패(24h)",
+      "likely_cause": "실패는 Fetch ICI MMF Weekly(02:42Z) 1건. Generate News Digest 실패 3건은 이후 성공으로 복구됨.",
+      "suggested_fix": "fetch-ici.yml 해당 실행 로그 확인(scripts/fetch_ici.py 다운로드·검증 실패 여부).",
+      "confidence": "low"
+    }
   ]
 }
