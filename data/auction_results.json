@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-23T21:01:13.749143+00:00",
-  "count": 160,
+  "updated": "2026-12-24T21:00:54.167030+00:00",
+  "count": 161,
   "results": [
+    {
+      "security_type": "Bill",
+      "security_term": "8-Week",
+      "group_term": "8-Week",
+      "auction_date": "2026-12-24",
+      "issue_date": "2026-12-29",
+      "maturity_date": "2027-02-23",
+      "cusip": "912797XA0",
+      "offering_amt": 95000000000.0,
+      "total_accepted": 95000885300.0,
+      "total_tendered": 291783179300.0,
+      "interest_rate": null,
+      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261224_2.pdf",
+      "_analysis": {
+        "btc": 3.07,
+        "high_yield": 4.295,
+        "pd_pct": 23.0,
+        "di_pct": 6.7,
+        "in_pct": 70.3,
+        "pd_accepted": 21220500000.0,
+        "di_accepted": 6220600000.0,
+        "in_accepted": 65015541000.0,
+        "btc_avg6": 2.7,
+        "pd_avg6": 34.13,
+        "in_avg6": 60.23,
+        "tail_bps": null,
+        "wi_rate": null,
+        "grade": {
+          "btc": "strong",
+          "tail": null,
+          "pd": "weak"
+        },
+        "score_pct": 50
+      },
+      "summary": null
+    },
+    {
+      "security_type": "Bill",
+      "security_term": "4-Week",
+      "group_term": "4-Week",
+      "auction_date": "2026-12-24",
+      "issue_date": "2026-12-29",
+      "maturity_date": "2027-01-26",
+      "cusip": "912797WR4",
+      "offering_amt": 90000000000.0,
+      "total_accepted": 90000197400.0,
+      "total_tendered": 260046737400.0,
+      "interest_rate": null,
+      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261224_1.pdf",
+      "_analysis": {
+        "btc": 2.89,
+        "high_yield": 4.165,
+        "pd_pct": 27.8,
+        "di_pct": 4.8,
+        "in_pct": 67.4,
+        "pd_accepted": 22953200000.0,
+        "di_accepted": 4000000000.0,
+        "in_accepted": 55672329000.0,
+        "btc_avg6": 2.87,
+        "pd_avg6": 28.85,
+        "in_avg6": 67.5,
+        "tail_bps": null,
+        "wi_rate": null,
+        "grade": {
+          "btc": "strong",
+          "tail": null,
+          "pd": "weak"
+        },
+        "score_pct": 50
+      },
+      "summary": null
+    },
     {
       "security_type": "FRN",
       "security_term": "1-Year 10-Month",
@@ -73,6 +145,7 @@
         "score_pct": 100
       },
       "summary": "🎯 총평: Strong\n1. Tail: -1.3 bp (stop-through, WI 2.725% → 낙찰 2.712%). 2008년 이후 최고 수준 실질금리에 수요가 몰려 5년 실질금리 상단을 눌러주는 결과.\n2. BTC: 2.62x vs 6avg 2.54x. 응찰 배율이 평균을 웃돌아 높은 실질금리를 매수 기회로 본 실수요가 확인됨.\n3. Indirect 72.3% vs 6avg 67.42%. 해외·자산운용 수요가 평균보다 뚜렷하게 강함. PD 4.7% vs 6avg 7.15%. 딜러 떠안은 물량이 평균 이하로 재고 부담 거의 없음.\n4. 결론: 실질금리 2.7%대에서 강한 흡수가 확인돼 실질금리 추가 급등 위험은 줄었으나, 높은 실질금리 자체는 유동성 여건을 계속 조이는 요인.",
+      "telegram_sent": true,
       "_ai": {
         "sources": [
           "https://www.newsquawk.com/headlines/us-sells-usd-24bln-of-5-year-tips-stop-through-13bps",
@@ -80,8 +153,7 @@
         ],
         "researched_at": "2026-12-23T21:33:13Z",
         "model": "claude-opus-5-5"
-      },
-      "telegram_sent": true
+      }
     },
     {
       "security_type": "Bill",
@@ -222,9 +294,9 @@
         "pd_accepted": 26777255000.0,
         "di_accepted": 5583510000.0,
         "in_accepted": 54234896900.0,
-        "btc_avg6": 2.79,
-        "pd_avg6": 31.3,
-        "in_avg6": 64.93,
+        "btc_avg6": 2.83,
+        "pd_avg6": 31.52,
+        "in_avg6": 64.5,
         "tail_bps": null,
         "wi_rate": null,
         "grade": {
@@ -438,9 +510,9 @@
         "pd_accepted": 27277400000.0,
         "di_accepted": 3310000000.0,
         "in_accepted": 55941730000.0,
-        "btc_avg6": 2.77,
-        "pd_avg6": 31.26,
-        "in_avg6": 64.98,
+        "btc_avg6": 2.82,
+        "pd_avg6": 31.52,
+        "in_avg6": 64.45,
         "tail_bps": null,
         "wi_rate": null,
         "grade": {
@@ -744,9 +816,9 @@
         "pd_accepted": 29332450000.0,
         "di_accepted": 3346675000.0,
         "in_accepted": 54124217800.0,
-        "btc_avg6": 2.77,
-        "pd_avg6": 30.62,
-        "in_avg6": 65.62,
+        "btc_avg6": 2.83,
+        "pd_avg6": 30.77,
+        "in_avg6": 65.13,
         "tail_bps": null,
         "wi_rate": null,
         "grade": {
@@ -1005,9 +1077,9 @@
         "pd_accepted": 21951875000.0,
         "di_accepted": 4626000000.0,
         "in_accepted": 60059384400.0,
-        "btc_avg6": 2.76,
-        "pd_avg6": 32.4,
-        "in_avg6": 64.4,
+        "btc_avg6": 2.85,
+        "pd_avg6": 33.5,
+        "in_avg6": 63.05,
         "tail_bps": null,
         "wi_rate": null,
         "grade": {
@@ -1383,9 +1455,9 @@
         "pd_accepted": 32326360000.0,
         "di_accepted": 2062600000.0,
         "in_accepted": 52346365600.0,
-        "btc_avg6": 2.71,
-        "pd_avg6": 29.95,
-        "in_avg6": 66.4,
+        "btc_avg6": 2.82,
+        "pd_avg6": 29.7,
+        "in_avg6": 65.7,
         "tail_bps": null,
         "wi_rate": null,
         "grade": {
@@ -1698,9 +1770,9 @@
         "pd_accepted": 28642630000.0,
         "di_accepted": 4492375000.0,
         "in_accepted": 63448324200.0,
-        "btc_avg6": 2.59,
-        "pd_avg6": 30.2,
-        "in_avg6": 67.1,
+        "btc_avg6": null,
+        "pd_avg6": null,
+        "in_avg6": null,
         "tail_bps": null,
         "wi_rate": null,
         "grade": {
@@ -2062,42 +2134,6 @@
           "pd": "weak"
         },
         "score_pct": 50
-      },
-      "summary": null
-    },
-    {
-      "security_type": "Bill",
-      "security_term": "6-Week",
-      "group_term": "6-Week",
-      "auction_date": "2026-11-09",
-      "issue_date": "2026-11-12",
-      "maturity_date": "2026-12-24",
-      "cusip": "912797TC1",
-      "offering_amt": 100000000000.0,
-      "total_accepted": 100000769300.0,
-      "total_tendered": 259168769300.0,
-      "interest_rate": null,
-      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261109_4.pdf",
-      "_analysis": {
-        "btc": 2.59,
-        "high_yield": 3.99,
-        "pd_pct": 30.2,
-        "di_pct": 2.7,
-        "in_pct": 67.1,
-        "pd_accepted": 29337320000.0,
-        "di_accepted": 2581600000.0,
-        "in_accepted": 65086410000.0,
-        "btc_avg6": null,
-        "pd_avg6": null,
-        "in_avg6": null,
-        "tail_bps": null,
-        "wi_rate": null,
-        "grade": {
-          "btc": "neutral",
-          "tail": null,
-          "pd": "weak"
-        },
-        "score_pct": 25
       },
       "summary": null
     },
