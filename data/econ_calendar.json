@@ -1,16 +1,8 @@
 {
- "updated": "2026-12-25T02:30:38+00:00",
- "calendar_saved_at": "2026-12-25T01:55:12.106Z",
- "today_kst": "2026-12-25",
+ "updated": "2026-12-25T21:17:16+00:00",
+ "calendar_saved_at": "2026-12-25T19:55:10.199Z",
+ "today_kst": "2026-12-26",
  "events": [
-  {
-   "key": "2026-12-18|소비자심리 (미시간)",
-   "date": "2026-12-18",
-   "name": "소비자심리 (미시간)",
-   "indicator": "umich",
-   "imp": "medium",
-   "estimated": false
-  },
   {
    "key": "2026-12-23|GDP 성장률",
    "date": "2026-12-23",
