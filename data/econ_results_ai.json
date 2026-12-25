@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:41:30Z",
+ "updated": "2026-12-25T22:41:03Z",
  "entries": {
   "2026-11-25|개인소비지출 (PCE · Core PCE)": {
    "period": "2026-10",
@@ -548,6 +548,23 @@
     "https://seekingalpha.com/article/4980019-durable-goods-orders-sink-1-6-percent-in-november"
    ],
    "researched_at": "2026-12-24T22:41:30Z",
+   "model": "claude-sonnet-5-5"
+  },
+  "2026-12-23|세인트루이스 FSI": {
+   "period": "2026-12-18",
+   "metrics": {
+    "index": {
+     "actual": -0.2358,
+     "forecast": null,
+     "previous": -0.2243,
+     "previous_revised": null
+    }
+   },
+   "interpretation": "STLFSI -0.24로 직전주(-0.22)와 비슷한 수준, 평균(0) 아래에서 금융 스트레스는 평균 이하 유지.",
+   "sources": [
+    "https://fred.stlouisfed.org/series/STLFSI4"
+   ],
+   "researched_at": "2026-12-25T22:41:03Z",
    "model": "claude-sonnet-5-5"
   }
  }
