@@ -103,5 +103,31 @@
         "Generate News Digest (03:00Z)"
       ]
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "헬스체크 실행 시점",
+      "likely_cause": "checked_at(12-28 02:37Z)이 21시간 전 — 오늘 23:00Z 점검이 아직 안 돌았고, 최근 며칠처럼 GitHub schedule 지연(02~03Z 실행)으로 보이는 정상 범위 지연일 가능성이 큼.",
+      "suggested_fix": "내일 아침까지 새 커밋이 없으면 .github/workflows/health-check.yml 실행 이력 확인.",
+      "confidence": "medium"
+    },
+    {
+      "check": "GitHub Actions 실패(24h)",
+      "likely_cause": "Generate News Digest가 12-27 03:00Z~12-28 00:10Z 5회 연속 실패 — Gemini API 한도·응답 검증 실패 등 build_news_digest.py 쪽 문제 추정(로그 미확인).",
+      "suggested_fix": "generate-news-digest.yml 실패 로그에서 scripts/build_news_digest.py 오류 확인; 실패 시 기존 값 유지라 사이트 영향은 제한적.",
+      "confidence": "low"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "12-23 주택착공 미게시, 12-24 실업수당 3일 넘은 보류, 과거 거부 4건 — FRED 반영 지연 또는 에이전트 값과 FRED 불일치.",
+      "suggested_fix": "data/econ_results_ai.json의 해당 항목과 data/econ_spec.json의 FRED 계열·단위 대조(scripts/merge_econ_results.py rejects 사유 확인).",
+      "confidence": "low"
+    },
+    {
+      "check": "국채 수익률 / H.4.1 이력 / ICI MMF",
+      "likely_cause": "연말 휴일 주간으로 데이터 날짜가 늦음(DGS10 12-22, H.4.1 12-17, ICI 12-09) — 휴일 탓 지연일 수 있으나 DGS10·ICI는 갱신 정체 가능성도 있음.",
+      "suggested_fix": "새 점검 후에도 지속되면 worker.js 수익률 파싱과 fetch-ici.yml 실행 이력 확인.",
+      "confidence": "low"
+    }
   ]
 }
