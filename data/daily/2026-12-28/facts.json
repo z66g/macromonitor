@@ -1,0 +1,1614 @@
+{
+ "session": "2026-12-28",
+ "session_complete": true,
+ "generated_at": "2026-12-28T21:20:27+00:00",
+ "market": {
+  "SPY": {
+   "name": "S&P 500 (SPY)",
+   "group": "equity",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 738.64,
+   "chg_1d": -0.21,
+   "chg_5d": 1.55,
+   "chg_20d": 1.42,
+   "z_1d": -0.15,
+   "z_5d": 0.77,
+   "vs_50dma_pct": 0.09,
+   "vs_200dma_pct": 0.17,
+   "pctile_1y": 52.0,
+   "high_52w": 779.09,
+   "low_52w": 631.97,
+   "stale": false
+  },
+  "QQQ": {
+   "name": "나스닥100 (QQQ)",
+   "group": "equity",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 678.67,
+   "chg_1d": -0.32,
+   "chg_5d": 0.11,
+   "chg_20d": 4.25,
+   "z_1d": -0.15,
+   "z_5d": 0.04,
+   "vs_50dma_pct": 1.01,
+   "vs_200dma_pct": -1.49,
+   "pctile_1y": 48.0,
+   "high_52w": 759.66,
+   "low_52w": 558.28,
+   "stale": false
+  },
+  "IWM": {
+   "name": "러셀2000 (IWM)",
+   "group": "equity",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 267.21,
+   "chg_1d": -0.32,
+   "chg_5d": 0.15,
+   "chg_20d": -2.4,
+   "z_1d": -0.23,
+   "z_5d": 0.06,
+   "vs_50dma_pct": -1.83,
+   "vs_200dma_pct": -4.73,
+   "pctile_1y": 34.0,
+   "high_52w": 305.09,
+   "low_52w": 239.61,
+   "stale": false
+  },
+  "RSP": {
+   "name": "S&P 동일가중 (RSP)",
+   "group": "equity",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 217.72,
+   "chg_1d": -0.06,
+   "chg_5d": 1.25,
+   "chg_20d": -0.3,
+   "z_1d": -0.06,
+   "z_5d": 0.77,
+   "vs_50dma_pct": 0.55,
+   "vs_200dma_pct": 3.25,
+   "pctile_1y": 83.0,
+   "high_52w": 223.33,
+   "low_52w": 188.07,
+   "stale": false
+  },
+  "VIX": {
+   "name": "VIX",
+   "group": "vol",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 15.47,
+   "chg_1d": 4.39,
+   "chg_5d": -11.04,
+   "chg_20d": -35.03,
+   "z_1d": 0.31,
+   "z_5d": -0.71,
+   "vs_50dma_pct": -27.28,
+   "vs_200dma_pct": -16.9,
+   "pctile_1y": 18.0,
+   "high_52w": 35.89,
+   "low_52w": 14.21,
+   "stale": false
+  },
+  "MOVE": {
+   "name": "MOVE",
+   "group": "vol",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 88.6751,
+   "chg_1d": 7.19,
+   "chg_5d": 1.88,
+   "chg_20d": -6.95,
+   "z_1d": 1.75,
+   "z_5d": 0.19,
+   "vs_50dma_pct": -6.5,
+   "vs_200dma_pct": 6.9,
+   "pctile_1y": 74.0,
+   "high_52w": 115.02,
+   "low_52w": 55.77,
+   "stale": false
+  },
+  "US3M": {
+   "name": "미 3개월 금리",
+   "group": "rates",
+   "unit": "%p→bp",
+   "date": "2026-12-28",
+   "close": 4.31,
+   "chg_1d": -2.0,
+   "chg_5d": 2.0,
+   "chg_20d": 15.7,
+   "z_1d": -0.93,
+   "z_5d": 0.46,
+   "vs_50dma_pct": 3.9,
+   "vs_200dma_pct": 12.69,
+   "pctile_1y": 99.0,
+   "high_52w": 4.335,
+   "low_52w": 3.507,
+   "stale": false
+  },
+  "US5Y": {
+   "name": "미 5년 금리",
+   "group": "rates",
+   "unit": "%p→bp",
+   "date": "2026-12-28",
+   "close": 4.87,
+   "chg_1d": 0.8,
+   "chg_5d": 5.2,
+   "chg_20d": 12.4,
+   "z_1d": 0.13,
+   "z_5d": 0.49,
+   "vs_50dma_pct": 1.27,
+   "vs_200dma_pct": 9.55,
+   "pctile_1y": 88.0,
+   "high_52w": 5.089,
+   "low_52w": 3.512,
+   "stale": false
+  },
+  "US10Y": {
+   "name": "미 10년 금리",
+   "group": "rates",
+   "unit": "%p→bp",
+   "date": "2026-12-28",
+   "close": 5.036,
+   "chg_1d": 0.8,
+   "chg_5d": 5.7,
+   "chg_20d": 10.0,
+   "z_1d": 0.14,
+   "z_5d": 0.57,
+   "vs_50dma_pct": 0.99,
+   "vs_200dma_pct": 7.0,
+   "pctile_1y": 88.0,
+   "high_52w": 5.311,
+   "low_52w": 3.962,
+   "stale": false
+  },
+  "US30Y": {
+   "name": "미 30년 금리",
+   "group": "rates",
+   "unit": "%p→bp",
+   "date": "2026-12-28",
+   "close": 5.438,
+   "chg_1d": 0.6,
+   "chg_5d": 6.6,
+   "chg_20d": 11.3,
+   "z_1d": 0.13,
+   "z_5d": 0.75,
+   "vs_50dma_pct": 1.61,
+   "vs_200dma_pct": 5.06,
+   "pctile_1y": 92.0,
+   "high_52w": 5.665,
+   "low_52w": 4.633,
+   "stale": false
+  },
+  "TLT": {
+   "name": "장기국채 (TLT)",
+   "group": "bonds",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 79.67,
+   "chg_1d": 0.0,
+   "chg_5d": -0.83,
+   "chg_20d": -1.97,
+   "z_1d": 0.0,
+   "z_5d": -0.59,
+   "vs_50dma_pct": -1.47,
+   "vs_200dma_pct": -4.18,
+   "pctile_1y": 8.0,
+   "high_52w": 90.82,
+   "low_52w": 77.11,
+   "stale": false
+  },
+  "HYG": {
+   "name": "하이일드 (HYG)",
+   "group": "credit",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 76.3,
+   "chg_1d": -0.09,
+   "chg_5d": 0.34,
+   "chg_20d": -0.4,
+   "z_1d": -0.35,
+   "z_5d": 0.68,
+   "vs_50dma_pct": -0.5,
+   "vs_200dma_pct": -3.07,
+   "pctile_1y": 6.0,
+   "high_52w": 81.18,
+   "low_52w": 75.95,
+   "stale": false
+  },
+  "LQD": {
+   "name": "투자등급 (LQD)",
+   "group": "credit",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 102.92,
+   "chg_1d": -0.12,
+   "chg_5d": -0.27,
+   "chg_20d": -1.04,
+   "z_1d": -0.32,
+   "z_5d": -0.35,
+   "vs_50dma_pct": -0.65,
+   "vs_200dma_pct": -3.15,
+   "pctile_1y": 8.0,
+   "high_52w": 111.72,
+   "low_52w": 101.83,
+   "stale": false
+  },
+  "DXY": {
+   "name": "달러인덱스",
+   "group": "fx",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 106.441,
+   "chg_1d": 0.36,
+   "chg_5d": 0.14,
+   "chg_20d": 2.34,
+   "z_1d": 1.05,
+   "z_5d": 0.18,
+   "vs_50dma_pct": 2.57,
+   "vs_200dma_pct": 5.51,
+   "pctile_1y": 100.0,
+   "high_52w": 106.62,
+   "low_52w": 96.22,
+   "stale": false
+  },
+  "USDJPY": {
+   "name": "달러/엔",
+   "group": "fx",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 162.717,
+   "chg_1d": 0.56,
+   "chg_5d": 0.76,
+   "chg_20d": 2.16,
+   "z_1d": 2.0,
+   "z_5d": 0.67,
+   "vs_50dma_pct": 1.96,
+   "vs_200dma_pct": 2.12,
+   "pctile_1y": 97.0,
+   "high_52w": 163.864,
+   "low_52w": 152.453,
+   "stale": false
+  },
+  "GOLD": {
+   "name": "금",
+   "group": "commodity",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 3607.6001,
+   "chg_1d": -1.07,
+   "chg_5d": -1.91,
+   "chg_20d": -0.88,
+   "z_1d": -0.66,
+   "z_5d": -0.49,
+   "vs_50dma_pct": -6.02,
+   "vs_200dma_pct": -15.57,
+   "pctile_1y": 2.0,
+   "high_52w": 5318.3999,
+   "low_52w": 3515.3999,
+   "stale": false
+  },
+  "SILVER": {
+   "name": "은",
+   "group": "commodity",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 42.045,
+   "chg_1d": -0.89,
+   "chg_5d": -1.64,
+   "chg_20d": -2.6,
+   "z_1d": -0.3,
+   "z_5d": -0.19,
+   "vs_50dma_pct": -11.22,
+   "vs_200dma_pct": -32.94,
+   "pctile_1y": 4.0,
+   "high_52w": 115.08,
+   "low_52w": 40.052,
+   "stale": false
+  },
+  "WTI": {
+   "name": "WTI 원유",
+   "group": "commodity",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 80.22,
+   "chg_1d": -0.88,
+   "chg_5d": -1.27,
+   "chg_20d": -3.44,
+   "z_1d": -0.32,
+   "z_5d": -0.16,
+   "vs_50dma_pct": -8.82,
+   "vs_200dma_pct": -10.34,
+   "pctile_1y": 31.0,
+   "high_52w": 112.95,
+   "low_52w": 55.99,
+   "stale": false
+  },
+  "COPPER": {
+   "name": "구리",
+   "group": "commodity",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 5.48,
+   "chg_1d": 0.46,
+   "chg_5d": 1.8,
+   "chg_20d": -0.67,
+   "z_1d": 0.27,
+   "z_5d": 0.5,
+   "vs_50dma_pct": -6.83,
+   "vs_200dma_pct": -11.27,
+   "pctile_1y": 10.0,
+   "high_52w": 6.8035,
+   "low_52w": 5.2225,
+   "stale": false
+  },
+  "NATGAS": {
+   "name": "천연가스",
+   "group": "commodity",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 2.748,
+   "chg_1d": -20.21,
+   "chg_5d": -23.05,
+   "chg_20d": -21.28,
+   "z_1d": -5.88,
+   "z_5d": -1.57,
+   "vs_50dma_pct": -16.19,
+   "vs_200dma_pct": -9.14,
+   "pctile_1y": 13.0,
+   "high_52w": 7.46,
+   "low_52w": 2.523,
+   "stale": false
+  },
+  "BTC": {
+   "name": "비트코인",
+   "group": "crypto",
+   "unit": "%",
+   "date": "2026-12-27",
+   "close": 48769.8594,
+   "chg_1d": -0.95,
+   "chg_5d": 3.77,
+   "chg_20d": 3.11,
+   "z_1d": -0.26,
+   "z_5d": 0.63,
+   "vs_50dma_pct": -11.37,
+   "vs_200dma_pct": -28.54,
+   "pctile_1y": 8.0,
+   "high_52w": 86602.9141,
+   "low_52w": 43018.3359,
+   "stale": false
+  },
+  "XLK": {
+   "name": "기술",
+   "group": "sector",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 167.34,
+   "chg_1d": -0.13,
+   "chg_5d": -0.55,
+   "chg_20d": 4.49,
+   "z_1d": -0.05,
+   "z_5d": -0.13,
+   "vs_50dma_pct": -0.76,
+   "vs_200dma_pct": -3.74,
+   "pctile_1y": 47.0,
+   "high_52w": 202.0,
+   "low_52w": 127.5,
+   "stale": false
+  },
+  "XLF": {
+   "name": "금융",
+   "group": "sector",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 56.0,
+   "chg_1d": -0.18,
+   "chg_5d": 1.99,
+   "chg_20d": -2.03,
+   "z_1d": -0.15,
+   "z_5d": 0.97,
+   "vs_50dma_pct": -0.44,
+   "vs_200dma_pct": 2.78,
+   "pctile_1y": 68.0,
+   "high_52w": 59.2,
+   "low_52w": 47.81,
+   "stale": false
+  },
+  "XLE": {
+   "name": "에너지",
+   "group": "sector",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 62.3,
+   "chg_1d": 0.35,
+   "chg_5d": 3.75,
+   "chg_20d": 1.02,
+   "z_1d": 0.21,
+   "z_5d": 1.02,
+   "vs_50dma_pct": -1.63,
+   "vs_200dma_pct": 3.11,
+   "pctile_1y": 75.0,
+   "high_52w": 70.02,
+   "low_52w": 44.2,
+   "stale": false
+  },
+  "XLV": {
+   "name": "헬스케어",
+   "group": "sector",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 181.35,
+   "chg_1d": -0.07,
+   "chg_5d": 1.86,
+   "chg_20d": -1.55,
+   "z_1d": -0.06,
+   "z_5d": 0.81,
+   "vs_50dma_pct": -0.42,
+   "vs_200dma_pct": 10.67,
+   "pctile_1y": 90.0,
+   "high_52w": 189.66,
+   "low_52w": 142.84,
+   "stale": false
+  },
+  "XLY": {
+   "name": "임의소비재",
+   "group": "sector",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 118.51,
+   "chg_1d": -0.42,
+   "chg_5d": 0.71,
+   "chg_20d": -1.22,
+   "z_1d": -0.29,
+   "z_5d": 0.27,
+   "vs_50dma_pct": 1.02,
+   "vs_200dma_pct": 2.57,
+   "pctile_1y": 75.0,
+   "high_52w": 124.52,
+   "low_52w": 105.66,
+   "stale": false
+  },
+  "XLP": {
+   "name": "필수소비재",
+   "group": "sector",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 89.29,
+   "chg_1d": 0.31,
+   "chg_5d": 0.17,
+   "chg_20d": -3.66,
+   "z_1d": 0.27,
+   "z_5d": 0.08,
+   "vs_50dma_pct": -0.71,
+   "vs_200dma_pct": 4.64,
+   "pctile_1y": 87.0,
+   "high_52w": 92.68,
+   "low_52w": 76.62,
+   "stale": false
+  },
+  "XLI": {
+   "name": "산업재",
+   "group": "sector",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 169.66,
+   "chg_1d": 0.0,
+   "chg_5d": 2.22,
+   "chg_20d": 2.48,
+   "z_1d": 0.0,
+   "z_5d": 0.93,
+   "vs_50dma_pct": 1.95,
+   "vs_200dma_pct": -1.57,
+   "pctile_1y": 42.0,
+   "high_52w": 186.51,
+   "low_52w": 155.12,
+   "stale": false
+  },
+  "XLB": {
+   "name": "소재",
+   "group": "sector",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 49.87,
+   "chg_1d": 0.28,
+   "chg_5d": 1.86,
+   "chg_20d": -4.37,
+   "z_1d": 0.21,
+   "z_5d": 0.7,
+   "vs_50dma_pct": -2.32,
+   "vs_200dma_pct": -2.24,
+   "pctile_1y": 27.0,
+   "high_52w": 53.9,
+   "low_52w": 45.35,
+   "stale": false
+  },
+  "XLU": {
+   "name": "유틸리티",
+   "group": "sector",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 43.63,
+   "chg_1d": -0.14,
+   "chg_5d": 1.54,
+   "chg_20d": -0.23,
+   "z_1d": -0.14,
+   "z_5d": 0.68,
+   "vs_50dma_pct": 0.99,
+   "vs_200dma_pct": -0.81,
+   "pctile_1y": 43.0,
+   "high_52w": 47.73,
+   "low_52w": 39.25,
+   "stale": false
+  },
+  "XLRE": {
+   "name": "부동산",
+   "group": "sector",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 45.18,
+   "chg_1d": 0.02,
+   "chg_5d": 1.99,
+   "chg_20d": 2.36,
+   "z_1d": 0.02,
+   "z_5d": 0.98,
+   "vs_50dma_pct": 3.5,
+   "vs_200dma_pct": 3.54,
+   "pctile_1y": 94.0,
+   "high_52w": 46.01,
+   "low_52w": 40.01,
+   "stale": false
+  },
+  "XLC": {
+   "name": "통신",
+   "group": "sector",
+   "unit": "%",
+   "date": "2026-12-28",
+   "close": 117.0,
+   "chg_1d": -0.87,
+   "chg_5d": 2.64,
+   "chg_20d": 8.86,
+   "z_1d": -0.6,
+   "z_5d": 1.04,
+   "vs_50dma_pct": 8.41,
+   "vs_200dma_pct": 5.12,
+   "pctile_1y": 86.0,
+   "high_52w": 120.08,
+   "low_52w": 99.9,
+   "stale": false
+  }
+ },
+ "sector_rank": [
+  {
+   "key": "XLE",
+   "name": "에너지",
+   "chg_1d": 0.35
+  },
+  {
+   "key": "XLP",
+   "name": "필수소비재",
+   "chg_1d": 0.31
+  },
+  {
+   "key": "XLB",
+   "name": "소재",
+   "chg_1d": 0.28
+  },
+  {
+   "key": "XLRE",
+   "name": "부동산",
+   "chg_1d": 0.02
+  },
+  {
+   "key": "XLI",
+   "name": "산업재",
+   "chg_1d": 0.0
+  },
+  {
+   "key": "XLV",
+   "name": "헬스케어",
+   "chg_1d": -0.07
+  },
+  {
+   "key": "XLK",
+   "name": "기술",
+   "chg_1d": -0.13
+  },
+  {
+   "key": "XLU",
+   "name": "유틸리티",
+   "chg_1d": -0.14
+  },
+  {
+   "key": "XLF",
+   "name": "금융",
+   "chg_1d": -0.18
+  },
+  {
+   "key": "XLY",
+   "name": "임의소비재",
+   "chg_1d": -0.42
+  },
+  {
+   "key": "XLC",
+   "name": "통신",
+   "chg_1d": -0.87
+  }
+ ],
+ "rates": {
+  "dgs2": {
+   "date": "2026-12-22",
+   "value": 4.85,
+   "chg_1d_bp": -1.0,
+   "chg_5d_bp": 18.0
+  },
+  "dgs10": {
+   "date": "2026-12-22",
+   "value": 5.02,
+   "chg_1d_bp": 0.0,
+   "chg_5d_bp": 18.0
+  },
+  "dgs30": {
+   "date": "2026-12-22",
+   "value": 5.41,
+   "chg_1d_bp": 0.0,
+   "chg_5d_bp": 17.0
+  },
+  "s2s10_bp": 17.0
+ },
+ "plumbing": {
+  "net_liquidity_b": 5825.61,
+  "nl_4w_avg_b": 5778.19,
+  "nl_regime": "risk_on",
+  "nl_asof": "2026-12-28",
+  "tga_b": 872.5,
+  "reserves_credit_b": 6698.96,
+  "on_rrp_b": 0.85,
+  "on_rrp_5d_chg_b": 0.55,
+  "repo_regime": "contraction",
+  "sofr": {
+   "date": "2026-12-24",
+   "rate": 4.22,
+   "chg_bp": 3.0,
+   "volume_b": 3244
+  },
+  "iorb": 4.15,
+  "sofr_minus_iorb_bp": 7.0,
+  "srf": {
+   "date": "2026-12-28",
+   "accepted_b": 0.0
+  },
+  "ig_oas": {
+   "current": 0.96,
+   "prev": 0.96,
+   "delta": 0,
+   "asOf": "2026-12-24",
+   "label": "IG 회사채 OAS (BAMLC0A0CM)",
+   "freq": "일별"
+  },
+  "ccc_oas": {
+   "current": 13.36,
+   "prev": 13.32,
+   "delta": 0.04,
+   "asOf": "2026-12-24",
+   "label": "CCC 이하 HY OAS (BAMLH0A3HYC)",
+   "freq": "일별"
+  },
+  "stlfsi": -0.2358,
+  "nfci": -0.438,
+  "tga_daily": {
+   "date": "2026-12-23",
+   "value_b": 872.5,
+   "chg_1d_b": -33.3,
+   "chg_5d_b": -51.9
+  }
+ },
+ "events": {
+  "econ_results": [],
+  "auctions": [
+   {
+    "term": "5-Year",
+    "type": "Note",
+    "high_yield": 4.888,
+    "btc": 2.26,
+    "btc_avg6": 2.32,
+    "tail_bps": null,
+    "grade": null,
+    "summary": null
+   },
+   {
+    "term": "2-Year",
+    "type": "Note",
+    "high_yield": 4.864,
+    "btc": 2.47,
+    "btc_avg6": 2.63,
+    "tail_bps": null,
+    "grade": null,
+    "summary": null
+   }
+  ],
+  "upcoming_7d": [
+   {
+    "date": "2026-12-30",
+    "name": "세인트루이스 FSI",
+    "imp": "medium",
+    "estimated": false
+   },
+   {
+    "date": "2026-12-30",
+    "name": "FOMC 의사록 공개 (12/9 회의)",
+    "imp": "high",
+    "estimated": false
+   },
+   {
+    "date": "2026-12-31",
+    "name": "월말 기관 리밸런싱 구간",
+    "imp": "medium",
+    "estimated": true
+   },
+   {
+    "date": "2026-12-31",
+    "name": "실업수당 청구 (신규·연속) 주간 발표",
+    "imp": "medium",
+    "estimated": false
+   },
+   {
+    "date": "2027-01-01",
+    "name": "고용보고서 (NFP · 실업률)",
+    "imp": "high",
+    "estimated": false
+   },
+   {
+    "date": "2027-01-01",
+    "name": "실업률 (UNRATE)",
+    "imp": "high",
+    "estimated": false
+   },
+   {
+    "date": "2027-01-04",
+    "name": "ISM 제조업 PMI",
+    "imp": "medium",
+    "estimated": false
+   }
+  ]
+ },
+ "news_headlines": [
+  {
+   "time": "2026-12-28T19:45+00:00",
+   "title": "From $75 To $140: Bank Maps Every Oil Scenario For The Iran Standoff",
+   "title_ko": "배럴당 75달러에서 140달러로: 이란 대치 국면 속 글로벌 은행의 유가 시나리오 분석",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/energy/75-140-bank-maps-every-oil-scenario-iran-standoff"
+  },
+  {
+   "time": "2026-12-28T19:35+00:00",
+   "title": "Scientists turned fish cells into lasers",
+   "title_ko": "과학자들의 어류 세포를 활용한 레이저 광원 개발",
+   "source": "Ars Technica Science",
+   "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+  },
+  {
+   "time": "2026-12-28T19:30+00:00",
+   "title": "Air Force Was Unprepared For Iran, Secret RAND Study Finds",
+   "title_ko": "미 공군, 이란과의 분쟁 대비 부족 지적... 기밀 랜드연구소(RAND) 보고서 공개",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/geopolitical/air-force-was-unprepared-iran-secret-rand-study-finds"
+  },
+  {
+   "time": "2026-12-28T19:15+00:00",
+   "title": "How To Love The New Harry Potter Series If You're A Leftist",
+   "title_ko": "진보 성향 독자를 위한 신작 해리포터 시리즈 수용법",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/political/how-love-new-harry-potter-series-if-youre-leftist"
+  },
+  {
+   "time": "2026-12-28T19:03+00:00",
+   "title": "Social Media Wars: Cuban President Vows \"Right To Defend Nation\" On X As Trump Touts \"Very Popular\" Strikes On Truth Social",
+   "title_ko": "미군 스텔스기의 아바나 해군기지 폭격에 베이징은 '노골적 제국주의 야욕' 비난, 쿠바계 미국인은 환호",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/geopolitical/beijing-slams-naked-imperial-ambition-cuban-americans-cheer-us-stealth-jets-pound"
+  },
+  {
+   "time": "2026-12-28T18:45+00:00",
+   "title": "The Supreme Court Handed Trump The Biggest Power Shift In Nearly A Century... But Drew Hard Lines On Lisa Cook And Birthright",
+   "title_ko": "연방대법원, 트럼프 행정부에 세세기 만의 최대 권력 이관... 리사 쿡 및 출생시민권에는 엄격한 선",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/political/supreme-court-handed-trump-biggest-power-shift-nearly-century-drew-hard-lines-lisa-cook"
+  },
+  {
+   "time": "2026-12-28T18:41+00:00",
+   "title": "Lackluster 5Y Auction Tails For The 14th Consecutive Month",
+   "title_ko": "미국 5년물 국채 입찰 부진... 14개월 연속 테일 현상 발생",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/markets/lackluster-5y-auction-tails-14th-consecutive-month"
+  },
+  {
+   "time": "2026-12-28T18:30+00:00",
+   "title": "No Deal In Sight: Iran Rejects 'Meaningless' US Outreach As Trump Concedes War Was 'Unpopular'",
+   "title_ko": "타협점 부재: 이란의 미국 대화 제의 거부와 트럼프 대통령의 전쟁 '비인기' 인정",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/geopolitical/no-deal-sight-iran-rejects-meaningless-us-outreach-trump-concedes-war-was-unpopular"
+  },
+  {
+   "time": "2026-12-28T18:15+00:00",
+   "title": "VA Democrats Are About To Pass A Law That Would Allow Criminals To Live In Your Apartment Complex",
+   "title_ko": "버지니아주 민주당, 아파트 단지 내 범죄자 거주 허용 법안 추진",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/political/virginia-landlords-couldnt-ask-about-criminal-convictions-under-new-democrat-bill"
+  },
+  {
+   "time": "2026-12-28T17:45+00:00",
+   "title": "\"Even A Small Sale Would Come As A Shock\": Why Washington's Bitcoin Hoard Haunts Traders",
+   "title_ko": "소량 매각조차 충격파... 워싱턴의 비트코인 보유고가 트레이더들을 공포에 떨게 하는 이유",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/crypto/even-small-sale-would-come-shock-why-washingtons-bitcoin-hoard-haunts-traders"
+  },
+  {
+   "time": "2026-12-28T17:30+00:00",
+   "title": "NYC School Told Mom Her Daughter's Accused Sexual Abuser Was Coming Back... As Principal: Lawsuit",
+   "title_ko": "딸을 성추행한 가해자가 교장으로 복직... 뉴욕시 학교 상대로 소송 제기",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/political/nyc-school-told-mom-her-daughters-accused-sexual-abuser-was-coming-back-principal-lawsuit"
+  },
+  {
+   "time": "2026-12-28T17:15+00:00",
+   "title": "Judge-Shopping Brawl Erupts Over Trump's Lincoln Memorial Promenade",
+   "title_ko": "트럼프 링컨 메모리얼 산책로 사업을 둘러싼 관할 법원 쇼핑 공방 격화",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/political/judge-shopping-brawl-erupts-over-trumps-lincoln-memorial-promenade"
+  },
+  {
+   "time": "2026-12-28T17:07+00:00",
+   "title": "Tailing, Subpar 2Y Auction Prices At Highest Yield Since May 2024",
+   "title_ko": "부진한 수요와 금리 스프레드 확대 기록한 2년물 국채 입찰... 2024년 5월 이후 최고 금리 경신",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/markets/tailing-subpar-2y-auction-prices-highest-yield-may-2024"
+  },
+  {
+   "time": "2026-12-28T17:05+00:00",
+   "title": "Why zombie-ant corpses linger longer",
+   "title_ko": "좀비 개미 사체가 장기간 잔존하는 원인 규명",
+   "source": "Ars Technica Science",
+   "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
+  },
+  {
+   "time": "2026-12-28T16:45+00:00",
+   "title": "Young Workers Had Already Lost Most Of Their Ground Before ChatGPT Arrived",
+   "title_ko": "챗GPT(ChatGPT) 등장 이전부터 입지 좁아졌던 청년 노동자층",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/economics/young-workers-had-already-lost-most-their-ground-chatgpt-arrived"
+  },
+  {
+   "time": "2026-12-28T16:30+00:00",
+   "title": "Sam Altman Said \"No Bunker's Going To Help Anyone\" - And Yet, He Went Full 'Fallout' With Off-Grid Ranch",
+   "title_ko": "벙커 무용론 주장했던 샘 올트먼, 오프그리드 목장 매입으로 대비 태세 전환",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/markets/sam-altman-said-no-bunkers-going-help-anyone-and-yet-he-went-full-fallout-grid-ranch"
+  },
+  {
+   "time": "2026-12-28T16:29+00:00",
+   "title": "Key Events This Holiday-Shortened Week: Fed Minutes, China PMIs And $183 Billion In Treasury Supply",
+   "title_ko": "휴일 단축 주간 주요 경제 일정: 연준 의사록 공개, 중국 PMI 및 1,830억 달러 규모 국채 발행",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-fed-minutes-china-pmis-and-183-billion-treasury-supply"
+  },
+  {
+   "time": "2026-12-28T16:15+00:00",
+   "title": "Turley Exposes House Democrats' Backdoor Plan To Kill Citizens United: A 100% Tax",
+   "title_ko": "조나단 터들리, 민주당의 '시민 연합' 무력화 위한 100% 세금 우회 전략 폭로",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/political/turley-exposes-house-democrats-backdoor-plan-kill-citizens-united-100-tax"
+  },
+  {
+   "time": "2026-12-28T16:00+00:00",
+   "title": "\"Here Comes The Chinese Chip Flood\": Pentagon Takes Chinese Memory Giant CXMT Off Its Military Blacklist",
+   "title_ko": "\"중국산 반도체 물량 공세 임박\": 미 국방부, 메모리반도체 거물 CXMT 군사 블랙리스트에서 제외",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/markets/here-comes-chinese-chip-flood-pentagon-takes-chinese-memory-giant-cxmt-its-military"
+  },
+  {
+   "time": "2026-12-28T15:45+00:00",
+   "title": "Bitcoin Mining Difficulty Is About To Do Something It Has Never Done Before",
+   "title_ko": "비트코인 채굴 난이도, 사상 초유의 이색 국면 진입 임박",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/crypto/bitcoin-mining-difficulty-about-do-something-it-has-never-done"
+  },
+  {
+   "time": "2026-12-28T15:30+00:00",
+   "title": "\"Actual Spyware\"? Anthropic Busted Hiding Secret Scanner Inside Claude",
+   "title_ko": "앤스로픽, 클로드 내 비밀 스캐너 탑재 발각으로 '스파이웨어' 논란",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/ai/anthropic-quietly-rips-secret-scanner-out-claude-after-getting-caught"
+  },
+  {
+   "time": "2026-12-28T15:15+00:00",
+   "title": "Korybko: Trump Attacked Cuba For Five Reasons, And Iran Is One Of Them",
+   "title_ko": "코리브코: 트럼프의 대쿠바 공격 배경에 얽힌 5가지 이유와 이란 변수",
+   "source": "ZeroHedge",
+   "link": "https://www.zerohedge.com/geopolitical/korybko-trump-attacked-cuba-five-reasons-and-iran-one-them"
+  },
+  {
+   "time": "2026-12-28T15:13+00:00",
+   "title": "Big scientific publisher down for five days due to cybersecurity incident",
+   "title_ko": "대형 학술 출판사, 사이버 보안 사고로 닷새째 접속 차단",
+   "source": "Ars Technica Science",
+   "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+  },
+  {
+   "time": "2026-12-28T14:00+00:00",
+   "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+   "title_ko": "모션캡처 장비 착용한 비둘기를 통한 포식자 경보 전파 메커니즘 규명",
+   "source": "Ars Technica Science",
+   "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
+  },
+  {
+   "time": "2026-12-28T13:00+00:00",
+   "title": "2026 was the year that AI changed security forever",
+   "title_ko": "AI가 보안 패러다임을 영구적으로 바꾼 2026년",
+   "source": "Ars Technica Tech-Lab",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+  }
+ ],
+ "anomalies": [
+  {
+   "kind": "move",
+   "key": "NATGAS",
+   "score": 5.88,
+   "text": "천연가스 -20.21% (60일 변동성 대비 -5.9σ)",
+   "z": -5.88
+  },
+  {
+   "kind": "plumbing",
+   "key": "SOFR-IORB",
+   "score": 2.5,
+   "text": "SOFR가 IORB 위 7.0bp — 단기자금 압박"
+  },
+  {
+   "kind": "move",
+   "key": "USDJPY",
+   "score": 2.0,
+   "text": "달러/엔 +0.56% (60일 변동성 대비 +2.0σ)",
+   "z": 2.0
+  },
+  {
+   "kind": "cross",
+   "key": "NATGAS",
+   "score": 1.5,
+   "text": "천연가스 200일 이동평균 하향 돌파",
+   "ma": 200,
+   "dir": "down"
+  },
+  {
+   "kind": "extreme",
+   "key": "US3M",
+   "score": 1.0,
+   "text": "미 3개월 금리 52주 고점 근접 (고점 4.335)",
+   "side": "high"
+  },
+  {
+   "kind": "extreme",
+   "key": "DXY",
+   "score": 1.0,
+   "text": "달러인덱스 52주 고점 근접 (고점 106.6)",
+   "side": "high"
+  },
+  {
+   "kind": "cross",
+   "key": "NATGAS",
+   "score": 1.0,
+   "text": "천연가스 50일 이동평균 하향 돌파",
+   "ma": 50,
+   "dir": "down"
+  }
+ ],
+ "analogs": [
+  {
+   "asset": "NATGAS",
+   "trigger": "천연가스 -20.21% (60일 변동성 대비 -5.9σ)",
+   "condition": "같은 방향 1일 변동 -4.7σ 이상",
+   "regime_filter": "국면 조건 없음 (표본 부족)",
+   "n": 4,
+   "note": "유사 사례 5건 미만 — 통계 생략"
+  },
+  {
+   "asset": "USDJPY",
+   "trigger": "달러/엔 +0.56% (60일 변동성 대비 +2.0σ)",
+   "condition": "같은 방향 1일 변동 +2.0σ 이상",
+   "regime_filter": "S&P 500 200일선 위 국면만",
+   "n": 66,
+   "period": "2009-06-04 ~ 2026-08-10",
+   "forward": {
+    "USDJPY": {
+     "1d": {
+      "n": 66,
+      "median": 0.06,
+      "mean": 0.06,
+      "pct_positive": 56.0,
+      "p10": -0.65,
+      "worst": -1.36,
+      "best": 2.4
+     },
+     "5d": {
+      "n": 66,
+      "median": 0.14,
+      "mean": 0.16,
+      "pct_positive": 56.0,
+      "p10": -1.82,
+      "worst": -2.64,
+      "best": 3.53
+     },
+     "20d": {
+      "n": 66,
+      "median": 0.71,
+      "mean": 0.62,
+      "pct_positive": 56.0,
+      "p10": -3.41,
+      "worst": -5.18,
+      "best": 9.31
+     },
+     "60d": {
+      "n": 66,
+      "median": 0.99,
+      "mean": 1.95,
+      "pct_positive": 58.0,
+      "p10": -4.07,
+      "worst": -7.53,
+      "best": 12.94
+     }
+    },
+    "SPY": {
+     "1d": {
+      "n": 66,
+      "median": 0.18,
+      "mean": 0.08,
+      "pct_positive": 61.0,
+      "p10": -1.39,
+      "worst": -2.96,
+      "best": 2.47
+     },
+     "5d": {
+      "n": 66,
+      "median": 0.7,
+      "mean": 0.55,
+      "pct_positive": 74.0,
+      "p10": -1.63,
+      "worst": -7.93,
+      "best": 3.4
+     },
+     "20d": {
+      "n": 66,
+      "median": 1.93,
+      "mean": 1.04,
+      "pct_positive": 74.0,
+      "p10": -3.44,
+      "worst": -29.07,
+      "best": 7.88
+     },
+     "60d": {
+      "n": 66,
+      "median": 3.87,
+      "mean": 2.39,
+      "pct_positive": 77.0,
+      "p10": -6.0,
+      "worst": -23.5,
+      "best": 11.03
+     }
+    }
+   },
+   "responses": {
+    "USDJPY": {
+     "hold_20d": {
+      "n": 66,
+      "median": 0.71,
+      "mean": 0.62,
+      "pct_positive": 56.0,
+      "p10": -3.41,
+      "worst": -5.18,
+      "best": 9.31
+     },
+     "sell_next_day_avoided": {
+      "n": 66,
+      "median": -0.28,
+      "mean": -0.56,
+      "pct_positive": 44.0,
+      "p10": -4.99,
+      "worst": -9.27,
+      "best": 4.72
+     },
+     "add_next_day_20d": {
+      "n": 66,
+      "median": 0.28,
+      "mean": 0.56,
+      "pct_positive": 56.0,
+      "p10": -4.0,
+      "worst": -4.72,
+      "best": 9.27
+     },
+     "wait5_then_add_20d": {
+      "n": 66,
+      "median": 0.47,
+      "mean": 0.57,
+      "pct_positive": 58.0,
+      "p10": -4.39,
+      "worst": -6.5,
+      "best": 7.9
+     },
+     "max_adverse_20d": {
+      "n": 66,
+      "median": -0.97,
+      "mean": -1.47,
+      "pct_positive": 14.0,
+      "p10": -4.3,
+      "worst": -7.28,
+      "best": 0.55
+     },
+     "best_by_median": "hold_20d"
+    },
+    "SPY": {
+     "hold_20d": {
+      "n": 66,
+      "median": 1.93,
+      "mean": 1.04,
+      "pct_positive": 74.0,
+      "p10": -3.44,
+      "worst": -29.07,
+      "best": 7.88
+     },
+     "sell_next_day_avoided": {
+      "n": 66,
+      "median": -1.77,
+      "mean": -0.96,
+      "pct_positive": 26.0,
+      "p10": -4.56,
+      "worst": -8.14,
+      "best": 28.77
+     },
+     "add_next_day_20d": {
+      "n": 66,
+      "median": 1.77,
+      "mean": 0.96,
+      "pct_positive": 74.0,
+      "p10": -3.35,
+      "worst": -28.77,
+      "best": 8.14
+     },
+     "wait5_then_add_20d": {
+      "n": 66,
+      "median": 1.68,
+      "mean": 0.37,
+      "pct_positive": 68.0,
+      "p10": -4.51,
+      "worst": -20.77,
+      "best": 5.22
+     },
+     "max_adverse_20d": {
+      "n": 66,
+      "median": -1.03,
+      "mean": -2.15,
+      "pct_positive": 15.0,
+      "p10": -5.55,
+      "worst": -29.11,
+      "best": 1.2
+     },
+     "best_by_median": "hold_20d"
+    }
+   },
+   "closest": [
+    {
+     "date": "2013-05-09",
+     "z": 2.03,
+     "move_1d": 1.91,
+     "spy_5d": 1.51,
+     "spy_20d": 1.18,
+     "vix_level": 13.13
+    },
+    {
+     "date": "2014-10-23",
+     "z": 2.01,
+     "move_1d": 0.95,
+     "spy_5d": 2.28,
+     "spy_20d": 5.46,
+     "vix_level": 16.53
+    },
+    {
+     "date": "2018-06-11",
+     "z": 2.03,
+     "move_1d": 0.86,
+     "spy_5d": -0.72,
+     "spy_20d": 0.12,
+     "vix_level": 12.35
+    },
+    {
+     "date": "2019-04-11",
+     "z": 2.02,
+     "move_1d": 0.57,
+     "spy_5d": 0.63,
+     "spy_20d": -0.04,
+     "vix_level": 13.02
+    },
+    {
+     "date": "2021-09-22",
+     "z": 2.04,
+     "move_1d": 0.62,
+     "spy_5d": -0.78,
+     "spy_20d": 3.32,
+     "vix_level": 20.87
+    },
+    {
+     "date": "2024-08-15",
+     "z": 2.0,
+     "move_1d": 1.34,
+     "spy_5d": 0.57,
+     "spy_20d": 1.62,
+     "vix_level": 15.23
+    }
+   ]
+  },
+  {
+   "asset": "DXY",
+   "trigger": "달러인덱스 52주 고점 근접 (고점 106.6)",
+   "condition": "52주 신고가",
+   "regime_filter": "S&P 500 200일선 위 국면만",
+   "n": 28,
+   "period": "2010-05-05 ~ 2026-11-11",
+   "forward": {
+    "DXY": {
+     "1d": {
+      "n": 28,
+      "median": 0.14,
+      "mean": 0.13,
+      "pct_positive": 61.0,
+      "p10": -0.31,
+      "worst": -0.56,
+      "best": 0.96
+     },
+     "5d": {
+      "n": 28,
+      "median": 0.21,
+      "mean": 0.22,
+      "pct_positive": 68.0,
+      "p10": -0.99,
+      "worst": -1.69,
+      "best": 1.64
+     },
+     "20d": {
+      "n": 28,
+      "median": 0.29,
+      "mean": 0.44,
+      "pct_positive": 61.0,
+      "p10": -2.97,
+      "worst": -4.4,
+      "best": 3.75
+     },
+     "60d": {
+      "n": 27,
+      "median": 0.76,
+      "mean": 0.95,
+      "pct_positive": 56.0,
+      "p10": -4.43,
+      "worst": -4.98,
+      "best": 9.09
+     }
+    },
+    "SPY": {
+     "1d": {
+      "n": 28,
+      "median": -0.16,
+      "mean": -0.33,
+      "pct_positive": 32.0,
+      "p10": -1.81,
+      "worst": -3.32,
+      "best": 0.79
+     },
+     "5d": {
+      "n": 28,
+      "median": -0.22,
+      "mean": -0.35,
+      "pct_positive": 46.0,
+      "p10": -3.9,
+      "worst": -7.15,
+      "best": 2.75
+     },
+     "20d": {
+      "n": 28,
+      "median": 0.17,
+      "mean": -0.67,
+      "pct_positive": 50.0,
+      "p10": -7.41,
+      "worst": -24.93,
+      "best": 5.28
+     },
+     "60d": {
+      "n": 27,
+      "median": 1.43,
+      "mean": 0.77,
+      "pct_positive": 70.0,
+      "p10": -15.47,
+      "worst": -16.37,
+      "best": 10.61
+     }
+    },
+    "GOLD": {
+     "1d": {
+      "n": 28,
+      "median": -0.01,
+      "mean": 0.15,
+      "pct_positive": 50.0,
+      "p10": -1.79,
+      "worst": -2.88,
+      "best": 1.98
+     },
+     "5d": {
+      "n": 28,
+      "median": 0.61,
+      "mean": 0.65,
+      "pct_positive": 61.0,
+      "p10": -3.52,
+      "worst": -6.46,
+      "best": 5.8
+     },
+     "20d": {
+      "n": 28,
+      "median": 0.5,
+      "mean": 0.69,
+      "pct_positive": 54.0,
+      "p10": -5.42,
+      "worst": -6.37,
+      "best": 8.06
+     },
+     "60d": {
+      "n": 27,
+      "median": 2.05,
+      "mean": 2.5,
+      "pct_positive": 67.0,
+      "p10": -7.03,
+      "worst": -14.15,
+      "best": 14.6
+     }
+    }
+   },
+   "responses": {
+    "DXY": {
+     "hold_20d": {
+      "n": 28,
+      "median": 0.29,
+      "mean": 0.44,
+      "pct_positive": 61.0,
+      "p10": -2.97,
+      "worst": -4.4,
+      "best": 3.75
+     },
+     "sell_next_day_avoided": {
+      "n": 28,
+      "median": -0.17,
+      "mean": -0.31,
+      "pct_positive": 46.0,
+      "p10": -3.18,
+      "worst": -3.41,
+      "best": 3.87
+     },
+     "add_next_day_20d": {
+      "n": 28,
+      "median": 0.17,
+      "mean": 0.31,
+      "pct_positive": 54.0,
+      "p10": -2.72,
+      "worst": -3.87,
+      "best": 3.41
+     },
+     "wait5_then_add_20d": {
+      "n": 28,
+      "median": 0.55,
+      "mean": 0.61,
+      "pct_positive": 64.0,
+      "p10": -2.66,
+      "worst": -3.06,
+      "best": 4.15
+     },
+     "max_adverse_20d": {
+      "n": 28,
+      "median": -0.53,
+      "mean": -0.99,
+      "pct_positive": 21.0,
+      "p10": -4.4,
+      "worst": -4.58,
+      "best": 0.33
+     },
+     "best_by_median": "wait5_then_add_20d"
+    },
+    "SPY": {
+     "hold_20d": {
+      "n": 28,
+      "median": 0.17,
+      "mean": -0.67,
+      "pct_positive": 50.0,
+      "p10": -7.41,
+      "worst": -24.93,
+      "best": 5.28
+     },
+     "sell_next_day_avoided": {
+      "n": 28,
+      "median": -0.32,
+      "mean": 0.34,
+      "pct_positive": 46.0,
+      "p10": -5.02,
+      "worst": -5.78,
+      "best": 25.28
+     },
+     "add_next_day_20d": {
+      "n": 28,
+      "median": 0.32,
+      "mean": -0.34,
+      "pct_positive": 54.0,
+      "p10": -7.08,
+      "worst": -25.28,
+      "best": 5.78
+     },
+     "wait5_then_add_20d": {
+      "n": 28,
+      "median": 0.36,
+      "mean": -1.01,
+      "pct_positive": 54.0,
+      "p10": -10.39,
+      "worst": -22.23,
+      "best": 6.86
+     },
+     "max_adverse_20d": {
+      "n": 28,
+      "median": -2.15,
+      "mean": -3.62,
+      "pct_positive": 7.0,
+      "p10": -9.21,
+      "worst": -28.77,
+      "best": 0.57
+     },
+     "best_by_median": "wait5_then_add_20d"
+    },
+    "GOLD": {
+     "hold_20d": {
+      "n": 28,
+      "median": 0.5,
+      "mean": 0.69,
+      "pct_positive": 54.0,
+      "p10": -5.42,
+      "worst": -6.37,
+      "best": 8.06
+     },
+     "sell_next_day_avoided": {
+      "n": 28,
+      "median": 0.14,
+      "mean": -0.54,
+      "pct_positive": 54.0,
+      "p10": -7.17,
+      "worst": -8.23,
+      "best": 5.19
+     },
+     "add_next_day_20d": {
+      "n": 28,
+      "median": -0.14,
+      "mean": 0.54,
+      "pct_positive": 46.0,
+      "p10": -5.14,
+      "worst": -5.19,
+      "best": 8.23
+     },
+     "wait5_then_add_20d": {
+      "n": 28,
+      "median": -0.04,
+      "mean": -0.29,
+      "pct_positive": 50.0,
+      "p10": -6.6,
+      "worst": -7.93,
+      "best": 7.22
+     },
+     "max_adverse_20d": {
+      "n": 28,
+      "median": -1.97,
+      "mean": -2.41,
+      "pct_positive": 25.0,
+      "p10": -7.13,
+      "worst": -12.13,
+      "best": 1.9
+     },
+     "best_by_median": "hold_20d"
+    }
+   },
+   "closest": [
+    {
+     "date": "2022-04-05",
+     "z": null,
+     "move_1d": 0.48,
+     "spy_5d": -2.82,
+     "spy_20d": -4.87,
+     "vix_level": 21.03
+    },
+    {
+     "date": "2024-11-13",
+     "z": null,
+     "move_1d": 0.43,
+     "spy_5d": -1.12,
+     "spy_20d": 1.2,
+     "vix_level": 14.02
+    },
+    {
+     "date": "2024-12-18",
+     "z": null,
+     "move_1d": 1.0,
+     "spy_5d": 2.57,
+     "spy_20d": 2.86,
+     "vix_level": 27.62
+    },
+    {
+     "date": "2026-06-18",
+     "z": null,
+     "move_1d": 0.76,
+     "spy_5d": -2.38,
+     "spy_20d": -0.62,
+     "vix_level": 16.4
+    },
+    {
+     "date": "2026-10-01",
+     "z": null,
+     "move_1d": 0.64,
+     "spy_5d": 1.3,
+     "spy_20d": 0.7,
+     "vix_level": 16.39
+    },
+    {
+     "date": "2026-11-11",
+     "z": null,
+     "move_1d": 0.67,
+     "spy_5d": -3.9,
+     "spy_20d": -7.41,
+     "vix_level": 17.49
+    }
+   ]
+  }
+ ],
+ "data_status": {
+  "market.SPY": "ok",
+  "market.QQQ": "ok",
+  "market.IWM": "ok",
+  "market.RSP": "ok",
+  "market.VIX": "ok",
+  "market.MOVE": "ok",
+  "market.US3M": "ok",
+  "market.US5Y": "ok",
+  "market.US10Y": "ok",
+  "market.US30Y": "ok",
+  "market.TLT": "ok",
+  "market.HYG": "ok",
+  "market.LQD": "ok",
+  "market.DXY": "ok",
+  "market.USDJPY": "ok",
+  "market.GOLD": "ok",
+  "market.SILVER": "ok",
+  "market.WTI": "ok",
+  "market.COPPER": "ok",
+  "market.NATGAS": "ok",
+  "market.BTC": "ok",
+  "market.XLK": "ok",
+  "market.XLF": "ok",
+  "market.XLE": "ok",
+  "market.XLV": "ok",
+  "market.XLY": "ok",
+  "market.XLP": "ok",
+  "market.XLI": "ok",
+  "market.XLB": "ok",
+  "market.XLU": "ok",
+  "market.XLRE": "ok",
+  "market.XLC": "ok",
+  "worker/liq": "ok",
+  "worker/yields-hist": "ok",
+  "worker/liq-tower": "ok",
+  "worker/pipe3": "ok",
+  "worker/ofr-fsi": "ok",
+  "worker/calendar": "ok",
+  "worker/fred?series_id=IORB&limit=5&sort_order=desc": "ok",
+  "worker/news": "ok",
+  "nyfed.sofr": "ok",
+  "nyfed.srf": "ok"
+ }
+}
