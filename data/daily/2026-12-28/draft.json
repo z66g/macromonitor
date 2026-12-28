@@ -1,0 +1,194 @@
+{
+ "session": "2026-12-28",
+ "headline": "쿠바 타격의 안전자산 수요는 금 아닌 달러로 갔다, 천연가스는 1월물 만기 앞 투매",
+ "regime": {
+  "label": "transition",
+  "one_liner": "순유동성 {{plumbing.net_liquidity_b|r0}}B가 4주 평균({{plumbing.nl_4w_avg_b|r0}}B) 위로 올라섰고 S&P 500도 200일선 위({{market.SPY.vs_200dma_pct|+}}%)를 지켰다. 그러나 SOFR가 IORB를 {{plumbing.sofr_minus_iorb_bp|r0}}bp 웃돌고 3개월물 {{market.US3M.close}}%가 52주 고점권이라 단기자금은 여전히 빡빡한 전환 구간으로 본다."
+ },
+ "yesterday_check": [
+  {
+   "point": "FOMC 의사록(12/30) 뒤 3개월물 4.40% 돌파",
+   "outcome": "의사록 전, {{market.US3M.close}}%로 오히려 {{market.US3M.chg_1d|+}}bp",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 4.4,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "SPY 200일선 위 3거래일 안착 또는 734 하회",
+   "outcome": "{{market.SPY.close}}로 200일선 위 이틀째, 734 위 유지",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 734,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "12/31 SOFR−IORB 10bp 이상 또는 SRF 75B 이상",
+   "outcome": "{{plumbing.sofr_minus_iorb_bp|r0}}bp(12/24 기준)로 확대, SRF {{plumbing.srf.accepted_b|r0}}B — 판정은 12/31",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 75,
+     "threshold": true
+    },
+    {
+     "value": 10,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "천연가스 1월물 만기(12/29)까지 3.00달러 하회",
+   "outcome": "{{market.NATGAS.close}}달러로 하회",
+   "hit": true,
+   "cited_numbers": [
+    {
+     "value": 3.0,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "칩 법안 뒤 기술(XLK) 5일 −3% 이하",
+   "outcome": "5일 {{market.XLK.chg_5d|+}}% — 법안은 서명 없이 발효 예정이지만 낙폭은 제한적",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": -3,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "천연가스 투매는 날씨와 만기가 겹친 것 — 에너지 주식은 따라가지 않았다",
+   "anomaly_keys": [
+    "NATGAS"
+   ],
+   "body": "팩트시트 기준 천연가스 {{market.NATGAS.chg_1d|+}}%({{market.NATGAS.z_1d}}σ)로 {{market.NATGAS.close}}달러, 50일·200일선을 함께 깼다. 보도는 하루 약 14% 하락, 2월 이후 최대 낙폭이다(CNBC). 팩트시트 낙폭이 더 큰 건 1월물 만기(12/29) 앞 월물 교체가 섞였을 수 있다. 촉매는 온화해진 1월 기온 전망(Quartz) — 한파에 걸었던 롱이 만기 앞에서 정리됐다. 에너지 섹터는 {{market.XLE.chg_1d|+}}%로 1위, 주식은 가스를 따라가지 않았다. 무효화: 한파 예보가 돌아오는데도 2.50달러 아래로 밀리면 날씨가 아니라 생산 과잉 재평가.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+    "https://qz.com/natural-gas-futures-plunge-warm-forecasts-122826"
+   ],
+   "cited_numbers": [
+    {
+     "value": 14,
+     "source": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+     "value": 2.5,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "쿠바 타격의 피난처는 달러였다 — 금이 떨어진 이유",
+   "anomaly_keys": [
+    "USDJPY",
+    "DXY"
+   ],
+   "body": "아바나 군사시설 타격 뒤 달러/엔 {{market.USDJPY.chg_1d|+}}%({{market.USDJPY.z_1d}}σ)로 {{market.USDJPY.close|r2}}, 달러인덱스 {{market.DXY.close|r1}}로 52주 고점권(CNBC). 유로도 밀려 엔 매도가 아닌 달러 수요다(briefs.co). 지정학 충격인데 금은 {{market.GOLD.chg_1d|+}}%, 1년 백분위 {{market.GOLD.pctile_1y|r0}} — 피난 수요가 무이자 자산 대신 달러 현금으로 갔다. 7월 개입 당시 수준 약 164엔(Nation Thailand)이 다음 경계선. 무효화: 의사록이 덜 매파적인데도 달러인덱스가 고점을 유지하면 금리가 아닌 위험회피 달러다.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+    "https://www.briefs.co/news/yen-falls-0-6-to-162-78-after-u-s-airstrike-spurs-dollar-buy/",
+    "https://www.nationthailand.com/business/economy/40075170"
+   ],
+   "cited_numbers": [
+    {
+     "value": 1.5,
+     "source": "https://www.nationthailand.com/business/economy/40075170"
+    },
+    {
+     "value": 164,
+     "source": "https://www.nationthailand.com/business/economy/40075170"
+    }
+   ]
+  },
+  {
+   "title": "단기금리 고점권, 국채 입찰은 테일 — 연말 대차대조표가 빡빡하다",
+   "anomaly_keys": [
+    "SOFR-IORB",
+    "US3M"
+   ],
+   "body": "SOFR {{plumbing.sofr.rate}}%로 IORB 위 {{plumbing.sofr_minus_iorb_bp|r0}}bp(12/24 기준), 전 리포트보다 더 벌어졌다. SRF는 {{plumbing.srf.accepted_b|r0}}B. 같은 날 5년물은 0.8bp 테일로 14회 연속, 응찰률 {{events.auctions.0.btc}}배로 6회 평균 {{events.auctions.0.btc_avg6}}배 아래(ZeroHedge). 2년물 응찰률도 {{events.auctions.1.btc}}배로 부진, 딜러 낙찰은 둘 다 한 자릿수 — 딜러가 연말 재고를 피했다(ZeroHedge). MOVE {{market.MOVE.chg_1d|+}}%({{market.MOVE.z_1d}}σ)인데 10년물은 {{market.US10Y.chg_1d|+}}bp — 금리 수준이 아닌 의사록·고용 앞 헤지 수요다. 무효화: 1월 첫 주 SOFR−IORB가 3bp 아래로 돌아오지 않으면 계절성 아닌 준비금 부족.",
+   "sources": [
+    "https://www.zerohedge.com/markets/lackluster-5y-auction-tails-14th-consecutive-month",
+    "https://www.zerohedge.com/markets/tailing-subpar-2y-auction-prices-highest-yield-may-2024",
+    "https://www.investing.com/news/economy-news/us-funding-markets-face-modest-yearend-stress-but-debt-ceiling-risks-loom-5094742"
+   ],
+   "cited_numbers": [
+    {
+     "value": 0.8,
+     "source": "https://www.zerohedge.com/markets/lackluster-5y-auction-tails-14th-consecutive-month"
+    },
+    {
+     "value": 3,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [
+  {
+   "key": "NATGAS",
+   "reason": "50일·200일선 하향 돌파는 1일 급락과 같은 이야기 — 첫 번째 드라이버에 포함"
+  }
+ ],
+ "plumbing": {
+  "body": "순유동성 {{plumbing.net_liquidity_b|r0}}B가 4주 평균 위로 돌아섰다 — TGA가 5일 {{plumbing.tga_daily.chg_5d_b|+}}B 줄며 준비금으로 환류. 역레포 {{plumbing.on_rrp_b}}B로 완충재는 없고, 레포 시장은 수축 국면 판정. IG OAS {{plumbing.ig_oas.current}}%·CCC OAS {{plumbing.ccc_oas.current}}%로 신용 전이는 없다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "USDJPY",
+   "body": "S&P 500 200일선 위 국면의 달러/엔 급등 {{analogs.USDJPY.n|r0}}건. 20일 뒤 S&P 500 상승 비율 {{analogs.USDJPY.forward.SPY.20d.pct_positive|r0}}%·중앙값 {{analogs.USDJPY.forward.SPY.20d.median|+}}%지만 하위 10% {{analogs.USDJPY.forward.SPY.20d.p10}}%, 최악 {{analogs.USDJPY.forward.SPY.20d.worst}}%. 보유(중앙값 {{analogs.USDJPY.responses.SPY.hold_20d.median|+}}%)가 5일 대기({{analogs.USDJPY.responses.SPY.wait5_then_add_20d.median|+}}%)보다 나았지만 최대 역행 하위 10% {{analogs.USDJPY.responses.SPY.max_adverse_20d.p10}}%를 견딜 때 이야기다. 2013-05-09·2024-08-15는 엔 쪽 요인이었고, 지금은 달러 수요에 개입 경계선이 겹쳐 다르다.",
+   "sources": [],
+   "cited_numbers": []
+  },
+  {
+   "asset": "DXY",
+   "body": "달러인덱스 52주 신고가 {{analogs.DXY.n|r0}}건. 20일 뒤 S&P 500 상승 비율 {{analogs.DXY.forward.SPY.20d.pct_positive|r0}}%·중앙값 {{analogs.DXY.forward.SPY.20d.median|+}}%로 동전 던지기, 하위 10% {{analogs.DXY.forward.SPY.20d.p10}}%로 꼬리가 두껍다. 보유 시 최대 역행 중앙값 {{analogs.DXY.responses.SPY.max_adverse_20d.median}}%. 가장 최근 2026-11-11 뒤엔 20일 {{analogs.DXY.closest.5.spy_20d|+}}%였다. 단기금리 고점권과 겹친 지금은 나쁜 꼬리 쪽을 기준점으로 둔다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "에너지 {{sector_rank.0.chg_1d|+}}%·필수소비재 {{sector_rank.1.chg_1d|+}}%·소재가 위, 통신 {{market.XLC.chg_1d|+}}%·임의소비재가 아래. 통신은 20일 {{market.XLC.chg_20d|+}}%로 가장 많이 오른 축이라 차익 실현이 먼저 나왔다. 동일가중 {{market.RSP.chg_1d|+}}%가 S&P 500({{market.SPY.chg_1d|+}}%)을 앞서 매도는 대형 기술·플랫폼에 몰렸다.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "FOMC 의사록(12/30) 뒤 3개월물 4.40% 돌파(현재 {{market.US3M.close}}%)",
+   "implication": "1월 이후 추가 인상까지 가격 — 강달러·주식 부담 조합"
+  },
+  {
+   "condition": "달러/엔 164엔 접근(현재 {{market.USDJPY.close|r2}})",
+   "implication": "7월 개입 수준 — 개입 시 엔 캐리 되돌림이 위험자산 변동성으로"
+  },
+  {
+   "condition": "12/31 SOFR−IORB 10bp 이상 또는 SRF 50B 이상(현재 {{plumbing.sofr_minus_iorb_bp|r0}}bp)",
+   "implication": "연말 계절성을 넘는 준비금 부족"
+  },
+  {
+   "condition": "MOVE 95 상회 + 10년물 5.10% 위 종가(현재 {{market.MOVE.close|r1}}·{{market.US10Y.close}}%)",
+   "implication": "헤지 수요가 기간 프리미엄 재평가로 번짐"
+  },
+  {
+   "condition": "SPY 734 하회(현재 {{market.SPY.close}})",
+   "implication": "200일선 회복이 얇은 장의 착시였다는 신호"
+  }
+ ],
+ "risks": [
+  "쿠바 추가 타격이나 이란 대치 격화가 원유로 번지면 달러 강세와 인플레 기대가 함께 올라 단기금리 상단을 다시 민다.",
+  "일본 당국이 기습 개입하면 달러/엔 급락과 캐리 청산이 연말 얇은 유동성에서 증폭될 수 있다."
+ ],
+ "written_at": "2026-12-28T21:42:46Z",
+ "model": "claude-opus-5-5"
+}
