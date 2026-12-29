@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T00:36:45+00:00",
- "calendar_saved_at": "2026-12-28T19:55:09.194Z",
- "today_kst": "2026-12-29",
+ "updated": "2026-12-29T22:11:51+00:00",
+ "calendar_saved_at": "2026-12-29T19:55:05.675Z",
+ "today_kst": "2026-12-30",
  "events": [
   {
    "key": "2026-12-23|GDP 성장률",
@@ -92,6 +92,14 @@
    "estimated": false
   },
   {
+   "key": "2027-01-06|세인트루이스 FSI",
+   "date": "2027-01-06",
+   "name": "세인트루이스 FSI",
+   "indicator": "stlfsi",
+   "imp": "medium",
+   "estimated": false
+  },
+  {
    "key": "2027-01-07|실업수당 청구 (신규·연속) 주간 발표",
    "date": "2027-01-07",
    "name": "실업수당 청구 (신규·연속) 주간 발표",
@@ -100,10 +108,26 @@
    "estimated": false
   },
   {
+   "key": "2027-01-13|세인트루이스 FSI",
+   "date": "2027-01-13",
+   "name": "세인트루이스 FSI",
+   "indicator": "stlfsi",
+   "imp": "medium",
+   "estimated": false
+  },
+  {
    "key": "2027-01-14|실업수당 청구 (신규·연속) 주간 발표",
    "date": "2027-01-14",
    "name": "실업수당 청구 (신규·연속) 주간 발표",
    "indicator": "claims",
+   "imp": "medium",
+   "estimated": false
+  },
+  {
+   "key": "2027-01-20|세인트루이스 FSI",
+   "date": "2027-01-20",
+   "name": "세인트루이스 FSI",
+   "indicator": "stlfsi",
    "imp": "medium",
    "estimated": false
   }
