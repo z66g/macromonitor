@@ -101,5 +101,25 @@
         "Generate News Digest (15:00Z)"
       ]
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "헬스체크 실행",
+      "likely_cause": "checked_at(2026-12-29 04:32Z)이 19시간 전 — 오늘 23:00Z 점검 결과가 아직 커밋되지 않음. 최근 며칠도 GitHub schedule이 3~5시간 지연돼 실행된 패턴이라 지연일 가능성이 큼.",
+      "suggested_fix": "health-check.yml 실행 이력 확인, 계속 늦으면 cron-job.org dispatch로 보강.",
+      "confidence": "medium"
+    },
+    {
+      "check": "ICI MMF / GitHub Actions 실패(24h)",
+      "likely_cause": "Fetch ICI MMF Weekly 실패로 주차가 2026-12-09에 머무름(연말 ICI 엑셀 갱신 지연 또는 열 위치 변경 가능). 지금 기준 최신 상태는 미확인.",
+      "suggested_fix": "fetch-ici.yml 실패 로그와 scripts/fetch_ici.py의 엑셀 열 검증 확인.",
+      "confidence": "low"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "12-23 주택착공 누락, 12-24 실업수당 보류 3일 초과(연말 휴일로 FRED 반영 지연 가능), 거부는 과거 FRED 불일치 건.",
+      "suggested_fix": "scripts/merge_econ_results.py 보류 재검증 로그와 data/econ_spec.json의 해당 지표 FRED 계열 확인.",
+      "confidence": "low"
+    }
   ]
 }
