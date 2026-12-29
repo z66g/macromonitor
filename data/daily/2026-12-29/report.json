@@ -999,5 +999,5 @@
  ],
  "verified_at": "2026-12-29T21:43:26+00:00",
  "draft_hash": "182b7b76971831fc06baec1dd316b3cb7487ef0b6f456245781f5d735b42d5d5",
- "telegram_sent": false
+ "telegram_sent": true
 }
