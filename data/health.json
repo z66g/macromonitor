@@ -1,31 +1,31 @@
 {
-  "checked_at": "2026-12-28T02:37:37+00:00",
+  "checked_at": "2026-12-29T04:32:23+00:00",
   "status": "warn",
   "checks": [
     {
       "name": "T1 순유동성",
       "status": "ok",
-      "detail": "NL $5825.61B score 0.22% asOf 2026-12-24 · {'walcl': 'H.4.1 reserve_credit (2026-12-17)', 'tga': 'DTS daily (2026-12-23)', 'rrp': 'FRED RRPONTSYD daily'}"
+      "detail": "NL $5830.41B score 0.74% asOf 2026-12-28 · {'walcl': 'H.4.1 reserve_credit (2026-12-28)', 'tga': 'DTS daily (2026-12-24)', 'rrp': 'FRED RRPONTSYD daily'}"
     },
     {
       "name": "국채 수익률",
-      "status": "warn",
-      "detail": "DGS10 5.02 asOf 2026-12-22"
+      "status": "ok",
+      "detail": "DGS10 5.04 asOf 2026-12-24"
     },
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 1.2h 전 · 실업률 2026-11 (발표 2026-12-04)"
+      "detail": "캐시 3.1h 전 · 실업률 2026-11 (발표 2026-12-04)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 0.9h 전"
+      "detail": "빈 시리즈 없음 · 캐시 2.8h 전"
     },
     {
       "name": "시세 스냅샷",
       "status": "ok",
-      "detail": "33종목 · 저장 0.2h 전 · 6h 넘은 종목 없음"
+      "detail": "33종목 · 저장 0.1h 전 · 6h 넘은 종목 없음"
     },
     {
       "name": "이벤트 캘린더",
@@ -35,7 +35,7 @@
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (324일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (323일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -45,27 +45,27 @@
     {
       "name": "DTS TGA",
       "status": "ok",
-      "detail": "최신 2026-12-23 $872.5B"
+      "detail": "최신 2026-12-24 $877.3B"
     },
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (56일 전)"
+      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (57일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "202건 · 번역 202건 (100%) · 수집 0.0h 전"
+      "detail": "202건 · 번역 202건 (100%) · 수집 0.5h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 5.6h 전 · 2건"
+      "detail": "생성 7.5h 전 · 5건"
     },
     {
       "name": "H.4.1 이력",
-      "status": "warn",
-      "detail": "4주 · 최신 December 17, 2026"
+      "status": "ok",
+      "detail": "4주 · 최신 December 28, 2026"
     },
     {
       "name": "ICI MMF",
@@ -75,7 +75,7 @@
     {
       "name": "경매 데이터 스키마",
       "status": "ok",
-      "detail": "158건 · 갱신 2026-12-25T21:00"
+      "detail": "159건 · 갱신 2026-12-28T21:00"
     },
     {
       "name": "경매 요약",
@@ -90,44 +90,16 @@
     {
       "name": "데일리 리포트",
       "status": "ok",
-      "detail": "세션 2026-12-24: 게시됨"
+      "detail": "세션 2026-12-28: 게시됨"
     },
     {
       "name": "GitHub Actions 실패(24h)",
       "status": "warn",
       "detail": [
-        "Generate News Digest (00:10Z)",
-        "Generate News Digest (00:00Z)",
-        "Generate News Digest (18:00Z)",
-        "Generate News Digest (12:00Z)",
-        "Generate News Digest (03:00Z)"
+        "Generate News Digest (03:00Z)",
+        "Fetch ICI MMF Weekly (00:12Z)",
+        "Generate News Digest (15:00Z)"
       ]
-    }
-  ],
-  "diagnosis": [
-    {
-      "check": "헬스체크 실행 시점",
-      "likely_cause": "checked_at(12-28 02:37Z)이 21시간 전 — 오늘 23:00Z 점검이 아직 안 돌았고, 최근 며칠처럼 GitHub schedule 지연(02~03Z 실행)으로 보이는 정상 범위 지연일 가능성이 큼.",
-      "suggested_fix": "내일 아침까지 새 커밋이 없으면 .github/workflows/health-check.yml 실행 이력 확인.",
-      "confidence": "medium"
-    },
-    {
-      "check": "GitHub Actions 실패(24h)",
-      "likely_cause": "Generate News Digest가 12-27 03:00Z~12-28 00:10Z 5회 연속 실패 — Gemini API 한도·응답 검증 실패 등 build_news_digest.py 쪽 문제 추정(로그 미확인).",
-      "suggested_fix": "generate-news-digest.yml 실패 로그에서 scripts/build_news_digest.py 오류 확인; 실패 시 기존 값 유지라 사이트 영향은 제한적.",
-      "confidence": "low"
-    },
-    {
-      "check": "이벤트 결과",
-      "likely_cause": "12-23 주택착공 미게시, 12-24 실업수당 3일 넘은 보류, 과거 거부 4건 — FRED 반영 지연 또는 에이전트 값과 FRED 불일치.",
-      "suggested_fix": "data/econ_results_ai.json의 해당 항목과 data/econ_spec.json의 FRED 계열·단위 대조(scripts/merge_econ_results.py rejects 사유 확인).",
-      "confidence": "low"
-    },
-    {
-      "check": "국채 수익률 / H.4.1 이력 / ICI MMF",
-      "likely_cause": "연말 휴일 주간으로 데이터 날짜가 늦음(DGS10 12-22, H.4.1 12-17, ICI 12-09) — 휴일 탓 지연일 수 있으나 DGS10·ICI는 갱신 정체 가능성도 있음.",
-      "suggested_fix": "새 점검 후에도 지속되면 worker.js 수익률 파싱과 fetch-ici.yml 실행 이력 확인.",
-      "confidence": "low"
     }
   ]
 }
