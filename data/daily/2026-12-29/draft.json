@@ -1,0 +1,208 @@
+{
+ "session": "2026-12-29",
+ "headline": "7년물 해외 수요 이탈과 1월 인상 베팅이 달러만 신고가로 밀었다, S&P는 200일선 아래로",
+ "regime": {
+  "label": "transition",
+  "one_liner": "순유동성 {{plumbing.net_liquidity_b|r0}}B는 4주 평균({{plumbing.nl_4w_avg_b|r0}}B) 위라 총량은 순풍이다. 그러나 S&P 500이 200일선 아래({{market.SPY.vs_200dma_pct|+}}%)로 내려왔고 달러 신고가·SOFR−IORB {{plumbing.sofr_minus_iorb_bp|r0}}bp가 겹쳐 가격 쪽은 긴축을 반영하는 전환 구간으로 본다."
+ },
+ "yesterday_check": [
+  {
+   "point": "FOMC 의사록(12/30) 뒤 3개월물 4.40% 돌파",
+   "outcome": "의사록 전, {{market.US3M.close}}%로 {{market.US3M.chg_1d|+}}bp — 판정은 12/30 이후",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 4.4,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "달러/엔 164엔 접근",
+   "outcome": "{{market.USDJPY.close}}(12/28 기준, 갱신 지연)로 미도달",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 164,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "12/31 SOFR−IORB 10bp 이상 또는 SRF 50B 이상",
+   "outcome": "{{plumbing.sofr_minus_iorb_bp|r0}}bp 유지, SRF {{plumbing.srf.accepted_b|r0}}B — 판정은 12/31",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 10,
+     "threshold": true
+    },
+    {
+     "value": 50,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "MOVE 95 상회 + 10년물 5.10% 위 종가",
+   "outcome": "MOVE {{market.MOVE.close|r1}}, 10년물 {{market.US10Y.close}}%로 둘 다 미달",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 95,
+     "threshold": true
+    },
+    {
+     "value": 5.1,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "SPY 734 하회",
+   "outcome": "{{market.SPY.close}}로 734 위지만 200일선은 하향 이탈",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 734,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "연말 국채 수요 공백 — 해외가 빠지고 딜러가 7년물을 떠안았다",
+   "anomaly_keys": [
+    "SOFR-IORB",
+    "US3M"
+   ],
+   "body": "7년물 낙찰 {{events.auctions.0.high_yield}}%, WI 대비 테일 1.5bp로 2023년 12월 이후 최대, 응찰률 {{events.auctions.0.btc}}배(6회 평균 {{events.auctions.0.btc_avg6}}배). 해외(Indirect) 50.53%로 2021년 2월 이후 최저, 딜러 15.46%(ZeroHedge). 연초 대량 발행 앞에서 실수요가 비켜섰다(CNBC). 1월 인상 확률 85%(CME, CNBC)는 3개월물 {{market.US3M.close}}%에 박혔다. 10년물 {{market.US10Y.chg_1d|+}}bp에 MOVE는 조용 — 공포가 아닌 질서 있는 공급 재가격. 무효화: 1월 첫 주 SOFR−IORB가 3bp 아래로 안 돌아오면 준비금 부족.",
+   "sources": [
+    "https://www.zerohedge.com/markets/terrible-7-year-auction-closes-out-2026-biggest-tail-3-years-lowest-foreign-demand-2021",
+    "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+   ],
+   "cited_numbers": [
+    {
+     "value": 1.5,
+     "source": "https://www.zerohedge.com/markets/terrible-7-year-auction-closes-out-2026-biggest-tail-3-years-lowest-foreign-demand-2021"
+    },
+    {
+     "value": 50.53,
+     "source": "https://www.zerohedge.com/markets/terrible-7-year-auction-closes-out-2026-biggest-tail-3-years-lowest-foreign-demand-2021"
+    },
+    {
+     "value": 15.46,
+     "source": "https://www.zerohedge.com/markets/terrible-7-year-auction-closes-out-2026-biggest-tail-3-years-lowest-foreign-demand-2021"
+    },
+    {
+     "value": 85,
+     "source": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    },
+    {
+     "value": 3,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "달러 신고가는 금리차 — 지정학 헤드라인에도 금·원유는 빠졌다",
+   "anomaly_keys": [
+    "DXY"
+   ],
+   "body": "달러인덱스 {{market.DXY.close|r1}}로 52주 신고가, 하루 {{market.DXY.chg_1d|+}}%({{market.DXY.z_1d}}σ). 11월 PCE 3.8%·근원 3.4% 상회, 2027년 최소 두 번 추가 인상 시사(CNBC) — 금리차가 달러를 민다. 금은 {{market.GOLD.chg_1d|+}}%로 1년 백분위 {{market.GOLD.pctile_1y|r0}}, WTI {{market.WTI.chg_1d|+}}%. 대이란 공습 검토 보도(미확인)에도 원유가 밀렸다 — 피난 수요는 무이자 금이 아닌 고금리 달러로 간다. 무효화: 의사록이 인상 경로를 낮춰도 달러가 고점을 지키면 위험회피 달러.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+    "https://www.zerohedge.com/geopolitical/trump-mulls-resumption-iran-strikes-meetings-israelis-question-mark-hangs-over-cuba"
+   ],
+   "cited_numbers": [
+    {
+     "value": 3.8,
+     "source": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    },
+    {
+     "value": 3.4,
+     "source": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    }
+   ]
+  },
+  {
+   "title": "S&P 200일선 이탈 — 폭은 작고 위치가 바뀌었다",
+   "anomaly_keys": [
+    "SPY"
+   ],
+   "body": "SPY {{market.SPY.close}}, {{market.SPY.chg_1d|+}}%로 200일선({{market.SPY.vs_200dma_pct|+}}%)과 50일선({{market.SPY.vs_50dma_pct|+}}%) 아래. 나스닥100 {{market.QQQ.chg_1d|+}}%, 동일가중 {{market.RSP.chg_1d|+}}% — 매도는 할인율에 민감한 대형 성장주에 몰렸다. 확인된 촉매 없음 — 할인율과 얇은 거래로 추정. VIX {{market.VIX.close}}(1년 백분위 {{market.VIX.pctile_1y|r0}})로 헤지 수요가 없어 투매가 아니라 매수 공백이다. 무효화: 이번 주 200일선 위 종가 복귀와 10년물 5.00% 하회면 연말 노이즈.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+   ],
+   "cited_numbers": [
+    {
+     "value": 5.0,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [],
+ "plumbing": {
+  "body": "순유동성은 4주 평균 위지만 역레포 {{plumbing.on_rrp_b|r1}}B로 완충재가 없고 레포는 수축 국면, SOFR−IORB {{plumbing.sofr_minus_iorb_bp|r0}}bp. IG OAS {{plumbing.ig_oas.current}}%·CCC OAS {{plumbing.ccc_oas.current}}%로 신용 전이는 없다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "SPY",
+   "body": "200일선 아래 국면의 하향 돌파 {{analogs.SPY.n|r0}}건. 20일 뒤 상승 비율 {{analogs.SPY.forward.SPY.20d.pct_positive|r0}}%, 중앙값 {{analogs.SPY.forward.SPY.20d.median|+}}%지만 하위 10% {{analogs.SPY.forward.SPY.20d.p10}}%, 최악 {{analogs.SPY.forward.SPY.20d.worst}}%. 보유(중앙값 {{analogs.SPY.responses.SPY.hold_20d.median|+}}%)가 다음날 추가({{analogs.SPY.responses.SPY.add_next_day_20d.median|+}}%)·5일 대기({{analogs.SPY.responses.SPY.wait5_then_add_20d.median|+}}%)보다 나았고 다음날 매도는 중앙값 기준 손해였다. 단 보유 시 20일 최대 역행 하위 10%는 {{analogs.SPY.responses.SPY.max_adverse_20d.p10}}%. 2023-10-20(10년물 첫 5% 돌파 직후)은 20일 뒤 {{analogs.SPY.closest.2.spy_20d|+}}%로 금리 정점이 확인된 경우, 2025-03-10은 {{analogs.SPY.closest.3.spy_20d|+}}%. 당시 VIX는 20 이상, 지금은 낮아 공포 소진형 바닥 신호가 없다.",
+   "sources": [
+    "https://www.cnbc.com/amp/2023/10/19/stock-market-today-live-updates.html"
+   ],
+   "cited_numbers": [
+    {
+     "value": 20,
+     "threshold": true
+    },
+    {
+     "value": 5,
+     "source": "https://www.cnbc.com/amp/2023/10/19/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  {
+   "asset": "DXY",
+   "body": "S&P 200일선 아래에서 달러 신고가 {{analogs.DXY.n|r0}}건, 대표 사례는 2022년 긴축기. 20일 뒤 S&P 500 상승 비율 {{analogs.DXY.forward.SPY.20d.pct_positive|r0}}%·중앙값 {{analogs.DXY.forward.SPY.20d.median|+}}%지만 하위 10% {{analogs.DXY.forward.SPY.20d.p10}}%. 인상 사이클에 달러 고점이 겹친 구조가 2022년과 닮아 나쁜 꼬리를 기준점으로 둔다. 사례가 적어 분포의 신뢰도는 낮다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "에너지 {{sector_rank.0.chg_1d|+}}%가 홀로 강했다 — WTI가 {{market.WTI.chg_1d|+}}%인데도. 원유가 아닌 운송·정제 이익 체력 매수로 추정. 통신 {{sector_rank.10.chg_1d|+}}%·부동산 {{sector_rank.9.chg_1d|+}}%·기술 {{market.XLK.chg_1d|+}}%가 꼴찌권, 장기 듀레이션 주식이 금리에 밀렸다.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "FOMC 의사록(12/30) 뒤 3개월물 4.40% 돌파(현재 {{market.US3M.close}}%)",
+   "implication": "연속 인상까지 가격 — 강달러·성장주 부담"
+  },
+  {
+   "condition": "12/31 SOFR−IORB 10bp 이상 또는 SRF 50B 이상(현재 {{plumbing.sofr_minus_iorb_bp|r0}}bp)",
+   "implication": "연말 계절성을 넘는 준비금 부족"
+  },
+  {
+   "condition": "SPY 3거래일 안에 200일선 위 종가 복귀 실패 + 725 하회(현재 {{market.SPY.close}})",
+   "implication": "얇은 장의 노이즈가 아닌 추세 이탈 — 유사 국면의 나쁜 꼬리 쪽"
+  },
+  {
+   "condition": "10년물 5.10% 위 종가 + MOVE 95 상회(현재 {{market.US10Y.close}}%·{{market.MOVE.close|r1}})",
+   "implication": "질서 있는 공급 재가격이 변동성 동반 기간 프리미엄 급등으로 번짐"
+  },
+  {
+   "condition": "달러인덱스 108 돌파(현재 {{market.DXY.close|r1}})",
+   "implication": "해외 국채 수요 추가 위축 — 1월 입찰 테일 확대 위험"
+  }
+ ],
+ "risks": [
+  "의사록이 예상보다 비둘기파적이면 달러·단기금리 쏠림이 한꺼번에 되돌려지며 오늘 해석이 뒤집힌다.",
+  "이란·쿠바 군사 행동이 실제 원유 공급 차질로 번지면 인플레 기대와 단기금리가 함께 다시 오른다."
+ ],
+ "written_at": "2026-12-29T21:43:00Z",
+ "model": "claude-opus-5-5"
+}
