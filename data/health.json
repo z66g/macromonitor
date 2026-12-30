@@ -97,5 +97,25 @@
       "status": "ok",
       "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)', 'Generate News Digest (15:00Z)']"
     }
+  ],
+  "diagnosis": [
+    {
+      "check": "헬스체크 실행 지연",
+      "likely_cause": "checked_at(12-30 03:13Z)이 20시간 전 — 12-30 23:00Z 점검이 아직 커밋되지 않음(GitHub schedule 지연이 최근 3일 반복: 02:37·04:32·03:13Z 실행).",
+      "suggested_fix": "health-check.yml의 schedule에만 의존 중이므로 cron-job.org dispatch를 추가하거나 Actions 실행 이력 확인.",
+      "confidence": "medium"
+    },
+    {
+      "check": "ICI MMF",
+      "likely_cause": "최신 주차 2026-12-09로 이력이 2~3주 뒤처짐 — fetch-ici.yml(수·목·금·토·월 cron)이 최근 실패했거나 ICI 엑셀 열 위치 변경으로 검증 실패 후 쓰기 중단했을 가능성(연말 발표 지연도 가능).",
+      "suggested_fix": "fetch-ici.yml 최근 실행 로그 확인, scripts/fetch_ici.py 열 검증 실패 여부 점검.",
+      "confidence": "low"
+    },
+    {
+      "check": "이벤트 결과",
+      "likely_cause": "과거 거부 4건은 FRED 대조 불일치(주택착공·내구재는 FRED 최신 관측 기준월이 달라 비교 대상이 어긋남, 실업수당은 개정치 195 vs 193); 12-24 연속청구 보류는 FRED CCSA 2026-12-19 미반영, 12-23 주택착공 누락.",
+      "suggested_fix": "data/econ_spec.json의 내구재·주택착공 FRED 기준기간(observation 매핑) 점검, merge_econ_results.py 대조 로직 확인.",
+      "confidence": "low"
+    }
   ]
 }
