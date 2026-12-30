@@ -1,0 +1,208 @@
+{
+ "session": "2026-12-30",
+ "headline": "매파 의사록에도 단기금리는 내렸다, 주식은 금리가 아니라 성장 둔화를 팔았다",
+ "regime": {
+  "label": "risk_off",
+  "one_liner": "순유동성 {{plumbing.net_liquidity_b|r0}}B가 4주 평균({{plumbing.nl_4w_avg_b|r0}}B) 아래로 내려왔고, S&P 500은 200일선 아래({{market.SPY.vs_200dma_pct|+}}%)에서 나스닥100·동일가중까지 50일선을 깼다. 신용 스프레드는 조용해 위기가 아니라 위험 축소 국면(Risk-Off)으로 본다."
+ },
+ "yesterday_check": [
+  {
+   "point": "FOMC 의사록 뒤 3개월물 4.40% 돌파",
+   "outcome": "{{market.US3M.close}}%로 오히려 {{market.US3M.chg_1d|+}}bp — 인상은 이미 가격에 있었다",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 4.4,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "12/31 SOFR−IORB 10bp 이상 또는 SRF 50B 이상",
+   "outcome": "SOFR−IORB {{plumbing.sofr_minus_iorb_bp|r0}}bp로 한 칸 좁아짐, SRF {{plumbing.srf.accepted_b|r0}}B — 판정은 12/31",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 10,
+     "threshold": true
+    },
+    {
+     "value": 50,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "SPY 200일선 복귀 실패 + 725 하회",
+   "outcome": "{{market.SPY.close}}로 725 위, 200일선과 거리는 {{market.SPY.vs_200dma_pct|+}}%로 벌어짐",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 725,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "10년물 5.10% 위 종가 + MOVE 95 상회",
+   "outcome": "10년물 {{market.US10Y.close}}%, MOVE {{market.MOVE.close|r1}}로 둘 다 미달",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 5.1,
+     "threshold": true
+    },
+    {
+     "value": 95,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "달러인덱스 108 돌파",
+   "outcome": "{{market.DXY.close|r1}}로 52주 신고가 경신, 108은 미도달",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 108,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "의사록은 매파, 가격은 '이미 알았다' — 매도는 소형주와 성장 우려로 향했다",
+   "anomaly_keys": [
+    "QQQ",
+    "RSP"
+   ],
+   "body": "의사록은 거의 모든 위원이 추가 인상을 적절하다고 봤고 두어 명은 50bp에도 무게를 뒀다(ZeroHedge). 그러나 1월 인상 확률은 발표 전 이미 약 90%였다. 결과는 3개월물 {{market.US3M.chg_1d|+}}bp·5년물 {{market.US5Y.chg_1d|+}}bp 하락, 30년물만 {{market.US30Y.chg_1d|+}}bp. 금리 공포라면 단기물이 올랐어야 한다. 대신 러셀2000 {{market.IWM.chg_1d|+}}%, 동일가중 {{market.RSP.chg_1d|+}}%로 나스닥100({{market.QQQ.chg_1d|+}}%)보다 컸고 둘 다 50일선을 깼다. 시카고 PMI 53.9(예상 56.0)·GDPNow 0.8%(ZeroHedge) — 긴축이 성장을 먼저 꺾는다는 쪽으로 포지션이 이동한 것으로 본다. 무효화: 3개월물이 4.40%를 넘으며 주식이 더 빠지면 성장이 아니라 금리 경로 재가격.",
+   "sources": [
+    "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps",
+    "https://seekingalpha.com/news/4687710-wall-street-ends-lower-after-fomc-minutes-land"
+   ],
+   "cited_numbers": [
+    {
+     "value": 50,
+     "source": "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps"
+    },
+    {
+     "value": 90,
+     "source": "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps"
+    },
+    {
+     "value": 53.9,
+     "source": "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps"
+    },
+    {
+     "value": 56.0,
+     "source": "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps"
+    },
+    {
+     "value": 0.8,
+     "source": "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps"
+    },
+    {
+     "value": 4.4,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "천연가스 투매 3일째 — 날씨·기록적 생산·월물 교체가 겹쳤다",
+   "anomaly_keys": [
+    "NATGAS"
+   ],
+   "body": "천연가스 {{market.NATGAS.chg_1d|+}}%({{market.NATGAS.z_1d}}σ)로 {{market.NATGAS.close}}달러, 200일선을 깼고 5일 {{market.NATGAS.chg_5d|+}}%. 1월 중순까지 평년보다 따뜻한 예보와 기록적 생산, 2월물이 근월물로 넘어간 3일 연속 하락이다(NGI·Nasdaq). 한파에 걸었던 겨울 롱이 연말 장부 정리로 빠졌다. 에너지 섹터는 {{market.XLE.chg_1d|+}}%로 하위권이 아니다 — 주식은 가스가 아니라 원유 재고 증가를 따랐다. 무효화: 한파 예보가 돌아오는데도 2.50달러 아래로 밀리면 날씨가 아니라 공급 과잉 재평가.",
+   "sources": [
+    "https://naturalgasintel.com/news/natural-gas-futures-limp-into-year-end-as-warm-forecasts-persist/",
+    "https://www.nasdaq.com/articles/nat-gas-prices-plunge-above-normal-us-winter-temperatures",
+    "https://boereport.com/2026/12/28/us-natgas-futures-sink-to-near-eight-week-low-on-bearish-weather-forecasts/"
+   ],
+   "cited_numbers": [
+    {
+     "value": 2.5,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "달러 신고가·금 52주 저점 — 인상 사이클의 실질금리가 금을 누른다",
+   "anomaly_keys": [
+    "DXY",
+    "GOLD"
+   ],
+   "body": "달러인덱스 {{market.DXY.close|r1}}로 52주 신고가, 금은 {{market.GOLD.close|r0}}달러로 52주 저점에 붙었다(1년 백분위 {{market.GOLD.pctile_1y|r0}}). 12월 인상 뒤 달러 +2.3%·금 −9.0%(ZeroHedge). 인상이 이어지는 동안 무이자 금의 보유 비용이 커져 헤지 수요는 달러 현금으로 간다. 무효화: 고용지표가 약해 2027년 인상 기대가 꺾이는데도 금이 반등하지 못하면 금리가 아닌 실수요(중앙은행) 이탈.",
+   "sources": [
+    "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps"
+   ],
+   "cited_numbers": [
+    {
+     "value": 2.3,
+     "source": "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps"
+    },
+    {
+     "value": 9.0,
+     "source": "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps"
+    }
+   ]
+  }
+ ],
+ "skipped_anomalies": [
+  {
+   "key": "SOFR-IORB",
+   "reason": "전날보다 좁아진 연말 계절성 연장이라 독립 동인보다 배관 섹션에서 TGA 증가·연준 단기채 매입과 함께 다룸"
+  }
+ ],
+ "plumbing": {
+  "body": "SOFR가 IORB 위 {{plumbing.sofr_minus_iorb_bp|r0}}bp — 전날보다 한 칸 좁아졌지만 연말 계절성 이상으로 빡빡하다. TGA가 하루 {{plumbing.tga_daily.chg_1d_b|+}}B 늘어 {{plumbing.tga_b|r0}}B, 준비금을 빨아들이며 순유동성이 4주 평균 아래로 내려왔다. 역레포 {{plumbing.on_rrp_b}}B로 완충재가 없고 SRF는 {{plumbing.srf.accepted_b|r0}}B. 연준이 인상 이틀 뒤 단기채 매입을 재개한 것(ZeroHedge)은 준비금 부족을 인정한 것이다. IG OAS {{plumbing.ig_oas.current}}%·CCC {{plumbing.ccc_oas.current}}%로 신용 전이는 없다.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "NATGAS",
+   "body": "S&P 200일선 아래 국면의 천연가스 급락 {{analogs.NATGAS.n|r0}}건. 20일 뒤 상승 비율 {{analogs.NATGAS.forward.NATGAS.20d.pct_positive|r0}}%, 중앙값 {{analogs.NATGAS.forward.NATGAS.20d.median|+}}%, 하위 10% {{analogs.NATGAS.forward.NATGAS.20d.p10}}%. 다음날 매도로 피한 손익이 중앙값 {{analogs.NATGAS.responses.NATGAS.sell_next_day_avoided.median|+}}%로 가장 나았고, 5일 대기 후 진입은 {{analogs.NATGAS.responses.NATGAS.wait5_then_add_20d.median|+}}%. 보유 시 최대 역행 중앙값 {{analogs.NATGAS.responses.NATGAS.max_adverse_20d.median}}%. 대표 사례 2008년 7월·2020년 3월은 수요 붕괴였고 지금은 날씨·공급 과잉이라 원인이 다르다.",
+   "sources": [],
+   "cited_numbers": []
+  },
+  {
+   "asset": "QQQ",
+   "body": "200일선 아래에서 나스닥100 50일선 이탈 {{analogs.QQQ.n|r0}}건. 20일 뒤 QQQ 상승 비율 {{analogs.QQQ.forward.QQQ.20d.pct_positive|r0}}%, 중앙값 {{analogs.QQQ.forward.QQQ.20d.median|+}}%로 동전 던지기, 하위 10% {{analogs.QQQ.forward.QQQ.20d.p10}}%. 보유 시 최대 역행 중앙값 {{analogs.QQQ.responses.QQQ.max_adverse_20d.median}}%. 가장 닮은 2022-04-08(의사록이 양적긴축 속도를 드러낸 직후)은 S&P 500 20일 {{analogs.QQQ.closest.1.spy_20d|+}}%, 2022-12-15(인상 뒤 매파 점도표)는 {{analogs.QQQ.closest.3.spy_20d|+}}%. 인상 사이클이라는 점은 같고, 지금은 VIX가 당시보다 낮아 헤지가 덜 쌓였다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "11개 섹터가 모두 내렸다. 헬스케어 {{sector_rank.0.chg_1d|+}}%가 가장 덜 빠졌고 소재 {{sector_rank.10.chg_1d|+}}%·유틸리티·통신이 꼴찌. 구리는 {{market.COPPER.chg_1d|+}}%인데 소재주가 가장 약했다 — 원자재가 아니라 경기민감 주식 비중 축소다. 유틸리티·필수소비재 같은 방어주도 각각 {{market.XLU.chg_1d|+}}%·{{market.XLP.chg_1d|+}}% 빠져 순환매가 아닌 연말 전반적 위험 축소로 본다.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "12/31 SOFR−IORB 10bp 이상 또는 SRF 50B 이상(현재 {{plumbing.sofr_minus_iorb_bp|r0}}bp)",
+   "implication": "연말 계절성을 넘는 준비금 부족 — 연준 단기채 매입 확대 압력"
+  },
+  {
+   "condition": "IWM 255 하회(현재 {{market.IWM.close}})",
+   "implication": "성장 둔화 가격이 소형주 추세 하락으로 굳음"
+  },
+  {
+   "condition": "3개월물 4.40% 돌파(현재 {{market.US3M.close}}%)",
+   "implication": "1월 이후 연속 인상까지 가격 — 이번엔 금리 경로가 주식을 누르는 국면"
+  },
+  {
+   "condition": "천연가스 2.50달러 하회(현재 {{market.NATGAS.close}})",
+   "implication": "날씨가 아닌 공급 과잉 재평가"
+  },
+  {
+   "condition": "달러인덱스 108 돌파(현재 {{market.DXY.close|r1}})",
+   "implication": "해외 국채 수요 추가 위축 — 1월 입찰 테일 확대 위험"
+  }
+ ],
+ "risks": [
+  "연초 고용지표가 강하게 나오면 성장 둔화 해석이 뒤집히고 매도의 축이 단기금리·달러로 옮겨 간다.",
+  "연말 하루 레포 급등이 SRF 대량 사용으로 번지면 배관 문제가 위험자산 가격으로 직접 전이될 수 있다."
+ ],
+ "written_at": "2026-12-30T21:42:38+00:00",
+ "model": "claude-opus-5-5"
+}
