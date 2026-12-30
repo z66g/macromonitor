@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-29T21:00:57.084993+00:00",
+  "updated": "2026-12-30T21:00:49.312807+00:00",
   "count": 160,
   "results": [
+    {
+      "security_type": "Bill",
+      "security_term": "17-Week",
+      "group_term": "17-Week",
+      "auction_date": "2026-12-30",
+      "issue_date": "2027-01-05",
+      "maturity_date": "2027-05-04",
+      "cusip": "912797XU6",
+      "offering_amt": 75000000000.0,
+      "total_accepted": 75000630300.0,
+      "total_tendered": 236235455300.0,
+      "interest_rate": null,
+      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261230_1.pdf",
+      "_analysis": {
+        "btc": 3.15,
+        "high_yield": 4.43,
+        "pd_pct": 41.9,
+        "di_pct": 5.3,
+        "in_pct": 52.8,
+        "pd_accepted": 30595555000.0,
+        "di_accepted": 3891620000.0,
+        "in_accepted": 38592070000.0,
+        "btc_avg6": 2.98,
+        "pd_avg6": 35.28,
+        "in_avg6": 58.4,
+        "tail_bps": null,
+        "wi_rate": null,
+        "grade": {
+          "btc": "strong",
+          "tail": null,
+          "pd": "weak"
+        },
+        "score_pct": 50
+      },
+      "summary": null
+    },
     {
       "security_type": "Note",
       "security_term": "7-Year",
@@ -37,14 +73,14 @@
         "score_pct": 50
       },
       "summary": "🎯 총평: Weak\n1. Tail: +1.5 bp (WI 4.970% → 낙찰 4.985%). 약한 수요가 확인돼 연말 얇은 유동성 속 중기물 금리에 상방 압력을 더한다.\n2. BTC: 2.30x vs 6avg 2.47x. 응찰 배율이 평균보다 0.17 낮아 2026년 마지막 이표채 경매의 수요가 뚜렷하게 약했다.\n3. Indirect 50.5% vs 6avg 60.28%. 해외 수요가 평균보다 약 10%p 빠지며 크게 후퇴했다. PD 15.5% vs 6avg 11.43%. 딜러 인수 비중이 평균을 4%p 넘게 웃돌아 재고 부담 경고 — 다만 Direct 34.0%가 공백을 일부 메웠다.\n4. 결론: 해외 수요 이탈과 딜러 떠안기가 겹친 약한 마감으로, 연초 대규모 발행을 앞두고 텀프리미엄 재확대와 딜러 대차대조표 압박이 유동성의 부담 요인으로 남는다.",
+      "telegram_sent": true,
       "_ai": {
         "sources": [
           "https://helious.io/news/auc-91282CSE2-2026-12-29/7-year-note-auction-weak"
         ],
         "researched_at": "2026-12-29T21:33:13Z",
         "model": "claude-opus-5-5"
-      },
-      "telegram_sent": true
+      }
     },
     {
       "security_type": "Bill",
@@ -5867,42 +5903,6 @@
           "pd": "weak"
         },
         "score_pct": 50
-      },
-      "summary": null
-    },
-    {
-      "security_type": "Note",
-      "security_term": "2-Year",
-      "group_term": "2-Year",
-      "auction_date": "2025-11-24",
-      "issue_date": "2025-12-01",
-      "maturity_date": "2027-11-30",
-      "cusip": "91282CPL9",
-      "offering_amt": 69000000000.0,
-      "total_accepted": null,
-      "total_tendered": null,
-      "interest_rate": 3.375,
-      "press_release": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/R_20251124_3.pdf",
-      "_analysis": {
-        "btc": 2.68,
-        "high_yield": 3.489,
-        "pd_pct": 11.2,
-        "di_pct": 30.7,
-        "in_pct": 58.1,
-        "pd_accepted": 7684000000.0,
-        "di_accepted": 21123896800.0,
-        "in_accepted": 39903234500.0,
-        "btc_avg6": 2.59,
-        "pd_avg6": 11.13,
-        "in_avg6": 57.93,
-        "tail_bps": null,
-        "wi_rate": null,
-        "grade": {
-          "btc": "strong",
-          "tail": null,
-          "pd": "strong"
-        },
-        "score_pct": 100
       },
       "summary": null
     }
