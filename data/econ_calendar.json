@@ -1,48 +1,8 @@
 {
- "updated": "2026-12-29T22:11:51+00:00",
- "calendar_saved_at": "2026-12-29T19:55:05.675Z",
- "today_kst": "2026-12-30",
+ "updated": "2026-12-30T22:01:43+00:00",
+ "calendar_saved_at": "2026-12-30T19:55:05.276Z",
+ "today_kst": "2026-12-31",
  "events": [
-  {
-   "key": "2026-12-23|GDP 성장률",
-   "date": "2026-12-23",
-   "name": "GDP 성장률",
-   "indicator": "gdp",
-   "imp": "high",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-23|개인소비지출 (PCE · Core PCE)",
-   "date": "2026-12-23",
-   "name": "개인소비지출 (PCE · Core PCE)",
-   "indicator": "pce",
-   "imp": "high",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-23|내구재 주문",
-   "date": "2026-12-23",
-   "name": "내구재 주문",
-   "indicator": "durable",
-   "imp": "medium",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-23|세인트루이스 FSI",
-   "date": "2026-12-23",
-   "name": "세인트루이스 FSI",
-   "indicator": "stlfsi",
-   "imp": "medium",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-23|주택착공",
-   "date": "2026-12-23",
-   "name": "주택착공",
-   "indicator": "housing",
-   "imp": "medium",
-   "estimated": false
-  },
   {
    "key": "2026-12-30|세인트루이스 FSI",
    "date": "2026-12-30",
@@ -128,6 +88,14 @@
    "date": "2027-01-20",
    "name": "세인트루이스 FSI",
    "indicator": "stlfsi",
+   "imp": "medium",
+   "estimated": false
+  },
+  {
+   "key": "2027-01-21|실업수당 청구 (신규·연속) 주간 발표",
+   "date": "2027-01-21",
+   "name": "실업수당 청구 (신규·연속) 주간 발표",
+   "indicator": "claims",
    "imp": "medium",
    "estimated": false
   }
