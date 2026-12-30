@@ -1,41 +1,41 @@
 {
-  "checked_at": "2026-12-29T04:32:23+00:00",
+  "checked_at": "2026-12-30T03:13:31+00:00",
   "status": "warn",
   "checks": [
     {
       "name": "T1 순유동성",
       "status": "ok",
-      "detail": "NL $5830.41B score 0.74% asOf 2026-12-28 · {'walcl': 'H.4.1 reserve_credit (2026-12-28)', 'tga': 'DTS daily (2026-12-24)', 'rrp': 'FRED RRPONTSYD daily'}"
+      "detail": "NL $5760.23B score -0.64% asOf 2026-12-29 · {'walcl': 'H.4.1 reserve_credit (2026-12-28)', 'tga': 'DTS daily (2026-12-28)', 'rrp': 'FRED RRPONTSYD daily'}"
     },
     {
       "name": "국채 수익률",
       "status": "ok",
-      "detail": "DGS10 5.04 asOf 2026-12-24"
+      "detail": "DGS10 5.04 asOf 2026-12-28"
     },
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 3.1h 전 · 실업률 2026-11 (발표 2026-12-04)"
+      "detail": "캐시 1.8h 전 · 실업률 2026-11 (발표 2026-12-04)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 2.8h 전"
+      "detail": "빈 시리즈 없음 · 캐시 1.5h 전"
     },
     {
       "name": "시세 스냅샷",
       "status": "ok",
-      "detail": "33종목 · 저장 0.1h 전 · 6h 넘은 종목 없음"
+      "detail": "33종목 · 저장 0.3h 전 · 6h 넘은 종목 없음"
     },
     {
       "name": "이벤트 캘린더",
       "status": "ok",
-      "detail": "43건 · error=None"
+      "detail": "49건 · error=None"
     },
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (323일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (322일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -45,22 +45,22 @@
     {
       "name": "DTS TGA",
       "status": "ok",
-      "detail": "최신 2026-12-24 $877.3B"
+      "detail": "최신 2026-12-28 $947.6B"
     },
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (57일 전)"
+      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (58일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "202건 · 번역 202건 (100%) · 수집 0.5h 전"
+      "detail": "202건 · 번역 202건 (100%) · 수집 0.1h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 7.5h 전 · 5건"
+      "detail": "생성 6.2h 전 · 5건"
     },
     {
       "name": "H.4.1 이력",
@@ -75,7 +75,7 @@
     {
       "name": "경매 데이터 스키마",
       "status": "ok",
-      "detail": "159건 · 갱신 2026-12-28T21:00"
+      "detail": "160건 · 갱신 2026-12-29T21:00"
     },
     {
       "name": "경매 요약",
@@ -90,36 +90,12 @@
     {
       "name": "데일리 리포트",
       "status": "ok",
-      "detail": "세션 2026-12-28: 게시됨"
+      "detail": "세션 2026-12-29: 게시됨"
     },
     {
       "name": "GitHub Actions 실패(24h)",
-      "status": "warn",
-      "detail": [
-        "Generate News Digest (03:00Z)",
-        "Fetch ICI MMF Weekly (00:12Z)",
-        "Generate News Digest (15:00Z)"
-      ]
-    }
-  ],
-  "diagnosis": [
-    {
-      "check": "헬스체크 실행",
-      "likely_cause": "checked_at(2026-12-29 04:32Z)이 19시간 전 — 오늘 23:00Z 점검 결과가 아직 커밋되지 않음. 최근 며칠도 GitHub schedule이 3~5시간 지연돼 실행된 패턴이라 지연일 가능성이 큼.",
-      "suggested_fix": "health-check.yml 실행 이력 확인, 계속 늦으면 cron-job.org dispatch로 보강.",
-      "confidence": "medium"
-    },
-    {
-      "check": "ICI MMF / GitHub Actions 실패(24h)",
-      "likely_cause": "Fetch ICI MMF Weekly 실패로 주차가 2026-12-09에 머무름(연말 ICI 엑셀 갱신 지연 또는 열 위치 변경 가능). 지금 기준 최신 상태는 미확인.",
-      "suggested_fix": "fetch-ici.yml 실패 로그와 scripts/fetch_ici.py의 엑셀 열 검증 확인.",
-      "confidence": "low"
-    },
-    {
-      "check": "이벤트 결과",
-      "likely_cause": "12-23 주택착공 누락, 12-24 실업수당 보류 3일 초과(연말 휴일로 FRED 반영 지연 가능), 거부는 과거 FRED 불일치 건.",
-      "suggested_fix": "scripts/merge_econ_results.py 보류 재검증 로그와 data/econ_spec.json의 해당 지표 FRED 계열 확인.",
-      "confidence": "low"
+      "status": "ok",
+      "detail": "없음 · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)', 'Generate News Digest (15:00Z)']"
     }
   ]
 }
