@@ -1,0 +1,197 @@
+{
+ "session": "2026-12-31",
+ "headline": "구리는 관세 쐐기, 금리는 유가·인상 경로 재가격 — 채권 변동성이 주식보다 먼저 튀었다",
+ "regime": {
+  "label": "risk_off",
+  "one_liner": "S&P 500이 200일선 아래({{market.SPY.vs_200dma_pct|+}}%)에서 사흘째 밀렸고 순유동성 {{plumbing.net_liquidity_b|r0}}B는 4주 평균({{plumbing.nl_4w_avg_b|r0}}B) 아래다. 5년물이 하루 {{market.US5Y.chg_1d|+}}bp, MOVE {{market.MOVE.chg_1d|+}}%로 금리 변동성이 위험 축소를 이끄는 국면(Risk-Off)으로 본다."
+ },
+ "yesterday_check": [
+  {
+   "point": "12/31 SOFR−IORB 10bp 이상 또는 SRF 50B 이상",
+   "outcome": "SOFR−IORB {{plumbing.sofr_minus_iorb_bp|r0}}bp(12/30 기준), 연말 당일 SRF {{plumbing.srf.accepted_b}}B — 둘 다 기준 아래",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 10,
+     "threshold": true
+    },
+    {
+     "value": 50,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "IWM 255 하회",
+   "outcome": "{{market.IWM.close}}로 기준 위, 하루 {{market.IWM.chg_1d|+}}%",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 255,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "3개월물 4.40% 돌파",
+   "outcome": "{{market.US3M.close}}%, 하루 {{market.US3M.chg_1d|+}}bp — 금리 상승은 3개월물이 아니라 5년물에 몰렸다",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 4.4,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "천연가스 2.50달러 하회",
+   "outcome": "{{market.NATGAS.close}}로 미도달",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 2.5,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "point": "달러인덱스 108 돌파",
+   "outcome": "{{market.DXY.close|r1}}로 52주 신고가 재경신, 108은 미도달",
+   "hit": false,
+   "cited_numbers": [
+    {
+     "value": 108,
+     "threshold": true
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "title": "구리 급등은 경기 신호가 아니라 미국만의 관세 쐐기",
+   "anomaly_keys": [
+    "COPPER"
+   ],
+   "body": "Comex 구리 {{market.COPPER.chg_1d|+}}%({{market.COPPER.z_1d|r1}}σ). 정제 구리 관세 1월 15%, 2028년 30%(CNBC). 런던은 장중 상승분 대부분 반납(ZeroHedge). 움직인 건 실수요가 아니라 미국 창고 재고(약 1.7백만 톤, CRU·ZeroHedge)의 재평가와 숏 청산. 소재 ETF는 {{market.XLB.chg_1d|+}}%, Freeport만 +12.5%(CNBC). 글로벌 수요가 아닌 미국 내 가격 차 확대지만, 투입 비용 경로로 금리에 불을 보탰다. 무효화: 런던이 Comex를 따라 계속 오르면 실제 공급 부족.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs"
+   ],
+   "cited_numbers": [
+    {
+     "value": 15,
+     "source": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    },
+    {
+     "value": 30,
+     "source": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    },
+    {
+     "value": 1.7,
+     "source": "https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs"
+    },
+    {
+     "value": 12.5,
+     "source": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    }
+   ]
+  },
+  {
+   "title": "5년물이 앞장선 금리 급등 — MOVE는 튀고 VIX는 조용",
+   "anomaly_keys": [
+    "MOVE",
+    "US5Y",
+    "US10Y",
+    "US30Y",
+    "TLT"
+   ],
+   "body": "5년물 {{market.US5Y.chg_1d|+}}bp, 10년물 {{market.US10Y.chg_1d|+}}bp({{market.US10Y.close}}%), 30년물 {{market.US30Y.chg_1d|+}}bp, 3개월물 {{market.US3M.chg_1d|+}}bp. 촉매는 대이란 재공습 검토 보도로 WTI {{market.WTI.chg_1d|+}}%, 그리고 구리 관세(ZeroHedge·TradingView). 벨리 주도는 기간 프리미엄이 아니라 인상 경로 추가 — 4월까지 두 차례 인상 가격(ZeroHedge). 레버리지 펀드 10년물 순매도가 사상 최대 근처(ZeroHedge)인데 연말 딜러 여력이 얇아 MOVE {{market.MOVE.chg_1d|+}}%({{market.MOVE.close|r1}}). VIX는 {{market.VIX.chg_1d|+}}%로 주식 헤지는 아직 안 따라왔다. 무효화: 공습 없이 WTI가 75달러 아래로 가면 금리도 되돌려야 한다 — 5년물이 5% 위에 남으면 인플레 경로 재평가.",
+   "sources": [
+    "https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs",
+    "https://www.tradingview.com/news/stocktwits:0faa89938094b:0-us-weekly-treasury-wrap-iran-strike-jitters-lift-yields-to-six-week-high-with-dollar-at-multi-year-peak/"
+   ],
+   "cited_numbers": [
+    {
+     "value": 75,
+     "threshold": true
+    },
+    {
+     "value": 5,
+     "threshold": true
+    }
+   ]
+  },
+  {
+   "title": "회사채 낙폭은 아직 듀레이션 — 하이일드만 52주 저점",
+   "anomaly_keys": [
+    "LQD",
+    "HYG"
+   ],
+   "body": "LQD {{market.LQD.chg_1d|+}}%({{market.LQD.z_1d|r1}}σ), HYG {{market.HYG.chg_1d|+}}%로 둘 다 52주 저점. LQD 낙폭이 TLT({{market.TLT.chg_1d|+}}%)보다 작아 대부분 금리 손실이다. 다만 듀레이션이 짧은 HYG까지 저점이고 CCC 스프레드는 12/30에 {{plumbing.ccc_oas.delta|bp}}bp 넓어졌다. 금리 충격이 저신용부터 새는 초기로 본다. IG OAS {{plumbing.ig_oas.current}}%(12/30)는 조용. 무효화: 다음 주 HYG 반등과 IG OAS 횡보면 연말 노이즈.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "skipped_anomalies": [
+  {
+   "key": "SOFR-IORB",
+   "reason": "배관 항목에서 다룸 — 연말 계절성 범위, 전날 관전 기준 미달"
+  },
+  {
+   "key": "SRF",
+   "reason": "배관 항목에서 다룸 — 연말 하루 사용, 기준 미달"
+  }
+ ],
+ "plumbing": {
+  "body": "연말 고비는 사고 없이 넘겼다. SRF {{plumbing.srf.accepted_b}}B, SOFR−IORB {{plumbing.sofr_minus_iorb_bp|r0}}bp로 빡빡하지만 기준선 아래. 역레포 5일 {{plumbing.on_rrp_5d_chg_b|+}}B는 연말 은행 대차대조표 축소에 따른 계절 현상. 1월 첫 주 SOFR가 IORB 아래로 돌아오는지가 시험대.",
+  "cited_numbers": []
+ },
+ "analogs": [
+  {
+   "asset": "MOVE",
+   "body": "S&P 200일선 아래에서 MOVE 급등 {{analogs.MOVE.n|r0}}건. 20일 뒤 S&P 500 상승 비율 {{analogs.MOVE.forward.SPY.20d.pct_positive|r0}}%, 중앙값 {{analogs.MOVE.forward.SPY.20d.median|+}}%지만 하위 10% {{analogs.MOVE.forward.SPY.20d.p10}}%. 중앙값으로는 다음날 추가({{analogs.MOVE.responses.SPY.add_next_day_20d.median|+}}%)가 가장 나았으나 보유 시 20일 최대 역행 하위 10%가 {{analogs.MOVE.responses.SPY.max_adverse_20d.p10}}% — 그 폭을 견딜 수 있을 때의 이야기다. 2018-12-07은 무역 분쟁 급락이었지만 국채가 피난처로 올랐다. 지금은 금리가 올라 채권이 헤지가 못 된다 — 나쁜 꼬리를 더 무겁게 본다.",
+   "sources": [
+    "https://www.pbs.org/newshour/economy/dow-plunges-again-on-fears-of-heightened-tensions-with-china"
+   ],
+   "cited_numbers": []
+  },
+  {
+   "asset": "LQD",
+   "body": "같은 국면 LQD 급락 {{analogs.LQD.n|r0}}건(사례 적음). 20일 뒤 LQD 중앙값 {{analogs.LQD.forward.LQD.20d.median|+}}%, 하위 10% {{analogs.LQD.forward.LQD.20d.p10}}%. 5일 대기 후 진입이 중앙값 {{analogs.LQD.responses.LQD.wait5_then_add_20d.median|+}}%로 가장 나았다. 2022년 사례는 인상기 금리형으로 지금과 같고, 2008·2009년은 신용 위기형이라 다르다.",
+   "sources": [],
+   "cited_numbers": []
+  }
+ ],
+ "sectors": {
+  "body": "에너지만 {{sector_rank.0.chg_1d|+}}% — WTI {{market.WTI.chg_1d|+}}%에 비하면 미미해 주식은 유가 급등을 지속 가격으로 받지 않았다. 산업재 {{market.XLI.chg_1d|+}}%·기술 {{market.XLK.chg_1d|+}}%가 꼴찌: 관세 비용을 떠안는 업종과 장기 듀레이션 주식이 같이 밀렸다. 은 {{market.SILVER.chg_1d|+}}%는 1년 저점권 반등으로 금속 전반의 관세 프리미엄.",
+  "cited_numbers": []
+ },
+ "watchpoints": [
+  {
+   "condition": "10년물 5.31% 위 종가 + MOVE 115 상회(현재 {{market.US10Y.close}}%·{{market.MOVE.close|r1}})",
+   "implication": "52주 고점 동반 경신 — 인상 경로를 넘어 기간 프리미엄 급등 국면"
+  },
+  {
+   "condition": "WTI 75달러 하회(현재 {{market.WTI.close}})인데 5년물 5% 유지(현재 {{market.US5Y.close}}%)",
+   "implication": "지정학 프리미엄이 아닌 인플레 경로 재평가 — 1월 인상 뒤 추가 인상 가격 고착"
+  },
+  {
+   "condition": "IG OAS 1.10% 상회 또는 HYG 74 하회(현재 {{plumbing.ig_oas.current}}%·{{market.HYG.close}})",
+   "implication": "금리 충격이 신용 스프레드로 전이"
+  },
+  {
+   "condition": "1월 첫 주 SOFR−IORB 3bp 이상 지속(현재 {{plumbing.sofr_minus_iorb_bp|r0}}bp)",
+   "implication": "연말 계절성이 아닌 준비금 부족 — 단기채 매입 확대 압력"
+  },
+  {
+   "condition": "Comex 구리 5.60달러 하회(현재 {{market.COPPER.close}})",
+   "implication": "관세 재평가 소진, 미국 내 재고 부담이 가격을 누르기 시작"
+  }
+ ],
+ "risks": [
+  "대이란 공습이 실제로 이뤄져 호르무즈 운송이 막히면 유가 경로가 인상 경로를 한 번 더 밀어 올린다.",
+  "반대로 공습 철회·협상 재개 보도가 나오면 쏠린 국채 매도 포지션이 한꺼번에 되감기며 금리가 급락할 수 있다."
+ ],
+ "written_at": "2026-12-31T21:43:24Z",
+ "model": "claude-opus-5-5"
+}
