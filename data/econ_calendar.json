@@ -1,21 +1,13 @@
 {
- "updated": "2026-12-31T02:35:59+00:00",
- "calendar_saved_at": "2026-12-31T01:55:05.054Z",
- "today_kst": "2026-12-31",
+ "updated": "2026-12-31T21:51:20+00:00",
+ "calendar_saved_at": "2026-12-31T19:55:05.518Z",
+ "today_kst": "2027-01-01",
  "events": [
   {
    "key": "2026-12-30|세인트루이스 FSI",
    "date": "2026-12-30",
    "name": "세인트루이스 FSI",
    "indicator": "stlfsi",
-   "imp": "medium",
-   "estimated": false
-  },
-  {
-   "key": "2026-12-31|실업수당 청구 (신규·연속) 주간 발표",
-   "date": "2026-12-31",
-   "name": "실업수당 청구 (신규·연속) 주간 발표",
-   "indicator": "claims",
    "imp": "medium",
    "estimated": false
   },
@@ -96,6 +88,14 @@
    "date": "2027-01-21",
    "name": "실업수당 청구 (신규·연속) 주간 발표",
    "indicator": "claims",
+   "imp": "medium",
+   "estimated": false
+  },
+  {
+   "key": "2027-01-22|소비자심리 (미시간)",
+   "date": "2027-01-22",
+   "name": "소비자심리 (미시간)",
+   "indicator": "umich",
    "imp": "medium",
    "estimated": false
   }
