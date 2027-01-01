@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T02:41:59+00:00",
- "calendar_saved_at": "2027-01-01T01:55:05.522Z",
- "today_kst": "2027-01-01",
+ "updated": "2027-01-01T22:13:41+00:00",
+ "calendar_saved_at": "2027-01-01T19:55:05.199Z",
+ "today_kst": "2027-01-02",
  "events": [
   {
    "key": "2026-12-30|세인트루이스 FSI",
@@ -9,22 +9,6 @@
    "name": "세인트루이스 FSI",
    "indicator": "stlfsi",
    "imp": "medium",
-   "estimated": false
-  },
-  {
-   "key": "2027-01-01|고용보고서 (NFP · 실업률)",
-   "date": "2027-01-01",
-   "name": "고용보고서 (NFP · 실업률)",
-   "indicator": "nfp",
-   "imp": "high",
-   "estimated": false
-  },
-  {
-   "key": "2027-01-01|실업률 (UNRATE)",
-   "date": "2027-01-01",
-   "name": "실업률 (UNRATE)",
-   "indicator": "unrate",
-   "imp": "high",
    "estimated": false
   },
   {
