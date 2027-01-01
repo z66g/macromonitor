@@ -1,26 +1,26 @@
 {
-  "checked_at": "2026-12-31T03:22:29+00:00",
+  "checked_at": "2027-01-01T03:29:24+00:00",
   "status": "warn",
   "checks": [
     {
       "name": "T1 순유동성",
       "status": "ok",
-      "detail": "NL $5794.06B score -0.35% asOf 2026-12-30 · {'walcl': 'H.4.1 reserve_credit (2026-12-28)', 'tga': 'DTS daily (2026-12-29)', 'rrp': 'FRED RRPONTSYD daily'}"
+      "detail": "NL $5761.48B score -1.25% asOf 2026-12-31 · {'walcl': 'H.4.1 reserve_credit (2026-12-31)', 'tga': 'DTS daily (2026-12-30)', 'rrp': 'FRED RRPONTSYD daily'}"
     },
     {
       "name": "국채 수익률",
       "status": "ok",
-      "detail": "DGS10 5.07 asOf 2026-12-29"
+      "detail": "DGS10 5.06 asOf 2026-12-30"
     },
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 2.0h 전 · 실업률 2026-11 (발표 2026-12-04)"
+      "detail": "캐시 2.1h 전 · 실업률 2026-11 (발표 2026-12-04)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 1.6h 전"
+      "detail": "빈 시리즈 없음 · 캐시 1.7h 전"
     },
     {
       "name": "시세 스냅샷",
@@ -30,12 +30,12 @@
     {
       "name": "이벤트 캘린더",
       "status": "ok",
-      "detail": "42건 · error=None"
+      "detail": "38건 · error=None"
     },
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (321일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (320일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -45,27 +45,27 @@
     {
       "name": "DTS TGA",
       "status": "ok",
-      "detail": "최신 2026-12-29 $913.9B"
+      "detail": "최신 2026-12-30 $925.2B"
     },
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2026 Q4 · 현재 분기 일치=True · 발표 2026-11-02 (59일 전)"
+      "detail": "2027 Q1 · 현재 분기 일치=True · 발표 2026-11-02 (60일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "202건 · 번역 202건 (100%) · 수집 0.3h 전"
+      "detail": "202건 · 번역 202건 (100%) · 수집 0.4h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 0.4h 전 · 3건"
+      "detail": "생성 0.5h 전 · 1건"
     },
     {
       "name": "H.4.1 이력",
       "status": "ok",
-      "detail": "4주 · 최신 December 28, 2026"
+      "detail": "4주 · 최신 December 31, 2026"
     },
     {
       "name": "ICI MMF",
@@ -75,7 +75,7 @@
     {
       "name": "경매 데이터 스키마",
       "status": "ok",
-      "detail": "160건 · 갱신 2026-12-30T21:00"
+      "detail": "159건 · 갱신 2026-12-31T21:00"
     },
     {
       "name": "경매 요약",
@@ -85,43 +85,17 @@
     {
       "name": "이벤트 결과",
       "status": "warn",
-      "detail": "게시 32건 · 누락 없음 · 3일 넘은 보류 ['2026-12-24|실업수당 청구 (신규·연속) 주간 발표'] · 거부 ['2026-11-25|주택착공', '2026-11-25|내구재 주문', '2026-12-03|내구재 주문', '2026-12-10|실업수당 청구 (신규·연속) 주간 발표']"
+      "detail": "게시 32건 · 누락 ['2026-12-30|세인트루이스 FSI'] · 3일 넘은 보류 없음 · 거부 ['2026-12-03|내구재 주문', '2026-12-10|실업수당 청구 (신규·연속) 주간 발표', '2026-12-17|실업수당 청구 (신규·연속) 주간 발표', '2026-12-24|실업수당 청구 (신규·연속) 주간 발표']"
     },
     {
       "name": "데일리 리포트",
-      "status": "ok",
-      "detail": "세션 2026-12-30: 게시됨"
+      "status": "warn",
+      "detail": "세션 2026-12-31: 게시됨 · NYSE 휴장일 목록이 2027년까지 — daily_common.py에 다음 해 추가"
     },
     {
       "name": "GitHub Actions 실패(24h)",
       "status": "warn",
-      "detail": "['Fetch ICI MMF Weekly (02:48Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (00:00Z)', 'Generate News Digest (15:00Z)']"
-    }
-  ],
-  "diagnosis": [
-    {
-      "check": "헬스체크 실행",
-      "likely_cause": "checked_at(12-31 03:22Z)이 20시간 전이라 오늘 23:00Z 점검 결과가 아직 없음 — 최근 며칠도 03~04Z에 커밋돼 GitHub schedule 지연 패턴으로 보임.",
-      "suggested_fix": "health-check.yml 실행 이력 확인, 지연이 반복되면 cron-job.org dispatch를 주 트리거로 추가.",
-      "confidence": "medium"
-    },
-    {
-      "check": "ICI MMF",
-      "likely_cause": "이력 마지막 주차가 2026-12-09로 2주 이상 뒤처짐 — fetch-ici.yml의 02:48Z 실행 실패와 연관(연말 ICI 엑셀 지연/구조 변경 가능).",
-      "suggested_fix": "fetch-ici.yml 최신 로그와 scripts/fetch_ici.py의 엑셀 열 검증 실패 여부 확인.",
-      "confidence": "low"
-    },
-    {
-      "check": "이벤트 결과",
-      "likely_cause": "12-24 실업수당 청구 보류는 연말 휴일로 FRED 반영 지연 가능, 거부 4건은 FRED 대조 불일치(과거 건) — 일회성 확인 필요.",
-      "suggested_fix": "merge_econ_results.py 거부 사유(rejects)와 data/econ_spec.json 해당 지표 단위·기준기간 확인.",
-      "confidence": "low"
-    },
-    {
-      "check": "GitHub Actions 실패(24h)",
-      "likely_cause": "ICI MMF 주간 수집 1건 실패(뉴스 다이제스트 2건은 이후 복구).",
-      "suggested_fix": "fetch-ici.yml 실패 로그 확인.",
-      "confidence": "medium"
+      "detail": "['Fetch ICI MMF Weekly (02:48Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (15:00Z)']"
     }
   ]
 }
