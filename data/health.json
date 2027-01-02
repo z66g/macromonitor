@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T03:29:24+00:00",
+  "checked_at": "2027-01-02T03:03:15+00:00",
   "status": "warn",
   "checks": [
     {
@@ -15,12 +15,12 @@
     {
       "name": "T2 실물경제",
       "status": "ok",
-      "detail": "캐시 2.1h 전 · 실업률 2026-11 (발표 2026-12-04)"
+      "detail": "캐시 1.6h 전 · 실업률 2026-11 (발표 2026-12-04)"
     },
     {
       "name": "T3 글로벌",
       "status": "ok",
-      "detail": "빈 시리즈 없음 · 캐시 1.7h 전"
+      "detail": "빈 시리즈 없음 · 캐시 1.3h 전"
     },
     {
       "name": "시세 스냅샷",
@@ -30,12 +30,12 @@
     {
       "name": "이벤트 캘린더",
       "status": "ok",
-      "detail": "38건 · error=None"
+      "detail": "36건 · error=None"
     },
     {
       "name": "FOMC 일정 하드코딩",
       "status": "ok",
-      "detail": "마지막 등록일 2027-11-17 (320일 남음) — 60일 이내면 다음 해 일정 추가 필요"
+      "detail": "마지막 등록일 2027-11-17 (319일 남음) — 60일 이내면 다음 해 일정 추가 필요"
     },
     {
       "name": "유동성 예측모델",
@@ -50,17 +50,17 @@
     {
       "name": "QRA",
       "status": "ok",
-      "detail": "2027 Q1 · 현재 분기 일치=True · 발표 2026-11-02 (60일 전)"
+      "detail": "2027 Q1 · 현재 분기 일치=True · 발표 2026-11-02 (61일 전)"
     },
     {
       "name": "뉴스 수집·번역",
       "status": "ok",
-      "detail": "202건 · 번역 202건 (100%) · 수집 0.4h 전"
+      "detail": "202건 · 번역 202건 (100%) · 수집 0.5h 전"
     },
     {
       "name": "뉴스 다이제스트",
       "status": "ok",
-      "detail": "생성 0.5h 전 · 1건"
+      "detail": "생성 0.0h 전 · 1건"
     },
     {
       "name": "H.4.1 이력",
@@ -75,7 +75,7 @@
     {
       "name": "경매 데이터 스키마",
       "status": "ok",
-      "detail": "159건 · 갱신 2026-12-31T21:00"
+      "detail": "156건 · 갱신 2027-01-01T21:00"
     },
     {
       "name": "경매 요약",
@@ -95,39 +95,7 @@
     {
       "name": "GitHub Actions 실패(24h)",
       "status": "warn",
-      "detail": "['Fetch ICI MMF Weekly (02:48Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (15:00Z)']"
-    }
-  ],
-  "diagnosis": [
-    {
-      "check": "헬스체크 실행",
-      "likely_cause": "checked_at(01-01 03:29Z)이 20시간 전 — 23:00Z 점검이 아니라 GitHub schedule이 03~04Z로 밀려 실행되는 기존 지연 패턴(최근 3일 동일, 실행은 success).",
-      "suggested_fix": "지연이 계속되면 health-check.yml 주 트리거를 cron-job.org dispatch로 옮길 것.",
-      "confidence": "medium"
-    },
-    {
-      "check": "ICI MMF",
-      "likely_cause": "fetch-ici.yml이 ici.org 엑셀(mm_summary_data_2027/2026.xls)에서 HTTP 403을 받아 12-29부터 연속 실패 — Akamai 차단 재발로 주차가 12-09에서 멈춤. 연도 전환(2027 파일 미생성)은 부차적.",
-      "suggested_fix": "scripts/fetch_ici.py의 User-Agent(봇 명시형)·요청 헤더를 점검하고, 러너 IP 차단이면 재시도/대체 경로 검토.",
-      "confidence": "medium"
-    },
-    {
-      "check": "이벤트 결과",
-      "likely_cause": "세인트루이스 FSI 12-30 누락과 12-03 내구재·12월 목요일 실업수당 거부 3건은 FRED 대조 불일치/미반영 — 연말 휴일로 FRED 갱신 지연 또는 spec 기준기간 불일치 가능.",
-      "suggested_fix": "merge_econ_results.py의 rejects 사유와 data/econ_spec.json의 stlfsi(STLFSI4)·claims 항목 단위·기준기간 확인.",
-      "confidence": "low"
-    },
-    {
-      "check": "데일리 리포트",
-      "likely_cause": "경고는 리포트 누락이 아니라 NYSE 휴장일 목록이 2027년까지라 2028년분 추가를 알리는 사전 경고(세션 12-31 게시됨). 급하지 않음.",
-      "suggested_fix": "2027년 말 전에 scripts/daily_common.py의 휴장일 목록에 2028년분 추가.",
-      "confidence": "high"
-    },
-    {
-      "check": "GitHub Actions 실패(24h)",
-      "likely_cause": "Fetch ICI MMF Weekly 실패는 위 ICI 403과 동일 원인, 뉴스 다이제스트는 이후 복구됨.",
-      "suggested_fix": "ICI 항목 조치로 해소.",
-      "confidence": "high"
+      "detail": "['Fetch ICI MMF Weekly (21:41Z)', 'Fetch ICI MMF Weekly (11:05Z)'] · 이후 성공으로 복구됨: ['Generate News Digest (01:29Z)', 'Generate News Digest (00:00Z)']"
     }
   ]
 }
